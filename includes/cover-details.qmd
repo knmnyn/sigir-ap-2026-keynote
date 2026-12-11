@@ -1,0 +1,33 @@
+::: {.cover-event}
+SIGIR-AP 2026 Keynote
+:::
+
+::: {.cover-author}
+Min-Yen Kan
+:::
+
+::: {.cover-affiliation}
+National University of Singapore
+:::
+
+::: {.cover-location}
+{{< meta presentation-date >}}, Singapore
+:::
+
+<div class="cover-rail" aria-hidden="true"></div>
+<div class="cover-band" aria-hidden="true"></div>
+
+<a class="cover-qr" href="https://soc-n.us/knmnyn-sigir-ap-keynote" aria-label="Open the keynote slides">
+  <img src="assets/qr/keynote-abc8c5a541.svg" alt="QR code for https://soc-n.us/knmnyn-sigir-ap-keynote" width="260" height="260">
+</a>
+<div class="cover-qr-caption">Scan for slides</div>
+
+<div class="cover-slides">
+  <span class="resource-label">Slides</span>
+  <a href="https://soc-n.us/knmnyn-sigir-ap-keynote"><span class="link-domain">soc-n.us/</span><span class="link-path">knmnyn-sigir-ap-keynote</span></a>
+</div>
+
+<div class="cover-video">
+  <span class="resource-label">Video recording forthcoming</span>
+  <a href="https://soc-n.us/knmnyn-sigir-ap-keynote-video">soc-n.us/knmnyn-sigir-ap-keynote-video</a>
+</div>

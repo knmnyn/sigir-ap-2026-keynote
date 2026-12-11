@@ -4,13 +4,17 @@ project:
   render:
     - index.qmd
     - title-slide.qmd
+    - cover-styles.qmd
   resources:
     - assets/
 
 lang: en
-date: 2026-09-14
+date: 2026-12-14
 date-format: "ddd, DD MMM YYYY"
+presentation-date: "Mon, 14 Dec 2026"
 location: Singapore
+keynote-url: "https://soc-n.us/knmnyn-sigir-ap-keynote"
+video-url: "https://soc-n.us/knmnyn-sigir-ap-keynote-video"
 
 format:
   revealjs:

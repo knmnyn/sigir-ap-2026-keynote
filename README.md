@@ -9,6 +9,8 @@ A 45-minute interactive keynote, authored in Quarto Reveal.js with SOCUG Dark st
 - `local/notes/outline.md`: develop the argument, timing, and audience interactions here first.
 - `local/notes/HANDOFF.md`: local context for agents sharing this checkout, including Manus.
 - `title-slide.qmd`: the separately requested sample cover, rendered with `quarto render title-slide.qmd`.
+- `cover-styles.qmd`: three requested alternatives: Quiet corner, Reading rail, and Resource footer. Render with `quarto render cover-styles.qmd`.
+- `includes/cover-details.qmd`: shared author, date, keynote QR and resource links for all cover options.
 - `index.qmd`: reserved presentation entry point, containing metadata and authoring comments only.
 - `_quarto.yml`: Reveal.js settings, 1600 × 900 canvas, and chalkboard configuration.
 - `styles/socug-dark.scss`: shared presentation theme.
@@ -33,7 +35,7 @@ The main deck will render to `_site/index.html`. The sample renders to `_site/ti
 
 ## Build and publish with GitHub Pages
 
-The workflow in `.github/workflows/publish.yml` installs Quarto 1.10.18, renders the selected source, and publishes `_site/` with all supporting assets. During the outline phase, `DECK_SOURCE` is `title-slide.qmd`, and the workflow copies its HTML to the site’s `index.html`. It does not render the main deck.
+The workflow in `.github/workflows/publish.yml` installs Quarto 1.10.18, renders the selected source, and publishes `_site/` with all supporting assets. During the outline phase, `DECK_SOURCE` is `title-slide.qmd`, and the workflow copies its HTML to the site’s `index.html`. It also renders the three cover alternatives at `cover-styles.html`. It does not render the main deck.
 
 One-time setup on GitHub:
 
@@ -67,6 +69,19 @@ Choose a bright pen color for the navy slides. Right-drag to erase. Export drawi
 To reuse drawings, save the download as `local/annotations/keynote.json`, uncomment `src` in `_quarto.yml`, and render again when rendering is authorized. The annotation file refers to slide and fragment positions, so export a fresh version after structural changes and check alignment. Remove `src` to start without loading saved drawings.
 
 See [Quarto’s chalkboard documentation](https://quarto.org/docs/presentations/revealjs/presenting.html#chalkboard) for controls and restoration.
+
+## Presentation links and cover options
+
+- Slides: [soc-n.us/knmnyn-sigir-ap-keynote](https://soc-n.us/knmnyn-sigir-ap-keynote)
+- Video: [soc-n.us/knmnyn-sigir-ap-keynote-video](https://soc-n.us/knmnyn-sigir-ap-keynote-video)
+
+Both links currently resolve to this deck. The video alias opens its cover and can be updated when a recording is available. Only the slide link has a QR code. The SVG and PNG under `assets/qr/` encode the full HTTPS slide shortlink, with a white quiet zone preserved.
+
+The corrected presentation date is **Monday, 14 December 2026, Singapore**. It is set in `_quarto.yml` and shown by the shared header and cover details.
+
+The default sample uses **Quiet corner**. The alternative review deck at `cover-styles.html` also shows **Reading rail** and **Resource footer**. These are cover proposals only; the main outline is still to be agreed.
+
+To select an alternative later, change `.cover-corner` on the heading in `title-slide.qmd` to `.cover-side` or `.cover-footer`. The shared cover content and QR stay the same.
 
 ## Design references
 

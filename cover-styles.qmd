@@ -1,0 +1,21 @@
+---
+pagetitle: "Keynote cover styles"
+format:
+  revealjs:
+    theme: [default, styles/socug-dark.scss, styles/title-slide.scss]
+    footer: ""
+    progress: false
+    slide-number: false
+---
+
+## Fact Checking is Dead —<br>Long Live Fact Checking {#corner .sample-cover .cover-corner}
+
+{{< include includes/cover-details.qmd >}}
+
+## Fact Checking is Dead —<br>Long Live Fact Checking {#rail .sample-cover .cover-side}
+
+{{< include includes/cover-details.qmd >}}
+
+## Fact Checking is Dead —<br>Long Live Fact Checking {#footer .sample-cover .cover-footer}
+
+{{< include includes/cover-details.qmd >}}

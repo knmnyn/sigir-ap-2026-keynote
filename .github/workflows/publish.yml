@@ -40,6 +40,7 @@ jobs:
           quarto render "$DECK_SOURCE"
           if [ "$DECK_SOURCE" = "title-slide.qmd" ]; then
             cp _site/title-slide.html _site/index.html
+            quarto render cover-styles.qmd
           fi
           touch _site/.nojekyll
 
