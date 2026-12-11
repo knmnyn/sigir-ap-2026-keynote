@@ -1,1 +1,92 @@
-# sigir-ap-2026-keynote
+# SIGIR-AP 2026 keynote
+
+A 45-minute interactive keynote, authored in Quarto Reveal.js with SOCUG Dark styling and chalkboard annotations.
+
+**Current phase: outline. Do not render or preview the main deck until the outline is agreed.** The supplied title is “Fact Checking is Dead — Long Live Fact Checking,” by Min-Yen Kan. The interaction plan is pending. The user has separately requested one sample cover in `title-slide.qmd`.
+
+## Working files
+
+- `local/notes/outline.md`: develop the argument, timing, and audience interactions here first.
+- `local/notes/HANDOFF.md`: local context for agents sharing this checkout, including Manus.
+- `title-slide.qmd`: the separately requested sample cover, rendered with `quarto render title-slide.qmd`.
+- `index.qmd`: reserved presentation entry point, containing metadata and authoring comments only.
+- `_quarto.yml`: Reveal.js settings, 1600 × 900 canvas, and chalkboard configuration.
+- `styles/socug-dark.scss`: shared presentation theme.
+- `local/annotations/`: optional saved chalkboard drawing files.
+
+## Workflow
+
+1. Agree the central question and what the audience should take away.
+2. Develop the outline and interaction plan, accounting for the full 45 minutes.
+3. Agree the outline before drafting slides or running any render or preview command.
+4. Author slides in `index.qmd`, with concise visible text and delivery cues and sources in `::: notes` blocks.
+5. Once authorized, render and inspect every slide, including each fragment state and annotation controls.
+
+After the outline is agreed, use Quarto 1.10.18 or a compatible newer version:
+
+```sh
+quarto preview index.qmd
+quarto render
+```
+
+The main deck will render to `_site/index.html`. The sample renders to `_site/title-slide.html`. Serve or distribute the **whole `_site/` directory**, including each HTML file's supporting `_files/` directory and `assets/`. Chalkboard requires external supporting files, so resource embedding is disabled.
+
+## Build and publish with GitHub Pages
+
+The workflow in `.github/workflows/publish.yml` installs Quarto 1.10.18, renders the selected source, and publishes `_site/` with all supporting assets. During the outline phase, `DECK_SOURCE` is `title-slide.qmd`, and the workflow copies its HTML to the site’s `index.html`. It does not render the main deck.
+
+One-time setup on GitHub:
+
+1. Open this repository’s **Settings → Pages**.
+2. Under **Build and deployment → Source**, choose **GitHub Actions**.
+3. Push the presentation source to `main`, or open **Actions → Publish keynote to GitHub Pages → Run workflow**.
+4. Open the deployment URL shown by the successful run. With the default project domain it should be `https://knmnyn.github.io/sigir-ap-2026-keynote/`.
+
+To update the hosted sample, edit `title-slide.qmd` or its theme, commit, and push to `main`. After the outline is approved and the main slides are ready, change `DECK_SOURCE` in the workflow to `index.qmd`. Subsequent pushes build and publish the main deck. You do not need to commit generated HTML or maintain a `gh-pages` branch.
+
+GitHub Actions starts from committed source, so the Git-ignored `local/` directories never enter its checkout. Do not add private material to presentation source or its speaker notes: rendered speaker notes are visible in the public HTML.
+
+References: [Quarto on GitHub Pages](https://quarto.org/docs/publishing/github-pages.html), [GitHub Pages custom workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
+
+## Annotation controls
+
+| Key | Action |
+| --- | --- |
+| `C` | Toggle drawing over the current slide |
+| `B` | Toggle a separate chalkboard |
+| `X` / `Y` | Cycle drawing colors forward / backward |
+| `D` | Download drawings as `chalkboard.json` |
+| `Delete` | Clear drawings on the current slide |
+| `Backspace` | Reset all drawings |
+| `S` | Open speaker view |
+| `F` | Toggle fullscreen |
+| `M` | Open the slide menu |
+
+Choose a bright pen color for the navy slides. Right-drag to erase. Export drawings with `D` before ending a session. Do not rely on browser storage as a backup.
+
+To reuse drawings, save the download as `local/annotations/keynote.json`, uncomment `src` in `_quarto.yml`, and render again when rendering is authorized. The annotation file refers to slide and fragment positions, so export a fresh version after structural changes and check alignment. Remove `src` to start without loading saved drawings.
+
+See [Quarto’s chalkboard documentation](https://quarto.org/docs/presentations/revealjs/presenting.html#chalkboard) for controls and restoration.
+
+## Design references
+
+SOCUG Dark supplies the navy `#153A75` background, Century Gothic typography, orange `#DD7921` accent, and NUS Computing branding. `assets/nus-computing.png` is the original logo from the template, with its proportions preserved. Century Gothic falls back to Arial or Helvetica when unavailable.
+
+The local CP4285 slides inform the 1600 × 900 Reveal.js canvas, layered SCSS theme, speaker notes, and chalkboard workflow. This keynote uses its own theme rather than inheriting the course’s light backgrounds or course-specific content conventions.
+
+The general Presentations guidelines govern writing, sources, layout, and visual review. SOCUG Dark governs the specific visual style. Quarto in this repository is the requested authoring format and destination.
+
+## Local-only working material
+
+The following directories exist **only in the local checkout** and are excluded from Git by `/local/` in `.gitignore`. They will not appear in GitHub, a fresh clone, or a Git backup of this repository:
+
+| Directory | Local contents |
+| --- | --- |
+| `local/notes/` | Working outline, literature summaries, planning and discussion notes |
+| `local/references/` | Downloaded papers, extracted text, and source records |
+| `local/annotations/` | Saved chalkboard drawings and session backups |
+| `local/build/` | Temporary checks and local review scripts |
+
+Suggested note files are `local/notes/outline.md`, `bibliography-review.md`, `conference-style.md`, and `HANDOFF.md`. Share the complete local directory directly with Manus if those notes are needed; a public Git clone will not include them.
+
+Public presentation source, theme, branding assets, and this README stay outside `local/`. Do not force-add files from `local/`, copy working notes into public files, or place private content in public slide speaker notes. Keep a separate local backup if needed. Restoring drawings through `chalkboard.src` includes them in the rendered deck, so enable that only when those drawings are intended for the presentation.

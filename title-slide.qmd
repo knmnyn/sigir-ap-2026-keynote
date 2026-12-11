@@ -1,0 +1,27 @@
+---
+pagetitle: "Fact Checking is Dead — Long Live Fact Checking"
+format:
+  revealjs:
+    theme: [default, styles/socug-dark.scss, styles/title-slide.scss]
+    footer: ""
+    progress: false
+    slide-number: false
+---
+
+# Fact Checking is Dead —<br>Long Live Fact Checking {.sample-cover}
+
+::: {.cover-event}
+SIGIR-AP 2026 Keynote
+:::
+
+::: {.cover-author}
+Min-Yen Kan
+:::
+
+::: {.cover-affiliation}
+National University of Singapore
+:::
+
+::: {.cover-location}
+Mon, 14 Sep 2026, Singapore
+:::

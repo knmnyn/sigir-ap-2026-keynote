@@ -1,0 +1,56 @@
+/*-- scss:rules --*/
+// Sample cover only. The main deck remains in the outline phase.
+.reveal .slides section.sample-cover {
+  top: 0 !important;
+  text-align: left;
+  height: 900px;
+  padding: 0;
+}
+
+.reveal .sample-cover h1 {
+  position: absolute;
+  top: 240px;
+  left: 0;
+  width: 1500px;
+  margin: 0;
+  padding-bottom: 38px;
+  border-bottom: 5px solid #dd7921;
+  color: #ffffff;
+  font-size: 80px;
+  font-weight: 600;
+  line-height: 1.18;
+  letter-spacing: -1px;
+}
+
+.reveal .sample-cover .cover-event {
+  position: absolute;
+  top: 140px;
+  color: #ffc58f;
+  font-size: 27px;
+  letter-spacing: 0.05em;
+}
+
+.reveal .sample-cover .cover-author {
+  position: absolute;
+  top: 535px;
+  font-size: 40px;
+}
+
+.reveal .sample-cover .cover-affiliation {
+  position: absolute;
+  top: 600px;
+  color: #d1d9e8;
+  font-size: 29px;
+}
+
+.reveal .sample-cover .cover-location {
+  position: absolute;
+  top: 730px;
+  color: #d1d9e8;
+  font-size: 25px;
+  font-style: italic;
+}
+
+.reveal .sample-cover p {
+  margin: 0;
+}

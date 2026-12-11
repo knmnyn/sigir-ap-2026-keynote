@@ -1,0 +1,49 @@
+project:
+  type: default
+  output-dir: _site
+  render:
+    - index.qmd
+    - title-slide.qmd
+  resources:
+    - assets/
+
+lang: en
+date: 2026-09-14
+date-format: "ddd, DD MMM YYYY"
+location: Singapore
+
+format:
+  revealjs:
+    theme: [default, styles/socug-dark.scss]
+    width: 1600
+    height: 900
+    margin: 0.06
+    center: false
+    slide-level: 2
+    slide-number: c/t
+    show-slide-number: speaker
+    controls: true
+    progress: true
+    hash: true
+    navigation-mode: linear
+    transition: slide
+    background-transition: none
+    incremental: false
+    smaller: false
+    scrollable: false
+    menu: true
+    chalkboard:
+      theme: chalkboard
+      buttons: true
+      boardmarker-width: 4
+      chalk-width: 7
+      # To restore exported drawings, save the file first, then uncomment:
+      # src: local/annotations/keynote.json
+    embed-resources: false
+    logo: assets/nus-computing.png
+    include-before-body: includes/presentation-header.html
+    footer: "SIGIR-AP 2026"
+    code-line-numbers: true
+    highlight-style: github-dark
+    pdf-separate-fragments: false
+    slide-tone: false

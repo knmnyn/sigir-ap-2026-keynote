@@ -1,0 +1,9 @@
+.DS_Store
+.quarto/
+_site/
+**/*.quarto_ipynb
+
+# Private working material. Never commit the contents.
+/local/
+
+/.quarto/

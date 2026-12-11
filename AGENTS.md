@@ -1,0 +1,17 @@
+# Repository instructions
+
+- Prefix Git commit messages with `OpenAI (via Min): `.
+- This is a 45-minute interactive SIGIR-AP keynote authored in Quarto Reveal.js.
+- Use the speaker-specified presentation date: Monday, 14 September 2026, Singapore.
+- Current phase: develop `local/notes/outline.md` with the user. The supplied keynote is “Fact Checking is Dead — Long Live Fact Checking,” by Min-Yen Kan.
+- Do not draft slide content, render, or preview slides until the user agrees the outline.
+- Exception explicitly requested by the user: prepare and render `title-slide.qmd` as a single sample cover. This does not authorize rendering or drafting the remaining deck.
+- Apply the general Presentations guidelines for narrative, writing, sources, layout, and review. Apply SOCUG Dark for specific style constraints.
+- Use the local CP4285 slides as a reference for Quarto structure and annotation delivery, without importing course-specific content requirements.
+- Keep chalkboard enabled and `embed-resources: false`. When rendered output is delivered, include its supporting asset directory.
+- Budget interaction instructions, audience response, synthesis, and transitions within the 45-minute plan. Confirm whether closing Q&A shares that slot when developing the outline.
+
+- Keep working notes, outlines, literature summaries, downloaded references, and annotation backups under Git-ignored `local/`. Never force-add them or copy private research notes into public slide notes. The README documents the local-only directories.
+- This checkout may be shared with a Manus agent. Read `local/notes/HANDOFF.md` when available for current context. It is intentionally absent from a fresh public clone.
+- Before editing, inspect Git status and read the current file. Preserve changes made by another agent. Coordinate overlapping work in the local handoff and do not overwrite or revert another agent's edits.
+- GitHub Pages uses `.github/workflows/publish.yml`. Keep its build target at `title-slide.qmd` until the main outline is agreed and the remaining slides are ready.

@@ -1,0 +1,20 @@
+---
+title: "Fact Checking is Dead — Long Live Fact Checking"
+subtitle: "SIGIR-AP 2026 Keynote"
+author: "Min-Yen Kan"
+institute: "National University of Singapore"
+---
+
+<!--
+OUTLINE PHASE: do not render or preview this file yet.
+
+Develop local/notes/outline.md with the user first. The keynote is 45 minutes and interactive.
+The supplied abstract establishes the title and topic. Develop and agree the
+narrative, interaction plan, and timing before authoring the rest of the deck.
+This file deliberately contains no body slides.
+
+After outline approval, author the slides here. Use # for section dividers,
+## for body slides, and ::: notes blocks for delivery cues and sources.
+Keep interaction instructions on the relevant slide and facilitation details
+in notes. Budget audience response and discussion time inside the 45 minutes.
+-->

@@ -1,0 +1,70 @@
+name: Publish keynote to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+env:
+  # Outline phase: publish only the explicitly requested cover sample.
+  # After outline approval and slide authoring, change this to index.qmd.
+  DECK_SOURCE: title-slide.qmd
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - name: Check out public presentation source
+        uses: actions/checkout@v6
+
+      - name: Install Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: 1.10.18
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Render the selected presentation
+        run: |
+          quarto render "$DECK_SOURCE"
+          if [ "$DECK_SOURCE" = "title-slide.qmd" ]; then
+            cp _site/title-slide.html _site/index.html
+          fi
+          touch _site/.nojekyll
+
+      - name: Check publish directory
+        run: |
+          test -f _site/index.html
+          test ! -d _site/local
+          test ! -d _site/notes
+          test ! -d _site/references
+
+      - name: Upload rendered presentation and supporting assets
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
