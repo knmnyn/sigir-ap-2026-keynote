@@ -18,3 +18,124 @@ After outline approval, author the slides here. Use # for section dividers,
 Keep interaction instructions on the relevant slide and facilitation details
 in notes. Budget audience response and discussion time inside the 45 minutes.
 -->
+
+## ⚠️ This is a Participatory Keynote
+
+Scan the QR code
+
+## The Information Gyroscope {#igyro .muted-background background-image="assets/gyroscope-storm-bridge.png" data-bg-overlay="0.72" data-ken-burns="out" data-kb-duration="30" data-kb-scale="1.10" data-kb-origin="35% 50%" data-bg-caption="Image: Nano Banana 3" data-bg-caption-link="#/ai-image-generation-prompts" data-bg-caption-alpha="0.85"}
+
+## What is Fact Checking?
+
+It's about verifying claims.
+
+Supported, Unsupported, Not Enough Information 
+
+So why is Fact Checking dead?
+
+## For Want of a Nail
+
+* For want of a nail, the shoe was lost;
+* For want of a shoe, the horse was lost;
+* For want of a horse, the rider was lost;
+* For want of a rider, the battle was lost;
+* For want of a battle, the kingdom was lost—
+
+And all for the want of a horseshoe nail.
+
+## For Want of a good RAG
+
+* Facts retrieved within $n$ documents 
+* They must be reranked within $k$
+* They must be presented within a generated summary
+* The user must consider the evidence 
+* The user must be convinced 
+* The user must act 
+
+Where a user can be human or alien
+
+## AI Chasm of Death
+
+Going to the right, getting more expert
+Gap is growing wider, the chasm harder to cross
+
+Commoditisation of the middle - Illusion of competency
+
+**Dunning-Kruger**: Playing to people with low competence in a task may overestimate their ability, partly because they lack the skills needed to recognise their mistakes.
+
+## { .no-master .bsod background-color="#0000FF" }
+
+:::: {.bsod-screen}
+
+::: {.bsod-label}
+[Windows]{.bsod-badge}
+:::
+
+An error has occurred. To continue:
+
+Press Enter to return to Windows, or
+
+Press CTRL+ALT+DEL to restart your computer. If you do this,\
+you will lose any unsaved information in all open applications.
+
+Error: FAC7 : C4EC : DEAD : BEEF
+
+::: {.bsod-prompt}
+Press any key to continue \_
+:::
+
+::::
+
+# Outline 1 
+
+## TL;DR: It's complicated
+
+The misinformation gap is widening
+
+Making our citizenry more critical is necessary
+
+## What is Fact
+
+# Outline 2
+
+## Slide 2 in Section 2
+
+# Outline 3
+
+## Conclusion 
+
+# References {visibility=uncounted}
+
+## References, 1 {#main-references .smaller .scrollable visibility=uncounted}
+
+1. Abbas, F., Chesterman, S., & Putra, E. N. (2026). *Beyond falsehoods 2026: Global trends in the regulation of misinformation and disinformation* [Technical report]. Centre for Trusted Internet and Community, National University of Singapore. [https://ctic.nus.edu.sg/igyro/Beyond-Falsehoods-2026-Report.pdf](https://ctic.nus.edu.sg/igyro/Beyond-Falsehoods-2026-Report.pdf)
+
+2. Abbas, F., Chesterman, S., & Taeihagh, A. (2026). Building trust in the generative AI era: A systematic review of global regulatory frameworks to combat the risks of mis-, dis-, and mal-information. *AI & Society, 41*, 3913–3950. [https://doi.org/10.1007/s00146-025-02698-9](https://doi.org/10.1007/s00146-025-02698-9)
+
+3. Huang, Y., Zhang, S., Lakshmanan, L. V. S., Lin, W., Xiao, X., & Tang, B. (2024). Efficient and effective algorithms for a family of influence maximization problems with a matroid constraint. *Proceedings of the VLDB Endowment, 18*(2), 117–129. [https://doi.org/10.14778/3705829.3705833](https://doi.org/10.14778/3705829.3705833)
+
+4. Jaidka, K., Chen, T., Chesterman, S., Hsu, W., Kan, M.-Y., Kankanhalli, M., Lee, M. L., Seres, G., Sim, T., Taeihagh, A., Tung, A., Xiao, X., & Yue, A. (2025). Misinformation, disinformation, and generative AI: Implications for perception and policy. *Digital Government: Research and Practice, 6*(1), Article 11. [https://doi.org/10.1145/3689372](https://doi.org/10.1145/3689372)
+
+## References, 2 {#main-references .smaller .scrollable visibility=uncounted}
+
+5. Jaidka, K., Mujtahid, I. B. I., Qi, P., Aneja, H., Mukerjee, S., Hsu, W., Lee, M. L., & Chen, T. (2026). *Chatbot engagement does not always beget metalearning: Evidence from three countries* [Preprint]. arXiv. [https://doi.org/10.48550/arXiv.2609.32739](https://doi.org/10.48550/arXiv.2609.32739)
+
+6. Koch, I., Lim, N., & Salazar, D. F. (n.d.). *Consumer trust signals in credence goods markets: A field experimental study* [Unpublished working paper]. [https://sites.google.com/view/diegosalazar55/home/research](https://sites.google.com/view/diegosalazar55/home/research)
+
+7. Shen, Z., Fan, S., Xu, D., Sim, T., & Kankanhalli, M. (2026). Modeling human responses to multimodal AI content. *Computer, 59*(7), 34–44. [https://doi.org/10.1109/MC.2026.3683417](https://doi.org/10.1109/MC.2026.3683417)
+
+8. Tan, L., Li, S., Kankanhalli, M., & Tan, R. T. (2026). Aggregating diverse cue experts for AI-generated image detection. *Proceedings of the AAAI Conference on Artificial Intelligence, 40*(11), 9314–9322. [https://doi.org/10.1609/aaai.v40i11.37890](https://doi.org/10.1609/aaai.v40i11.37890)
+
+## References, 3 {#main-references .smaller .scrollable visibility=uncounted}
+
+9. Wang, T., Cheng, H., Liu, M.-H., & Kankanhalli, M. (2025). FractalForensics: Proactive deepfake detection and localization via fractal watermarks. In *Proceedings of the 33rd ACM International Conference on Multimedia* (pp. 7210–7219). Association for Computing Machinery. [https://doi.org/10.1145/3746027.3754544](https://doi.org/10.1145/3746027.3754544)
+
+10. Yue, A., Yu, J., & Loh, R. S. M. (2026). Governing for digital resilience: Rethinking inclusion for WSIS+20 and beyond. *Policy & Internet, 18*(4), Article e70067. [https://doi.org/10.1002/poi3.70067](https://doi.org/10.1002/poi3.70067)
+
+# Appendix {visibility=uncounted}
+
+## AI Image Generation Prompts {#ai-image-generation-prompts .background-source visibility=uncounted}
+
+| Slide | Generator | Prompt |
+| :--- | :--- | :--- |
+| [The Information Gyroscope](#igyro) | Nano Banana 3 | [View prompt](assets/prompts/igyro-nano-banana-3.txt) |

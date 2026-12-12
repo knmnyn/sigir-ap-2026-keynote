@@ -1,0 +1,54 @@
+<script>
+// Transfer per-slide parameters to Reveal's separate background layer.
+(() => {
+  function configure() {
+    // Defaults live only in the SCSS master tokens; JS sets valid overrides.
+    const setNumber = (element, property, value, min, max, unit = "") => {
+      const parsed = Number.parseFloat(value);
+      if (Number.isFinite(parsed)) {
+        element.style.setProperty(property, `${Math.min(max, Math.max(min, parsed))}${unit}`);
+      } else element.style.removeProperty(property);
+    };
+    for (const slide of Reveal.getSlides()) {
+      if (!slide.classList.contains("muted-background")) continue;
+      const background = Reveal.getSlideBackground(slide);
+      if (!background) continue;
+      background.classList.add("muted-background");
+      const params = slide.dataset;
+      setNumber(background, "--bg-overlay", params.bgOverlay, 0, 1);
+      setNumber(background, "--kb-duration", params.kbDuration, 1, 300, "s");
+      setNumber(background, "--kb-scale", params.kbScale, 1, 1.3);
+      const origin = params.kbOrigin;
+      if (origin && CSS.supports("transform-origin", origin)) {
+        background.style.setProperty("--kb-origin", origin);
+      } else background.style.removeProperty("--kb-origin");
+      background.classList.remove("kb-in", "kb-out");
+      const motion = params.kenBurns || "out";
+      if (motion === "in" || motion === "out") background.classList.add(`kb-${motion}`);
+      slide.querySelector(":scope > .background-attribution")?.remove();
+      const caption = params.bgCaption ?? (params.bgAttribution ? `Image: ${params.bgAttribution}` : "");
+      setNumber(slide, "--bg-caption-alpha", params.bgCaptionAlpha, 0, 1);
+      if (caption) {
+        const credit = document.createElement("div");
+        credit.className = "background-caption background-attribution";
+        credit.append(caption);
+        const link = params.bgCaptionLink || params.bgAttributionLink || "";
+        if (link.startsWith("#/") || /^https?:\/\//i.test(link)) {
+          const anchor = document.createElement("a");
+          anchor.href = link;
+          anchor.textContent = "prompt";
+          credit.append(" · ", anchor);
+        }
+        slide.append(credit);
+      }
+    }
+  }
+  function setup() {
+    if (!window.Reveal) return;
+    Reveal.on("ready", configure);
+    if (Reveal.isReady()) configure();
+  }
+  if (document.readyState === "complete") setup();
+  else window.addEventListener("load", setup, { once: true });
+})();
+</script>

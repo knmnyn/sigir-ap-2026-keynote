@@ -1,0 +1,69 @@
+<script>
+// PC-speaker-style double chirp recreation, not an original BIOS recording.
+// BIOS tones vary by machine. No OS WAV file or remote audio is used.
+(() => {
+  if (new URLSearchParams(location.search).has("print-pdf")) return;
+  let context;
+  let active = false;
+  let pending = false;
+  let tones = [];
+
+  function stop() {
+    for (const tone of tones) {
+      try { tone.stop(); } catch (_) { /* Already ended. */ }
+      tone.disconnect();
+    }
+    tones = [];
+  }
+
+  function play() {
+    if (!active || !pending || context?.state !== "running") return;
+    pending = false;
+    const now = context.currentTime;
+    for (const offset of [0, 0.18]) {
+      const start = now + offset;
+      const envelope = context.createGain();
+      envelope.gain.setValueAtTime(0, start);
+      envelope.gain.linearRampToValueAtTime(0.06, start + 0.003);
+      envelope.gain.setValueAtTime(0.06, start + 0.087);
+      envelope.gain.linearRampToValueAtTime(0, start + 0.09);
+      envelope.connect(context.destination);
+      const tone = context.createOscillator();
+      tone.type = "square";
+      tone.frequency.value = 880;
+      tone.connect(envelope);
+      tone.start(start);
+      tone.stop(start + 0.09);
+      tone.onended = () => envelope.disconnect();
+      tones.push(tone);
+    }
+  }
+
+  function unlock() {
+    const AudioContext = window.AudioContext || window.webkitAudioContext;
+    if (!AudioContext) return;
+    context ||= new AudioContext();
+    context.resume().then(play).catch(() => {});
+  }
+
+  function update() {
+    const next = !!Reveal.getCurrentSlide()?.classList.contains("bsod");
+    if (next === active) return;
+    stop();
+    active = next;
+    pending = next;
+    play();
+  }
+
+  function setup() {
+    if (!window.Reveal) return;
+    Reveal.on("ready", update);
+    Reveal.on("slidechanged", update);
+    if (Reveal.isReady()) update();
+    document.addEventListener("pointerdown", unlock, { capture: true });
+    document.addEventListener("keydown", unlock, { capture: true });
+  }
+  if (document.readyState === "complete") setup();
+  else window.addEventListener("load", setup, { once: true });
+})();
+</script>

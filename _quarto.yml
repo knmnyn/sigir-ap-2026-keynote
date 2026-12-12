@@ -19,13 +19,15 @@ video-url: "https://soc-n.us/knmnyn-sigir-ap-keynote-video"
 format:
   revealjs:
     theme: [default, styles/socug-light.scss]
+    css: styles/fonts.css
     width: 1600
     height: 900
     margin: 0.06
     center: false
     slide-level: 2
+    # Reveal computes current/total dynamically; hidden and uncounted slides are excluded.
     slide-number: c/t
-    show-slide-number: speaker
+    show-slide-number: all
     controls: true
     progress: true
     hash: true
@@ -44,9 +46,12 @@ format:
       # To restore exported drawings, save the file first, then uncomment:
       # src: local/annotations/keynote.json
     embed-resources: false
-    logo: assets/nus-computing-light.png
+    logo: assets/nus-computing-transparent.png
     include-before-body: includes/presentation-header.html
-    footer: "SIGIR-AP 2026"
+    include-after-body:
+      - includes/bsod-audio.html
+      - includes/background-effects.html
+      - includes/header-navigation.html
     code-line-numbers: true
     highlight-style: github
     pdf-separate-fragments: false

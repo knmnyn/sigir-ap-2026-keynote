@@ -1,0 +1,64 @@
+<script>
+(() => {
+  function setup() {
+    if (!window.Reveal) return;
+    function update() {
+      const header = document.querySelector(".presentation-header");
+      if (!header) return;
+      // Leave Reveal's native counter in place for its plugins; mirror its text.
+      const counter = document.querySelector(".reveal .slide-number");
+      if (counter) requestAnimationFrame(() => {
+        header.querySelector(".presentation-counter").textContent = counter.textContent.trim();
+      });
+      const nav = header.querySelector(".presentation-breadcrumbs");
+      nav.replaceChildren();
+      const slide = Reveal.getCurrentSlide();
+      if (!slide || slide.id === "title-slide" || slide.classList.contains("sample-cover")) return;
+      const stack = slide.parentElement;
+      const section = stack?.classList.contains("stack")
+        ? stack.querySelector(":scope > section.level1") : null;
+      const parentTitle = section?.querySelector("h1")?.textContent.trim();
+      const crumb = document.createElement("a");
+      crumb.className = "breadcrumb-section";
+      crumb.textContent = parentTitle || "Keynote";
+      crumb.title = crumb.textContent;
+      crumb.href = `#/${section?.id || "title-slide"}`;
+      nav.append(crumb);
+      // Beamer-style mini-navigation for the current section's counted slides.
+      const slides = Reveal.getSlides().filter(item =>
+        item.id !== "title-slide" && !["hidden", "uncounted"].includes(item.dataset.visibility)
+      );
+      const current = slides.indexOf(slide);
+      if (current < 0) return;
+      let start = current;
+      while (start > 0 && !slides[start].classList.contains("level1")) start--;
+      let end = current + 1;
+      while (end < slides.length && !slides[end].classList.contains("level1")) end++;
+      const progress = document.createElement("span");
+      progress.className = "breadcrumb-progress";
+      progress.setAttribute("role", "group");
+      progress.setAttribute("aria-label", "Slides in this section");
+      for (let index = start; index < end; index++) {
+        const target = slides[index];
+        if (!target.id) target.id = `header-slide-${index + 1}`;
+        const label = target.querySelector(":scope > h1, :scope > h2")?.textContent.trim()
+          || (target.classList.contains("bsod") ? "Error-screen interlude" : `Slide ${index + 1}`);
+        const status = index < current ? "completed" : index === current ? "current" : "upcoming";
+        const dot = document.createElement("a");
+        dot.className = `breadcrumb-dot is-${status}`;
+        dot.href = `#/${target.id}`;
+        dot.title = `${label} (${status})`;
+        dot.setAttribute("aria-label", dot.title);
+        if (index === current) dot.setAttribute("aria-current", "step");
+        progress.append(dot);
+      }
+      nav.append(progress);
+    }
+    Reveal.on("ready", update);
+    Reveal.on("slidechanged", update);
+    if (Reveal.isReady()) update();
+  }
+  if (document.readyState === "complete") setup();
+  else window.addEventListener("load", setup, { once: true });
+})();
+</script>

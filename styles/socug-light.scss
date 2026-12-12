@@ -28,19 +28,146 @@ $code-color: $socug-navy;
 $code-block-bg: #f2f5f9;
 
 /*-- scss:rules --*/
+// Fitted 16:9 master frame. All chrome geometry scales with this frame.
+// Slide content uses Reveal's own --slide-height in its scaled coordinate space.
+:root {
+  --master-width: min(100vw, 177.777778vh);
+  --master-height: min(100vh, 56.25vw);
+  --master-left: calc((100vw - var(--master-width)) / 2);
+  --master-top: calc((100vh - var(--master-height)) / 2);
+  --master-gutter: calc(var(--master-width) * 0.02125);
+  --header-top: calc(var(--master-height) * 0.031111111);
+  --header-font-size: calc(var(--master-height) * 0.015555556);
+  --header-line-height: 1.3;
+  --header-columns: minmax(0, 15fr) minmax(0, 25fr) minmax(0, 50fr) minmax(0, 10fr);
+  --section-label-width: calc(var(--master-width) * 0.1);
+  --logo-width: calc(var(--master-width) * 0.1875);
+  --logo-gap: calc(var(--master-height) * 0.02);
+  --title-strip-bottom: calc(var(--master-height) * 0.046666667);
+  --breadcrumb-dot-size: 0.571429em; // Scales with the header font (8px at 1600×900).
+  --breadcrumb-dot-gap: 0.428571em;
+  --bg-overlay: 0.72;
+  --bg-caption-alpha: 0.85;
+  --kb-scale: 1.10;
+  --kb-duration: 30s;
+  --kb-origin: 50% 50%;
+}
+
 .presentation-header {
   position: fixed;
-  top: 28px;
-  left: 34px;
+  top: calc(var(--master-top) + var(--header-top));
+  left: calc(var(--master-left) + var(--master-gutter));
+  right: calc(var(--master-left) + var(--master-gutter));
   z-index: 20;
   color: $socug-muted;
-  font-family: "Century Gothic", Arial, Helvetica, sans-serif;
-  font-size: 18px;
-  line-height: 1.3;
+  font-family: $font-family-sans-serif;
+  font-size: var(--header-font-size);
+  line-height: var(--header-line-height);
+  display: grid;
+  grid-template-columns: var(--header-columns);
+  column-gap: 0;
+  text-align: left;
+  align-items: center;
+}
+
+.presentation-header .presentation-venue {
+  text-align: left;
+  white-space: nowrap;
+}
+
+.presentation-breadcrumbs {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 0.571429em;
+  min-width: 0;
+  overflow: hidden;
+
+  .breadcrumb-section {
+    flex: 0 0 var(--section-label-width);
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: inherit;
+    text-decoration: none;
+  }
+
+  a:hover, a:focus-visible {
+    text-decoration: underline;
+  }
+
+  .breadcrumb-progress {
+    display: flex;
+    align-items: center;
+    flex: 0 0 auto;
+    gap: var(--breadcrumb-dot-gap);
+    padding: 0.285714em;
+    max-width: calc(100% - var(--section-label-width) - 0.571429em);
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .breadcrumb-dot {
+    display: block;
+    flex: 0 0 var(--breadcrumb-dot-size);
+    width: var(--breadcrumb-dot-size);
+    height: var(--breadcrumb-dot-size);
+    box-sizing: border-box;
+    border: 0.071429em solid currentColor;
+    border-radius: 50%;
+    background: transparent;
+    color: inherit;
+    text-decoration: none;
+
+    &.is-completed {
+      color: #b8b8b8;
+      background: currentColor;
+    }
+
+    &.is-current {
+      color: #ffffff;
+      background: currentColor;
+      border-color: $socug-muted;
+    }
+
+    &:focus-visible {
+      outline: 0.142857em solid $socug-navy;
+      outline-offset: 0.142857em;
+    }
+  }
+}
+
+.presentation-counter {
+  text-align: right;
+  white-space: nowrap;
+}
+
+// Follow Reveal's active slide so the title uses a footer instead of a header.
+body:has(.reveal #title-slide.present) .presentation-header {
+  top: auto;
+  bottom: calc(var(--master-top) + var(--title-strip-bottom));
+}
+
+// Opt out of shared branding on a slide with: ## Title {.no-master}
+body:has(.reveal .no-master.present) {
+  .presentation-header,
+  .reveal .slide-logo,
+  .reveal .footer,
+  .reveal .slide-number {
+    display: none !important;
+  }
 }
 
 .reveal .slides section {
   box-sizing: border-box;
+}
+
+// Ordinary Markdown slides need space below the fixed event header and logo.
+// Leave centred section dividers and the separately positioned covers alone.
+.reveal .slides section.slide.level2:not(.center):not(.sample-cover):not(.bsod) {
+  padding-top: calc(var(--slide-height, 900px) * 0.155555556);
+  padding-bottom: calc(var(--slide-height, 900px) * 0.055555556);
 }
 
 .reveal h1,
@@ -51,8 +178,8 @@ $code-block-bg: #f2f5f9;
 }
 
 .reveal .slide h2 {
-  // Reserve clear space for the template's upper-right logo.
-  padding-right: 340px;
+  // Titles sit below the logo, so they can use the full content width.
+  padding-right: 0;
   margin-bottom: 0.65em;
 }
 
@@ -66,7 +193,7 @@ $code-block-bg: #f2f5f9;
 }
 
 .reveal #title-slide .title {
-  max-width: 1250px;
+  max-width: 78.125%;
   margin-top: 1.1em;
   padding-bottom: 0.3em;
   border-bottom: 5px solid $socug-orange;
@@ -89,21 +216,24 @@ $code-block-bg: #f2f5f9;
 }
 
 .reveal .slide-logo {
-  top: 24px !important;
-  right: 30px !important;
+  // Quarto injects logo styles after the theme; override only that boundary.
+  position: fixed !important;
+  top: calc(var(--master-top) + var(--header-top) + var(--header-font-size) * var(--header-line-height) + var(--logo-gap)) !important;
+  right: calc(var(--master-left) + var(--master-gutter)) !important;
   bottom: auto !important;
-  max-height: 90px !important;
-  max-width: 340px !important;
-  width: auto;
-  height: auto;
+  margin: 0 !important;
+  max-width: var(--logo-width) !important;
+  max-height: none !important;
+  width: var(--logo-width) !important;
+  height: auto !important;
 }
 
-.reveal .footer {
-  color: $socug-muted;
-  font-size: 0.5em;
+// Keep the native counter in the DOM for Quarto; header-navigation mirrors it.
+.reveal .footer,
+.reveal .slide-number {
+  display: none !important;
 }
 
-.reveal .slide-number,
 .reveal .controls,
 .reveal .progress {
   color: $socug-navy;
@@ -147,4 +277,154 @@ $code-block-bg: #f2f5f9;
 
 .reveal .annotation-space {
   min-height: 400px;
+}
+
+// Shared appendix registry: add one Markdown table row per generated image.
+.reveal .background-source {
+  text-align: left;
+
+  table {
+    table-layout: fixed;
+
+    th, td {
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th:first-child { width: 50%; }
+    th:nth-child(2), th:nth-child(3) { width: 25%; }
+  }
+}
+
+// Muted photographic backgrounds; parameters are set on the slide heading.
+.reveal .slide-background.muted-background {
+  overflow: hidden;
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, var(--bg-overlay));
+    pointer-events: none;
+  }
+
+  .slide-background-content {
+    transform-origin: var(--kb-origin);
+  }
+
+  &.present.kb-in .slide-background-content {
+    animation: keynote-kb-in var(--kb-duration) linear both;
+  }
+
+  &.present.kb-out .slide-background-content {
+    animation: keynote-kb-out var(--kb-duration) linear both;
+  }
+}
+
+@keyframes keynote-kb-in {
+  from { transform: scale(1); }
+  to { transform: scale(var(--kb-scale)); }
+}
+
+.reveal .muted-background .background-caption {
+  position: absolute;
+  bottom: calc(var(--slide-height, 900px) * 0.013333333);
+  right: 0;
+  max-width: 40%;
+  padding: 0.375em 0.75em;
+  border-radius: 0.5em;
+  background: rgba(255, 255, 255, var(--bg-caption-alpha));
+  color: $socug-muted;
+  font-size: 0.4em;
+  line-height: 1.3;
+  text-align: right;
+}
+
+@keyframes keynote-kb-out {
+  from { transform: scale(var(--kb-scale)); }
+  to { transform: scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce), print {
+  .reveal .slide-background.muted-background .slide-background-content {
+    animation: none !important;
+    transform: none !important;
+  }
+}
+
+// Blue-screen interlude; bsod-audio.html plays its entry sound.
+// Combine with .no-master to hide shared branding.
+body:has(.reveal .bsod.present) {
+  .reveal .slide-background.present {
+    background-color: #0000ff;
+  }
+
+  .reveal .controls,
+  .reveal .progress {
+    visibility: hidden;
+  }
+
+  // Cancel both the outgoing slide and incoming BSOD animation.
+  .reveal .slides section,
+  .reveal .slide-background {
+    transition: none !important;
+  }
+}
+
+.reveal .slides section.bsod {
+  padding: calc(var(--slide-height, 900px) * 0.077777778) 4.0625%;
+  color: #ffffff;
+  font-family: "IBM VGA 8x16", "Lucida Console", monospace;
+  font-synthesis: none;
+  font-size: 32px;
+  font-weight: 400;
+  line-height: 1;
+
+  h2:empty {
+    display: none;
+  }
+
+  h1, h2, h3, strong, a, code {
+    color: inherit;
+    font-family: inherit;
+  }
+
+  p {
+    margin: 0 0 1em;
+  }
+
+  .bsod-screen {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80ch;
+    max-width: 93.75%;
+  }
+
+  .bsod-label,
+  .bsod-prompt {
+    text-align: center;
+  }
+
+  .bsod-badge {
+    color: #0000ff;
+    background: #c0c0c0;
+    padding: 0 0.5ch;
+  }
+
+  ul {
+    display: block;
+    margin: 0 0 1em;
+    padding-left: 3ch;
+    list-style-type: "* ";
+  }
+
+  li {
+    padding-left: 0;
+  }
+
+  .bsod-prompt p {
+    margin-bottom: 0;
+  }
 }

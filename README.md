@@ -83,9 +83,48 @@ The default sample uses **Quiet corner**. The alternative review deck at `cover-
 
 To select an alternative later, change `.cover-corner` on the heading in `title-slide.qmd` to `.cover-side` or `.cover-footer`. The shared cover content and QR stay the same.
 
+The master header and logo use relative coordinates inside a fitted 16:9 frame. Shared geometry and effect defaults are defined once in `styles/socug-light.scss`. The VGA font is loaded through `styles/fonts.css` so its URL is independent of Quarto’s generated theme path.
+
+## Muted image backgrounds
+
+Add `.muted-background` and Quarto's native `background-image` attribute to a slide heading. Optional parameters:
+
+| Parameter | Default | Meaning |
+| --- | --- | --- |
+| `data-bg-overlay` | `0.72` | White overlay opacity, from `0` (clear image) to `1` (white) |
+| `data-ken-burns` | `out` | `in`, `out`, or `none` |
+| `data-kb-duration` | `30` | Motion duration in seconds; finishes and holds |
+| `data-kb-scale` | `1.10` | Maximum image scale; `1.10` means 110% |
+| `data-kb-origin` | `50% 50%` | Zoom focal point: horizontal and vertical percentages |
+| `data-bg-caption` | none | Caption text, shown verbatim in a rounded panel at bottom right |
+| `data-bg-caption-link` | none | Optional `#/slide-id` or HTTPS prompt link beside the caption |
+| `data-bg-caption-alpha` | `0.85` | White caption-panel opacity, from `0` to `1` |
+
+For example:
+
+```markdown
+## Title {.muted-background background-image="assets/gyroscope-storm-bridge.png" data-bg-overlay="0.72" data-ken-burns="out" data-kb-duration="30" data-kb-scale="1.10" data-kb-origin="35% 50%" data-bg-caption="Image: Nano Banana 3" data-bg-caption-link="#/ai-image-generation-prompts" data-bg-caption-alpha="0.85"}
+```
+
+Background-effect defaults live in the SCSS master tokens; JavaScript only applies per-slide overrides. The gyroscope uses 110% → 100% zoom.
+
+Use native `background-position` to adjust the initial crop. Motion starts on slide entry, runs once and restarts on re-entry. Reduced-motion preferences and print output disable movement. The overlay stays still while only the background image moves.
+
+The uncounted **AI Image Generation Prompts** appendix slide is a shared registry. Add one Markdown table row per generated image; each slide name links back to its main slide, and each prompt link opens the full prompt asset. All columns are left-aligned.
+
+```markdown
+## AI Image Generation Prompts {#ai-image-generation-prompts .background-source visibility=uncounted}
+
+| Slide | Generator | Prompt |
+| :--- | :--- | :--- |
+| [Slide title](#source-slide) | Generator name | [View prompt](assets/prompts/image-prompt.txt) |
+```
+
+Keep supplied prompts verbatim under `assets/prompts/` when intended for publication. Point each image caption at `data-bg-caption-link="#/ai-image-generation-prompts"`.
+
 ## Design references
 
-SOCUG Light supplies the white `#FFFFFF` background, navy `#153A75` text, Century Gothic typography, orange `#DD7921` accent, and NUS Computing branding. `assets/nus-computing-light.png` is the original logo from the template, with its proportions preserved. Century Gothic falls back to Arial or Helvetica when unavailable.
+SOCUG Light supplies the white `#FFFFFF` background, navy `#153A75` text, Century Gothic typography, orange `#DD7921` accent, and NUS Computing branding. `assets/nus-computing-transparent.png` is the unmodified transparent colour logo from the NUS School of Computing template, with its proportions preserved. The header scales within a fitted 16:9 frame (14px at 1600×900) and uses 15% / 25% / 50% / 10% widths, with its first three groups left-aligned and the counter right-aligned. Its four regions are: date at left, SIGIR AP (Singapore) at centre left, section name and slide-progress circles at centre right, and the dynamic slide counter at right. The breadcrumb shows only the Markdown section (`#`) name; slide (`##`) titles appear in circle tooltips, and section links are clickable. Circle diameter is 0.571429em of the header font (8px at 1600×900), scaling with the display. Slide circles show completed slides filled grey, the current slide filled white with a slate border, and upcoming slides open; circles link to slides in the current section. The breadcrumb group is left-aligned, with a fixed proportional section-name slot so the circles keep the same starting position across sections. Hidden and uncounted slides are excluded. The logo sits on a separate row below the header. Century Gothic falls back to Arial or Helvetica when unavailable.
 
 The local CP4285 slides inform the 1600 × 900 Reveal.js canvas, layered SCSS theme, speaker notes, and chalkboard workflow. This keynote takes its palette and branding from SOCUG Light while retaining its own content conventions.
 
