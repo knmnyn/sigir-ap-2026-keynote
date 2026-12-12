@@ -1,6 +1,6 @@
 # SIGIR-AP 2026 keynote
 
-A 45-minute interactive keynote, authored in Quarto Reveal.js with SOCUG Dark styling and chalkboard annotations.
+A 45-minute interactive keynote, authored in Quarto Reveal.js with SOCUG Light styling and chalkboard annotations.
 
 **Current phase: outline. Do not render or preview the main deck until the outline is agreed.** The supplied title is “Fact Checking is Dead — Long Live Fact Checking,” by Min-Yen Kan. The interaction plan is pending. The user has separately requested one sample cover in `title-slide.qmd`.
 
@@ -13,7 +13,7 @@ A 45-minute interactive keynote, authored in Quarto Reveal.js with SOCUG Dark st
 - `includes/cover-details.qmd`: shared author, date, keynote QR and resource links for all cover options.
 - `index.qmd`: reserved presentation entry point, containing metadata and authoring comments only.
 - `_quarto.yml`: Reveal.js settings, 1600 × 900 canvas, and chalkboard configuration.
-- `styles/socug-dark.scss`: shared presentation theme.
+- `styles/socug-light.scss`: shared presentation theme.
 - `local/annotations/`: optional saved chalkboard drawing files.
 
 ## Workflow
@@ -85,11 +85,11 @@ To select an alternative later, change `.cover-corner` on the heading in `title-
 
 ## Design references
 
-SOCUG Dark supplies the navy `#153A75` background, Century Gothic typography, orange `#DD7921` accent, and NUS Computing branding. `assets/nus-computing.png` is the original logo from the template, with its proportions preserved. Century Gothic falls back to Arial or Helvetica when unavailable.
+SOCUG Light supplies the white `#FFFFFF` background, navy `#153A75` text, Century Gothic typography, orange `#DD7921` accent, and NUS Computing branding. `assets/nus-computing-light.png` is the original logo from the template, with its proportions preserved. Century Gothic falls back to Arial or Helvetica when unavailable.
 
-The local CP4285 slides inform the 1600 × 900 Reveal.js canvas, layered SCSS theme, speaker notes, and chalkboard workflow. This keynote uses its own theme rather than inheriting the course’s light backgrounds or course-specific content conventions.
+The local CP4285 slides inform the 1600 × 900 Reveal.js canvas, layered SCSS theme, speaker notes, and chalkboard workflow. This keynote takes its palette and branding from SOCUG Light while retaining its own content conventions.
 
-The general Presentations guidelines govern writing, sources, layout, and visual review. SOCUG Dark governs the specific visual style. Quarto in this repository is the requested authoring format and destination.
+The general Presentations guidelines govern writing, sources, layout, and visual review. SOCUG Light governs the specific visual style. Quarto in this repository is the requested authoring format and destination.
 
 ## Local-only working material
 

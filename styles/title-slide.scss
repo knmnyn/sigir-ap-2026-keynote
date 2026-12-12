@@ -16,7 +16,7 @@
   margin: 0;
   padding-bottom: 38px;
   border-bottom: 5px solid #dd7921;
-  color: #ffffff;
+  color: $socug-navy;
   font-size: 76px;
   font-weight: 600;
   line-height: 1.18;
@@ -28,7 +28,7 @@
 .reveal .sample-cover .cover-event {
   position: absolute;
   top: 130px;
-  color: #ffc58f;
+  color: $socug-navy;
   font-size: 27px;
   letter-spacing: 0.05em;
 }
@@ -42,14 +42,14 @@
 .reveal .sample-cover .cover-affiliation {
   position: absolute;
   top: 568px;
-  color: #d1d9e8;
+  color: $socug-muted;
   font-size: 29px;
 }
 
 .reveal .sample-cover .cover-location {
   position: absolute;
   top: 625px;
-  color: #d1d9e8;
+  color: $socug-muted;
   font-size: 25px;
   font-style: italic;
 }
@@ -69,7 +69,6 @@
 .reveal .sample-cover .cover-location {
   left: 0;
   z-index: 1;
-  transform: translateZ(0);
 }
 
 .reveal .sample-cover .cover-qr {
@@ -97,7 +96,7 @@
   width: 260px;
   font-size: 22px;
   text-align: center;
-  color: #d1d9e8;
+  color: $socug-muted;
   z-index: 1;
 }
 
@@ -115,7 +114,7 @@
 
 .reveal .sample-cover .resource-label {
   display: block;
-  color: #d1d9e8;
+  color: $socug-muted;
   font-size: 20px;
   margin-bottom: 8px;
   line-height: 1.3;
@@ -127,7 +126,7 @@
 }
 
 .reveal .sample-cover a {
-  color: #ffc58f;
+  color: $socug-navy;
   text-decoration-thickness: 1px;
 }
 
@@ -139,7 +138,7 @@
   top: 125px;
   width: 400px;
   height: 750px;
-  background: #102d5c;
+  background: #f2f5f9;
   border-left: 4px solid #dd7921;
 }
 
@@ -192,7 +191,7 @@
   left: 0;
   width: 1600px;
   height: 210px;
-  background: #102d5c;
+  background: #f2f5f9;
   border-top: 4px solid #dd7921;
 }
 

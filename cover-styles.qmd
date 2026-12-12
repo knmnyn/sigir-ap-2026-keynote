@@ -2,9 +2,10 @@
 pagetitle: "Keynote cover styles"
 format:
   revealjs:
-    theme: [default, styles/socug-dark.scss, styles/title-slide.scss]
+    theme: [default, styles/socug-light.scss, styles/title-slide.scss]
     footer: ""
     progress: false
+    transition: none
     slide-number: false
 ---
 

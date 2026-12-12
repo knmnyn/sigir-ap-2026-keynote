@@ -18,7 +18,7 @@ video-url: "https://soc-n.us/knmnyn-sigir-ap-keynote-video"
 
 format:
   revealjs:
-    theme: [default, styles/socug-dark.scss]
+    theme: [default, styles/socug-light.scss]
     width: 1600
     height: 900
     margin: 0.06
@@ -37,17 +37,17 @@ format:
     scrollable: false
     menu: true
     chalkboard:
-      theme: chalkboard
+      theme: whiteboard
       buttons: true
       boardmarker-width: 4
       chalk-width: 7
       # To restore exported drawings, save the file first, then uncomment:
       # src: local/annotations/keynote.json
     embed-resources: false
-    logo: assets/nus-computing.png
+    logo: assets/nus-computing-light.png
     include-before-body: includes/presentation-header.html
     footer: "SIGIR-AP 2026"
     code-line-numbers: true
-    highlight-style: github-dark
+    highlight-style: github
     pdf-separate-fragments: false
     slide-tone: false

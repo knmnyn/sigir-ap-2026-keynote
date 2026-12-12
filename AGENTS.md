@@ -6,7 +6,9 @@
 - Current phase: develop `local/notes/outline.md` with the user. The supplied keynote is “Fact Checking is Dead — Long Live Fact Checking,” by Min-Yen Kan.
 - Do not draft slide content, render, or preview slides until the user agrees the outline.
 - Exceptions explicitly requested by the user: render `title-slide.qmd` as a sample cover and `cover-styles.qmd` as three alternative cover designs. This does not authorize rendering or drafting the remaining deck.
-- Apply the general Presentations guidelines for narrative, writing, sources, layout, and review. Apply SOCUG Dark for specific style constraints.
+- Apply the general Presentations guidelines for narrative, writing, sources, layout, and review. Apply SOCUG Light for specific style constraints.
+- Prefer simple Markdown over HTML when authoring slides; use HTML only when needed for a layout or behavior that Markdown cannot express cleanly.
+- For still-image slide backgrounds, prefer a Ken Burns effect: a slow zoom in or zoom out.
 - Use the local CP4285 slides as a reference for Quarto structure and annotation delivery, without importing course-specific content requirements.
 - Keep chalkboard enabled and `embed-resources: false`. When rendered output is delivered, include its supporting asset directory.
 - Budget interaction instructions, audience response, synthesis, and transitions within the 45-minute plan. Confirm whether closing Q&A shares that slot when developing the outline.

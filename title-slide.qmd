@@ -2,7 +2,7 @@
 pagetitle: "Fact Checking is Dead — Long Live Fact Checking"
 format:
   revealjs:
-    theme: [default, styles/socug-dark.scss, styles/title-slide.scss]
+    theme: [default, styles/socug-light.scss, styles/title-slide.scss]
     footer: ""
     progress: false
     slide-number: false
