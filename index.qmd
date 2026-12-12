@@ -106,7 +106,7 @@ Making our citizenry more critical is necessary
 
 # References {visibility=uncounted}
 
-## References, 1 {#main-references .smaller .scrollable visibility=uncounted}
+## References, 1 {#main-references .smaller .references-slide visibility=uncounted}
 
 1. Abbas, F., Chesterman, S., & Putra, E. N. (2026). *Beyond falsehoods 2026: Global trends in the regulation of misinformation and disinformation* [Technical report]. Centre for Trusted Internet and Community, National University of Singapore. [https://ctic.nus.edu.sg/igyro/Beyond-Falsehoods-2026-Report.pdf](https://ctic.nus.edu.sg/igyro/Beyond-Falsehoods-2026-Report.pdf)
 
@@ -116,7 +116,7 @@ Making our citizenry more critical is necessary
 
 4. Jaidka, K., Chen, T., Chesterman, S., Hsu, W., Kan, M.-Y., Kankanhalli, M., Lee, M. L., Seres, G., Sim, T., Taeihagh, A., Tung, A., Xiao, X., & Yue, A. (2025). Misinformation, disinformation, and generative AI: Implications for perception and policy. *Digital Government: Research and Practice, 6*(1), Article 11. [https://doi.org/10.1145/3689372](https://doi.org/10.1145/3689372)
 
-## References, 2 {#main-references .smaller .scrollable visibility=uncounted}
+## References, 2 {#main-references-2 .smaller .references-slide visibility=uncounted}
 
 5. Jaidka, K., Mujtahid, I. B. I., Qi, P., Aneja, H., Mukerjee, S., Hsu, W., Lee, M. L., & Chen, T. (2026). *Chatbot engagement does not always beget metalearning: Evidence from three countries* [Preprint]. arXiv. [https://doi.org/10.48550/arXiv.2609.32739](https://doi.org/10.48550/arXiv.2609.32739)
 
@@ -126,7 +126,7 @@ Making our citizenry more critical is necessary
 
 8. Tan, L., Li, S., Kankanhalli, M., & Tan, R. T. (2026). Aggregating diverse cue experts for AI-generated image detection. *Proceedings of the AAAI Conference on Artificial Intelligence, 40*(11), 9314–9322. [https://doi.org/10.1609/aaai.v40i11.37890](https://doi.org/10.1609/aaai.v40i11.37890)
 
-## References, 3 {#main-references .smaller .scrollable visibility=uncounted}
+## References, 3 {#main-references-3 .smaller .references-slide visibility=uncounted}
 
 9. Wang, T., Cheng, H., Liu, M.-H., & Kankanhalli, M. (2025). FractalForensics: Proactive deepfake detection and localization via fractal watermarks. In *Proceedings of the 33rd ACM International Conference on Multimedia* (pp. 7210–7219). Association for Computing Machinery. [https://doi.org/10.1145/3746027.3754544](https://doi.org/10.1145/3746027.3754544)
 

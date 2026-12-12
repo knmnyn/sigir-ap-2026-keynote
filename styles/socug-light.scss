@@ -256,6 +256,22 @@ body:has(.reveal .no-master.present) {
   gap: 1.4em;
 }
 
+// Bibliography slides: reserve room for two-digit markers and keep links in-bounds.
+.reveal .slides section.references-slide {
+  ol {
+    margin: 0 1em 0 1.7em;
+    padding: 0;
+  }
+
+  li::marker {
+    font-variant-numeric: tabular-nums;
+  }
+
+  a {
+    overflow-wrap: anywhere;
+  }
+}
+
 .reveal table {
   width: 100%;
   font-size: 0.8em;

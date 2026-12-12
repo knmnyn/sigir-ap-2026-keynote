@@ -1,6 +1,6 @@
 # Repository instructions
 
-- Prefix Git commit messages with `OpenAI (via Min): `.
+- Prefix Manus Git commit messages with `Manus AI (via Min): `. Other agents retain `OpenAI (via Min): ` unless the user instructs otherwise.
 - This is a 45-minute interactive SIGIR-AP keynote authored in Quarto Reveal.js.
 - Use the corrected presentation date: Monday, 14 December 2026, Singapore.
 - Current phase: develop `local/notes/outline.md` with the user. The supplied keynote is “Fact Checking is Dead — Long Live Fact Checking,” by Min-Yen Kan.
