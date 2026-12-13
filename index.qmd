@@ -452,7 +452,7 @@ Keep responses locked during the evidence reveal. Deactivate the activity after 
 
 :::
 
-##
+## {#section-1 .center .transition-reflection}
 
 Governance sets the stage
 
@@ -467,14 +467,14 @@ Now let's examine the technology
 **Task:** distinguish generated images from photographs.
 
 :::: {.columns .mcan-figures}
-::: {.column width="37%"}
+::: {.column width="35%"}
 
 **Chromaticity Inconsistency (CI)**
 
 ![](assets/research/mcan-chromaticity-inconsistency.png){fig-alt="MCAN Figure 3: photographs and their chromaticity inconsistency transformations. The real-image example has less uniform CI due to acquisition noise; the generated-image example is smoother."}
 
 :::
-::: {.column width="59%"}
+::: {.column width="57%"}
 
 **Multi-cue architecture**
 
@@ -485,17 +485,93 @@ Now let's examine the technology
 
 **MCAN** combines complementary views of the same image.
 
-::: {.keybox}
-A genuine image can still carry a misleading caption.
-:::
+Foreshadow: But a genuine image can still carry a misleading caption!
 
 ::: {.source-citation}
 [[8]](#main-references-2) [Tan et al. (2026). “Aggregating diverse cue experts.” *AAAI*.](https://doi.org/10.1609/aaai.v40i11.37890)
 :::
 
+
+## (Fake) News gets Signed ✍️ {#proactive-watermarking .research-slide data-bg-caption="Wang et al.: Fig. 2" data-bg-caption-href="https://arxiv.org/pdf/2504.09451v2#page=3"}
+
+We can embed a watermark before distribution to detect possible manipulation.
+
+![](assets/research/fractalforensics-workflow.png){height=330 fig-alt="FractalForensics workflow: embed a structured watermark into an image, recover it after processing, and compare the recovered signal to detect and localize changes."}
+
+Compare a live version with the expected watermark.
+
+Localise any changes, heatmap style.
+
+::: {.source-citation}
+[[9]](#main-references-3) [Wang et al. (2025). “FractalForensics.” *ACM MM*.](https://doi.org/10.1145/3746027.3754544)
+:::
+
+
+## (Fake) News gets Multistep {#multistep-fact-checking .no-master .poster-slide data-fragment-interval="2000" background-image="assets/research/m3check-poster.png" background-size="contain" background-position="center" background-color="#ffffff" data-bg-caption="Poster: Ai et al. (2025)" data-bg-caption-href="https://ctic.nus.edu.sg/igyro/assets/igyrosmdm_m3check.pdf"}
+
+::: {.poster-heading .fragment aria-hidden="true"}
+(Fake) News gets Multistep
+:::
+
+::: {.source-citation}
+[[13]](#main-references-4) [Ai et al. (2025). “M³CHECK.” *iGYRO SMDM*, demo poster.](https://ctic.nus.edu.sg/igyro/assets/igyrosmdm_m3check.pdf)
+:::
+
+
+
+
+## (Fake) News goes Viral 🦠🦠🦠 {#news-goes-viral .research-slide .viral-evidence-slide data-bg-caption="Figures: Huang et al. (2024), Fig. 1; Nguyen et al. (2020), Fig. 2"}
+
+Model _spread_ and _influence_ in information networks — by actors, platforms and stance.
+
+:::: {.columns .viral-evidence}
+::: {.column width="50%"}
+
+**Influence maximization**
+
+Choose several sets of **seed users** to maximise expected spread.
+
+![](assets/research/influence-maximization-figure-1.png){height=155 fig-alt="Figure 1 from Huang et al.: four panels illustrate the feasible matroid polytope, a previous continuous-greedy solution, AMP searching and AMP rounding. The example permits selecting at most two of three elements."}
+
+
+| Decision | What the optimizer considers |
+|:---|:---|
+| Who starts each campaign? | Network connections and overlapping reach |
+| Which assignments are allowed? | Shared limits across campaigns or rounds |
+| What counts as success? | The objective supplied to the optimizer |
+
+:::
+::: {.column width="45%"}
+
+**FANG: Factual News Graph**
+
+Connects news, publishers and users. Learns from **who engages, when, and with what stance** to detect fake news.
+
+![](assets/research/fang-architecture.png){height=355 fig-alt="FANG Figure 2: news articles and publishers connect to users through social relationships and timestamped engagements. Recurrent aggregators encode engagement sequences. Proximity, stance and news-classification losses train the graph representations."}
+
+:::
+::::
+
+::: {.source-citation}
+[[3]](#main-references) [Huang et al. (2024). “Influence maximization with a matroid constraint.” *PVLDB*.](https://doi.org/10.14778/3705829.3705833)
+
+[[22]](#main-references-7) [Nguyen et al. (2020). “FANG: Leveraging social context.” *CIKM*.](https://doi.org/10.1145/3340531.3412046)
+:::
+
+
+::: {.notes}
+
+Figure 1, published p. 121 (PDF page 5), is an algorithm illustration, not measured misinformation diffusion. Explain the constraint first: choose at most two of three elements. Panels (a) and (b) show the feasible space and an earlier solution; (c) and (d) show AMP search and rounding toward a discrete seed choice. The colours in (d) represent the objective value, not truth or understanding.
+
+The figure motivates why the objective and allowable assignments matter. Corrective-intervention allocation is a proposed application; the paper's deployment evaluates user–map engagement in a Tencent game. Do not present it as evidence of improved human understanding or reduced misinformation. Ask the existing reflection question after explaining the diagram.
+
+:::
+
+# Human in the Loop
+
 ## (Fake) News gets Contextual {#context-and-intent .research-slide .context-intent-slide data-bg-caption="Wu et al. (2026): DeceptionDecoded, Fig. 1" data-bg-caption-href="https://arxiv.org/pdf/2505.15489v4#page=2"}
 
-A genuine image can still carry a misleading caption.
+Reprise: A genuine image can still carry a misleading caption.
 
 :::: {.columns .context-evidence}
 ::: {.column width="48%"}
@@ -525,73 +601,44 @@ Authenticity, contextual truth, and communicative intent need different checks.
 [[21]](#main-references-7) [Wu et al. (2026). “Seeing Through Deception.” *ICLR*.](https://openreview.net/forum?id=02NbD16OnA)
 :::
 
-## (Fake) News gets Multistep {#multistep-fact-checking .no-master .poster-slide data-fragment-interval="2000" background-image="assets/research/m3check-poster.png" background-size="contain" background-position="center" background-color="#ffffff" data-bg-caption="Poster: Ai et al. (2025)" data-bg-caption-href="https://ctic.nus.edu.sg/igyro/assets/igyrosmdm_m3check.pdf"}
+## Predicting (Fake) News Reaction {#predicting-news-reaction .research-slide .tlens-evidence-slide data-bg-caption="Shen et al. (2026): article artwork" data-bg-caption-href="https://doi.org/10.1109/MC.2026.3683417"}
 
-::: {.poster-heading .fragment aria-hidden="true"}
-(Fake) News gets Multistep
+:::: {.columns .tlens-evidence}
+::: {.column width="40%"}
+
+![](assets/research/t-lens-article-artwork.png){fig-alt="Supplied article artwork: a red megaphone with a robot face on a yellow background, with the title Modeling Human Responses to Multimodal AI Content."}
+
 :::
+::: {.column width="56%"}
 
-::: {.source-citation}
-[[13]](#main-references-4) [Ai et al. (2025). “M³CHECK.” *iGYRO SMDM*, demo poster.](https://ctic.nus.edu.sg/igyro/assets/igyrosmdm_m3check.pdf)
-:::
+**T-Lens** models human responses to multimodal content.
 
-
-
-## (Fake) News gets Signed ✍️ {#proactive-watermarking .research-slide data-bg-caption="Wang et al.: Fig. 2" data-bg-caption-href="https://arxiv.org/pdf/2504.09451v2#page=3"}
-
-We can embed a watermark before distribution to detect possible manipulation.
-
-![](assets/research/fractalforensics-workflow.png){height=330 fig-alt="FractalForensics workflow: embed a structured watermark into an image, recover it after processing, and compare the recovered signal to detect and localize changes."}
-
-Compare a live version with the expected watermark.
-
-Localise any changes, heatmap style.
-
-::: {.source-citation}
-[[9]](#main-references-3) [Wang et al. (2025). “FractalForensics.” *ACM MM*.](https://doi.org/10.1145/3746027.3754544)
-:::
-
-
-## (Fake) News goes Viral 🦠 {#news-goes-viral .research-slide .viral-evidence-slide data-bg-caption="Huang et al. (2024), Fig. 1" data-bg-caption-href="https://www.vldb.org/pvldb/vol18/p117-huang.pdf#page=5"}
-
-Choose several sets of **seed users** to maximise expected spread.
-
-![](assets/research/influence-maximization-figure-1.png){height=225 fig-alt="Figure 1 from Huang et al.: four panels illustrate the feasible matroid polytope, a previous continuous-greedy solution, AMP searching and AMP rounding. The example permits selecting at most two of three elements."}
-
-
-| Decision | What the optimizer considers |
+| Question asked of participants | Response to predict |
 |:---|:---|
-| Who starts each campaign? | Network connections and overlapping reach |
-| Which assignments are allowed? | Shared limits across campaigns or rounds |
-| What counts as success? | The objective supplied to the optimizer |
+| Does this seem AI-generated? | Perceived AI origin |
+| Do you believe the content? | Belief |
+| Would you share it? | Sharing intention |
 
-::: {.keybox .thinkbox .fragment}
-What should we maximise: reach or understanding?
+The study finds sharing intention harder to predict than belief.
+
 :::
+::::
+
+Predicted acceptance and informed judgment need separate evaluation.
 
 ::: {.source-citation}
-[[3]](#main-references) [Huang et al. (2024). “Influence maximization with a matroid constraint.” *PVLDB*.](https://doi.org/10.14778/3705829.3705833)
+[[7]](#main-references-2) [Shen et al. (2026). “Modeling human responses.” *Computer*.](https://doi.org/10.1109/MC.2026.3683417)
 :::
 
 
-::: {.notes}
-
-Figure 1, published p. 121 (PDF page 5), is an algorithm illustration, not measured misinformation diffusion. Explain the constraint first: choose at most two of three elements. Panels (a) and (b) show the feasible space and an earlier solution; (c) and (d) show AMP search and rounding toward a discrete seed choice. The colours in (d) represent the objective value, not truth or understanding.
-
-The figure motivates why the objective and allowable assignments matter. Corrective-intervention allocation is a proposed application; the paper's deployment evaluates user–map engagement in a Tencent game. Do not present it as evidence of improved human understanding or reduced misinformation. Ask the existing reflection question after explaining the diagram.
-
-:::
-
-# Human in the Loop
-
-## (Fake) News gets Multilingual {#multilingual-context .research-slide data-bg-caption="Naous et al.: Fig. 1" data-bg-caption-href="https://aclanthology.org/2026.emnlp-main.783.pdf#page=2"}
+## (Fake) News gets Multilingual and Multicultural 🌏 {#multilingual-context .research-slide data-bg-caption="Naous et al.: Fig. 1" data-bg-caption-href="https://aclanthology.org/2026.emnlp-main.783.pdf#page=2"}
 
 **Camellia** 🌺 tests cultural context across **9 Asian languages and 6 cultures**.
 
 :::: {.columns .camellia-evidence}
 ::: {.column width="62%"}
 
-![](assets/research/camellia-figure-1.png){height=410 fig-alt="Camellia Figure 1: six Asian cultures and nine languages, culturally grounded and neutral masked contexts, cultural entities, and three evaluation tasks: cultural context adaptation, sentiment association and entity extractive QA."}
+![](assets/research/camellia-figure-1.png){height=360 fig-alt="Camellia Figure 1: six Asian cultures and nine languages, culturally grounded and neutral masked contexts, cultural entities, and three evaluation tasks: cultural context adaptation, sentiment association and entity extractive QA."}
 
 :::
 ::: {.column width="34%"}
@@ -608,7 +655,7 @@ Performance and cultural associations vary across model families.
 ::::
 
 ::: {.keybox .thinkbox .fragment}
-Whose context does a fluent answer assume?
+Whose context does a fluent answer assume?  How do we best inform people that there are multiple valid perspectives?
 :::
 
 ::: {.source-citation}
@@ -616,26 +663,34 @@ Whose context does a fluent answer assume?
 :::
 
 
-## Predicting (Fake) News Reaction {#predicting-news-reaction .research-slide}
+## (Fake) News gets completed {#gitsearch .research-slide .gitsearch-evidence-slide data-bg-caption="Singh et al. (2026): Fig. 2 (v2)" data-bg-caption-href="https://arxiv.org/pdf/2602.08945v2#page=3"}
 
-**T-Lens** models human responses to multimodal content.
+Identify gaps in the information for coverage and human verification.
 
-| Question asked of participants | Response to predict |
-|:---|:---|
-| Does this seem AI-generated? | Perceived AI origin |
-| Do you believe the content? | Belief |
-| Would you share it? | Sharing intention |
+:::: {.columns .gitsearch-evidence}
+::: {.column width="44%"}
 
-The study finds sharing intention harder to predict than belief.
+**GitSearch**
 
-::: {.keybox}
-Predicted acceptance and informed judgment need separate evaluation.
+Detect information gaps, target the search, then synthesize an evidence-grounded note.
+
+**CrowdNotes+ (Community Notes augmentation)**
+
+Augment health misinformation notes with evidence. Evaluate **relevance, correctness and helpfulness**.
+
 :::
+::: {.column width="52%"}
+
+![](assets/research/gitsearch-figure-2.png){fig-alt="GitSearch Figure 2: the three-phase framework detects and prioritizes information gaps, conducts targeted search, and synthesizes a platform-compliant note. Inputs include a tweet and optional existing notes; retrieval supplies a fact-checking article."}
+
+:::
+::::
 
 ::: {.source-citation}
-[[7]](#main-references-2) [Shen et al. (2026). “Modeling human responses.” *Computer*.](https://doi.org/10.1109/MC.2026.3683417)
-:::
+[[14]](#main-references-5) [Singh et al. (2026). “GitSearch.” *arXiv preprint*.](https://doi.org/10.48550/arXiv.2602.08945)
 
+[[15]](#main-references-5) [Wu et al. (2026). “Beyond the crowd.” *ACL*.](https://doi.org/10.18653/v1/2026.acl-long.233)
+:::
 
 ## 📊 Q3: What remains when the chatbot is gone? {#chatbot-metalearning-predict .research-slide .protected-interests-poll .chatbot-prediction}
 
@@ -756,27 +811,55 @@ Keep responses locked during the evidence reveal. Deactivate the poll after disc
 
 # Conclusion: "It's Complicated"
 
-As we can predict how we will respond to content, we can design interventions that help us respond better.
+## {#section-2 .center .transition-reflection}
 
-## (Fake) News has Missing Content {#missing-content}
+As we predict how we will respond to content, we will need to design interventions that help us respond better.
 
-GitSearch
-
-CrowdNotes+ (Community Notes augmentation)
-
-::: {.source-citation}
-[[14]](#main-references-5) [Singh et al. (2026). “GitSearch.” *arXiv preprint*.](https://doi.org/10.48550/arXiv.2602.08945)
-
-[[15]](#main-references-5) [Wu et al. (2026). “Beyond the crowd.” *ACL*.](https://doi.org/10.18653/v1/2026.acl-long.233)
+::: {.fragment .governance-technology-reveal}
+Activate ourselves to produce and critique content, and to evaluate the quality of our own judgments.
 :::
 
 
-## (Fake) News has Diverse Opinions {#diverse-opinions}
+## (Fake) News has Diverse Opinions {#diverse-opinions .research-slide .diversinews-evidence-slide data-bg-caption="Sun et al. (2024): Fig. 2" data-bg-caption-href="https://www.vldb.org/pvldb/vol17/p4277-huang.pdf#page=2"}
 
-DiversiNews:
+:::: {.columns .diversinews-evidence}
+::: {.column width="45%"}
+
+**DiversiNews** retrieves related articles with **different perspectives**.
+
+- Query **q**: the article being read.
+- Choose **k** related articles.
+- Adjust **λ** to balance [**relevance**]{.diversinews-relevance} and [**redundancy**]{.diversinews-redundancy}.
+
+**DkMIPS:** Diversity-aware *k*-Maximum Inner Product Search.
+
+:::
+::: {.column width="50%"}
+
+![](assets/research/diversinews-retrieval-comparison.png){fig-alt="DiversiNews Figure 2 compares kMIPS and diversity-aware kMIPS for three results. Standard kMIPS selects p1, p2 and p3; diversity-aware kMIPS selects p1, p4 and p5. Both panels retain the query, all candidate vectors, legend and panel labels."}
+
+Top-3 by relevance: **p₁, p₂, p₃**. With diversity: **p₁, p₄, p₅**.
+
+:::
+::::
+
+
+::: {.diversinews-objective}
+$$
+S^* = \underset{S\subseteq P,\;|S|=k}{\arg\max}\Bigl[
+{\color{#1261C9}{\frac{\lambda}{k}\sum_{p\in S}\langle p,q\rangle}}
+-
+{\color{#B45309}{\frac{2\mu(1-\lambda)}{k(k-1)}\sum_{\substack{p,p'\in S\\p\ne p'}}\langle p,p'\rangle}}
+\Bigr]
+$$
+
+[**Relevance reward**]{.diversinews-relevance} − [**Redundancy penalty**]{.diversinews-redundancy}
+
+$P$: article embeddings; $S$: selected set; $\mu>0$: scale; $0\leq\lambda\leq1$. **λ = 1** gives relevance-only retrieval.
+:::
 
 ::: {.source-citation}
-[[16]](#main-references-5) [Sun et al. (2024). “DiversiNews.” *PVLDB*, demo.](https://doi.org/10.14778/3685800.3685854)
+[[16]](#main-references-5) [Sun et al. (2024). “DiversiNews.” *PVLDB*, demo, Eqs. 1–2.](https://www.vldb.org/pvldb/vol17/p4277-huang.pdf#page=2)
 :::
 
 
@@ -814,6 +897,23 @@ Humans have to match AI as well as vice versa
 [[17]](#main-references-6) [Li et al. (2026). “FlowSteer: Prompt-only workflow steering.” *arXiv preprint*.](https://doi.org/10.48550/arXiv.2605.11514)
 :::
 
+
+## {#limit-at-infinity .center .no-master .limit-interlude background-color="#0000FF" aria-label="Limit as t tends to infinity"}
+
+$$
+\lim_{t\to\infty}
+$$
+
+## DRIVE: Conditions for Digital Resilience {#drive-framework .no-master .poster-slide background-image="assets/research/drive-framework.png" background-size="contain" background-position="center" background-color="#ebebeb" data-bg-caption="DRIVE framework: supplied artwork, Yue et al. (2026)" data-bg-caption-href="https://doi.org/10.1002/poi3.70067"}
+
+<svg class="drive-highlights" viewBox="0 0 3200 1800" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Two highlights: platform and industry row, then prior knowledge column">
+  <rect class="fragment drive-highlight" data-fragment-index="0" x="9" y="1380" width="3162" height="160" rx="20" aria-label="Platform and industry row" />
+  <rect class="fragment drive-highlight" data-fragment-index="1" x="855" y="457" width="463" height="1083" rx="20" aria-label="Prior knowledge column" />
+</svg>
+
+::: {.source-citation}
+[[10]](#main-references-3) [Yue et al. (2026). “Governing for digital resilience.” *Policy Internet*.](https://doi.org/10.1002/poi3.70067)
+:::
 
 ## Long Live Fact Checking! {#igyro-credits .credits-slide .credits-expanded .conclusion-variant visibility=uncounted}
 
@@ -1000,6 +1100,10 @@ Co-authors
 [![](assets/contributors/igyro/jiafeng-guo.jpg){fig-alt="Jiafeng Guo"}[Jiafeng Guo]{.full-name aria-hidden="true"}](http://english.ict.cas.cn/people/scien/bln/202303/t20230316_328312.html){target="_blank" rel="noopener noreferrer" aria-label="Jiafeng Guo — open profile"}
 :::
 
+::: {.contributor data-author="Hooi, B." data-full-name="Bryan Hooi"}
+[![](assets/contributors/igyro/bryan-hooi.jpg){fig-alt="Bryan Hooi"}[Bryan Hooi]{.full-name aria-hidden="true"}](https://bhooi.github.io/){target="_blank" rel="noopener noreferrer" aria-label="Bryan Hooi — open profile"}
+:::
+
 ::: {.contributor data-author="Huang, Q." data-full-name="Qiang Huang"}
 [![](assets/contributors/igyro/qiang-huang.jpg){fig-alt="Qiang Huang"}[Qiang Huang]{.full-name aria-hidden="true"}](https://sites.google.com/site/qianghuang2017){target="_blank" rel="noopener noreferrer" aria-label="Qiang Huang — open profile"}
 :::
@@ -1084,6 +1188,10 @@ Co-authors
 [![](assets/contributors/igyro/tarek-naous.jpg){fig-alt="Tarek Naous"}[Tarek Naous]{.full-name aria-hidden="true"}](https://tareknaous.github.io/){target="_blank" rel="noopener noreferrer" aria-label="Tarek Naous — open profile"}
 :::
 
+::: {.contributor data-author="Nguyen, V.-H." data-full-name="Van-Hoang Nguyen"}
+[![](assets/contributors/igyro/van-hoang-nguyen.jpg){fig-alt="Van-Hoang Nguyen"}[Van-Hoang Nguyen]{.full-name aria-hidden="true"}](https://ngnvnhng.github.io/){target="_blank" rel="noopener noreferrer" aria-label="Van-Hoang Nguyen — open profile"}
+:::
+
 ::: {.contributor data-author="Pan, L." data-full-name="Liangming Pan"}
 [![](assets/contributors/igyro/liangming-pan.jpg){fig-alt="Liangming Pan"}[Liangming Pan]{.full-name aria-hidden="true"}](https://liangmingpan.bio/){target="_blank" rel="noopener noreferrer" aria-label="Liangming Pan — open profile"}
 :::
@@ -1128,6 +1236,10 @@ Co-authors
 [![](assets/contributors/igyro/sahajpreet-singh.jpg){fig-alt="Sahajpreet Singh"}[Sahajpreet Singh]{.full-name aria-hidden="true"}](https://wing.comp.nus.edu.sg/author/sahajpreet-singh/){target="_blank" rel="noopener noreferrer" aria-label="Sahajpreet Singh — open profile"}
 :::
 
+::: {.contributor data-author="Sugiyama, K." data-full-name="Kazunari Sugiyama"}
+[![](assets/contributors/igyro/kazunari-sugiyama.jpg){fig-alt="Kazunari Sugiyama"}[Kazunari Sugiyama]{.full-name aria-hidden="true"}](https://zakugus.github.io/index.html){target="_blank" rel="noopener noreferrer" aria-label="Kazunari Sugiyama — open profile"}
+:::
+
 ::: {.contributor data-author="Sun, Y." data-full-name="Yiqun Sun"}
 [![](assets/contributors/igyro/yiqun-sun.jpg){fig-alt="Yiqun Sun"}[Yiqun Sun]{.full-name aria-hidden="true"}](https://www.dukesun99.link/){target="_blank" rel="noopener noreferrer" aria-label="Yiqun Sun — open profile"}
 :::
@@ -1166,6 +1278,10 @@ Co-authors
 
 ::: {.contributor data-author="Xu, W." data-full-name="Wei Xu"}
 [![](assets/contributors/igyro/wei-xu.jpg){fig-alt="Wei Xu"}[Wei Xu]{.full-name aria-hidden="true"}](https://cocoxu.github.io/){target="_blank" rel="noopener noreferrer" aria-label="Wei Xu — open profile"}
+:::
+
+::: {.contributor data-author="Yan, Z." data-full-name="Zehong Yan"}
+[![](assets/contributors/igyro/zehong-yan.jpg){fig-alt="Zehong Yan"}[Zehong Yan]{.full-name aria-hidden="true"}](https://yanzehong.github.io/){target="_blank" rel="noopener noreferrer" aria-label="Zehong Yan — open profile"}
 :::
 
 ::: {.contributor data-author="Ye, M." data-full-name="Mengyu Ye"}
@@ -1252,6 +1368,8 @@ Meme: [Allie Brosh (2010), *Hyperbole and a Half*](https://hyperboleandahalf.blo
 20. \[[iGyro]{.igyro-tag}\] Qi, P., Yan, Z., Hsu, W., & Lee, M. L. (2024). SNIFFER: Multimodal large language model for explainable out-of-context misinformation detection. In *Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition* (pp. 13052–13062). [Paper](https://openaccess.thecvf.com/content/CVPR2024/papers/Qi_SNIFFER_Multimodal_Large_Language_Model_for_Explainable_Out-of-Context_Misinformation_Detection_CVPR_2024_paper.pdf).
 
 21. \[[iGyro]{.igyro-tag}\] Wu, J., Li, F., Fu, Z., Kan, M.-Y., & Hooi, B. (2026). Seeing through deception: Uncovering misleading creator intent in multimodal news with vision-language models. In *The Fourteenth International Conference on Learning Representations*. [Published paper](https://openreview.net/forum?id=02NbD16OnA) · [Author manuscript](https://arxiv.org/abs/2505.15489v4).
+
+22. Nguyen, V.-H., Sugiyama, K., Nakov, P., & Kan, M.-Y. (2020). FANG: Leveraging social context for fake news detection using graph representation. In *Proceedings of the 29th ACM International Conference on Information & Knowledge Management* (pp. 1165–1174). [DOI](https://doi.org/10.1145/3340531.3412046) · [Author manuscript, Fig. 2](https://arxiv.org/pdf/2008.07939v2#page=5).
 
 # Appendix {visibility=uncounted}
 

@@ -752,3 +752,23 @@ body:has(.reveal section.poll-full-slide.present) {
   margin: 0;
   vertical-align: middle;
 }
+
+// Shared transition treatment for the governance/technology and intervention pivots.
+.reveal .slides section.transition-reflection {
+  color: $socug-orange;
+  > h2 { display: none; }
+  p, strong { color: inherit; }
+}
+
+.reveal .slides section.limit-interlude {
+  color: #ffffff;
+  font-size: 260px;
+  text-align: center;
+  > h2 { display: none; }
+  p { margin: 0; }
+  .MathJax_Display { margin: 0; }
+}
+
+body:has(.reveal .slides section.limit-interlude.present) {
+  .reveal .controls, .reveal .progress, .reveal .slide-menu-button { display: none !important; }
+}

@@ -1,7 +1,7 @@
 /*-- scss:rules --*/
 // Scoped to the research slides approved on 13 December 2026.
 .reveal .research-slide.mcan-evidence-slide {
-  .mcan-figures { align-items: center; }
+  .mcan-figures { display: flex; align-items: center; column-gap: 8%; }
   .mcan-figures .column > p { font-size: 0.78em; margin: 0.35em 0; }
   .mcan-figures img { width: 100%; height: auto; margin: 0 auto; }
 }
@@ -56,16 +56,17 @@
 
 .reveal .research-slide .camellia-evidence {
   align-items: center;
-  table { font-size: 0.64em; }
+  table { font-size: 0.64em; margin: 0.25em 0; }
+  th, td { padding: 0.25em 0.45em; }
   .column > p { font-size: 0.7em; }
   .column > p:has(img) { margin: 0; }
-  img { height: 410px; margin: 0 auto; }
+  img { height: 360px; margin: 0 auto; }
 }
 
 
 
 .reveal .slides #multilingual-context .keybox.thinkbox {
-  margin-top: 1.5em;
+  margin-top: 1.2em;
 }
 
 // Native Reveal backgrounds fill the viewport; retain the poster's complete page.
@@ -122,13 +123,73 @@
 }
 
 .reveal .research-slide.viral-evidence-slide {
+  .viral-evidence { display: flex; align-items: flex-start; column-gap: 5%; }
+  .viral-evidence .column > p { font-size: 0.76em; line-height: 1.25; margin: 0 0 0.45em; }
+  .viral-evidence .column > p:has(img) { margin: 0.3em 0; }
+  .viral-evidence img { margin: 0 auto; max-width: 100%; object-fit: contain; }
   > p:has(img) { margin: 0.25em 0; }
   > p:has(img) img { margin: 0 auto; }
   table {
-    font-size: 0.7em;
+    font-size: 0.63em;
     line-height: 1.2;
     margin: 0.4em 0;
     th, td { padding: 0.25em 0.45em; }
   }
-  .keybox.thinkbox { margin-top: 1.2em; font-size: 0.85em; }
+  .keybox.thinkbox { margin-top: 0.8em; font-size: 0.85em; }
+}
+
+.reveal .research-slide.tlens-evidence-slide {
+  .tlens-evidence { display: flex; align-items: center; column-gap: 4%; }
+  .tlens-evidence .column > p { font-size: 0.83em; line-height: 1.3; }
+  .tlens-evidence .column > p:has(img) { margin: 0; }
+  .tlens-evidence img { width: 100%; height: auto; margin: 0; }
+  .tlens-evidence table { font-size: 0.73em; line-height: 1.3; }
+}
+
+.reveal .research-slide.diversinews-evidence-slide {
+  .diversinews-evidence { display: flex; align-items: center; column-gap: 5%; }
+  .column { font-size: 0.8em; line-height: 1.35; }
+  .column p { margin: 0 0 0.65em; }
+  .column ul { margin: 0.65em 0 0.9em 1em; }
+  .column li { margin-bottom: 0.35em; }
+  .column > p:has(img) { margin: 0 0 0.8em; }
+  img { width: 100%; height: 320px; margin: 0; object-fit: contain; }
+  .column:last-child > p:not(:has(img)) { font-size: 0.78em; line-height: 1.3; }
+  .diversinews-relevance { color: #1261c9; }
+  .diversinews-redundancy { color: #b45309; }
+  .diversinews-relevance strong, .diversinews-redundancy strong { color: inherit; }
+  .diversinews-objective { margin-top: 0.25em; font-size: 0.8em; }
+  .diversinews-objective > p { margin: 0.25em 0; text-align: center; }
+  .diversinews-objective .MathJax_Display { margin: 0.25em 0 !important; }
+  .diversinews-objective > p:last-child { font-size: 0.75em; text-align: center; }
+  .diversinews-objective .math.display { font-size: 0.9em; }
+}
+
+.reveal .research-slide.gitsearch-evidence-slide {
+  > p { font-size: 0.9em; margin: 0.4em 0 0.7em; }
+  .gitsearch-evidence { display: flex; align-items: center; column-gap: 4%; }
+  .column > p { font-size: 0.78em; margin: 0 0 0.7em; line-height: 1.35; }
+  .column > p:has(img) { margin: 0; }
+  img { width: 100%; height: 455px; margin: 0 auto; object-fit: contain; }
+}
+
+// Match Reveal's full-viewport background, including its contain letterboxing.
+.reveal .slides #drive-framework .drive-highlights {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: calc(100vw / var(--slide-scale));
+  height: calc(100vh / var(--slide-scale));
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  overflow: visible;
+
+  .drive-highlight {
+    fill: none;
+    stroke: #e00000;
+    stroke-width: 8;
+  }
 }
