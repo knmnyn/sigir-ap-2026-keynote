@@ -810,7 +810,7 @@ Principal Investigators
 :::: {.credits-grid data-group="pi"}
 
 ::: {.contributor data-author="Chen, T." data-full-name="Tsuhan Chen"}
-[![](assets/contributors/igyro/chen-t.jpg){fig-alt="Tsuhan Chen"}[Tsuhan Chen]{.full-name aria-hidden="true"}](https://www.nus.edu.sg/about/management/chen-tsuhan){target="_blank" rel="noopener noreferrer" aria-label="Tsuhan Chen — open profile"}
+[![](assets/contributors/igyro/chen-t.jpg){fig-alt="Tsuhan Chen"}[Tsuhan Chen]{.full-name aria-hidden="true"}](https://discovery.nus.edu.sg/12786-tsuhan-chen){target="_blank" rel="noopener noreferrer" aria-label="Tsuhan Chen — open profile"}
 :::
 
 ::: {.contributor data-author="Lee, M. L." data-full-name="Mong Li Lee"}
@@ -838,7 +838,7 @@ Principal Investigators
 :::
 
 ::: {.contributor data-author="Lim, N." data-full-name="Noah Lim"}
-[![](assets/contributors/igyro/lim-n.jpg){fig-alt="Noah Lim"}[Noah Lim]{.full-name aria-hidden="true"}](https://bizfaculty.nus.edu.sg/faculty-details/?profId=540){target="_blank" rel="noopener noreferrer" aria-label="Noah Lim — open profile"}
+[![](assets/contributors/igyro/lim-n.jpg){fig-alt="Noah Lim"}[Noah Lim]{.full-name aria-hidden="true"}](https://discovery.nus.edu.sg/4966-noah-lim){target="_blank" rel="noopener noreferrer" aria-label="Noah Lim — open profile"}
 :::
 
 ::: {.contributor data-author="Sim, T." data-full-name="Terence Sim"}
@@ -1034,7 +1034,7 @@ Co-authors
 :::
 
 ::: {.contributor data-author="Qi, P." data-full-name="Peng Qi"}
-[![](assets/contributors/igyro/qi-p.jpg){fig-alt="Peng Qi"}[Peng Qi]{.full-name aria-hidden="true"}](https://pengqi.site/){target="_blank" rel="noopener noreferrer" aria-label="Peng Qi — open profile"}
+[![](assets/contributors/igyro/qi-p.jpg){fig-alt="Peng Qi"}[Peng Qi]{.full-name aria-hidden="true"}](https://pengqi.website/){target="_blank" rel="noopener noreferrer" aria-label="Peng Qi — open profile"}
 :::
 
 ::: {.contributor data-author="Ritter, A." data-full-name="Alan Ritter"}
