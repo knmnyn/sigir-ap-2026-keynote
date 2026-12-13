@@ -13,9 +13,8 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  # Outline phase: publish only the explicitly requested cover sample.
-  # After outline approval and slide authoring, change this to index.qmd.
-  DECK_SOURCE: title-slide.qmd
+  # Publish the full keynote; title-slide.qmd remains a local cover sample.
+  DECK_SOURCE: index.qmd
 
 jobs:
   build:
