@@ -366,7 +366,42 @@ At zero, **lock responses in Poll Everywhere**, then return to the deck and clic
 
 :::
 
-{{< include includes/platform-regulation.qmd >}}
+## From judging claims to governing platforms {#targets-reveal .platform-regulation-slide data-bg-caption="Figure 6" data-bg-caption-href="https://ctic.nus.edu.sg/igyro/Beyond-Falsehoods-2026-Report.pdf#page=22"}
+
+:::: {.columns}
+::: {.column width="54%"}
+
+![](assets/beyond-falsehoods-2026-targets.png){height=455 fig-alt="Figure 6: creators are the most frequently targeted actors by 2025; platforms are second, followed by media, knowing sharers and innocent sharers."}
+
+:::
+::: {.column width="42%"}
+
+| Judge the claim | Govern the platform |
+|:---|:---|
+| **Truth-policing: ~25%** | **Platform systems governance: ~35%** |
+| Determine truth or falsity | Assess and manage systemic risks |
+| Correction or removal | Transparency, reporting and notice-and-action |
+
+:::
+::::
+
+::: {.platform-regulation-note}
+Approximate, overlapping shares of hard-law instruments. Figure 6 counts targeted actors; the percentages describe regulatory models.
+:::
+
+::: {.source-citation}
+[[1]](#main-references) [Abbas et al. (2026). “Beyond Falsehoods 2026.” *CTIC report*, Fig. 6, p. 21; Table 3, pp. 28–29.](https://ctic.nus.edu.sg/igyro/Beyond-Falsehoods-2026-Report.pdf#page=30)
+:::
+
+::: {.notes}
+
+[Open target-ranking controls](https://www.polleverywhere.com/ranking_polls/jn8yLLnOjcsRzMOVdrhra){target="_blank" rel="noopener"}
+
+Keep responses locked during the reveal. Explain that the broad Sharers choice splits into knowing sharers (185 instruments) and innocent sharers (69). Their overlap is not reported, so do not sum them or claim a definite combined rank against platforms (219). Creators lead with 277. Use this distinction to unpack the audience predictions. Then pivot from WHO is regulated to HOW regulation operates. The platform-systems-governance model imposes procedural and organizational duties; Table 3 describes it as rising sharply since 2022. Its approximate 35% is not the percentage of laws targeting platforms. The truth-policing 25% is a global model share; Singapore POFMA is an example, not its denominator.
+
+For SIGIR, this brings the design of ranking and recommendation into the regulatory conversation. These models can coexist; the chart and table do not establish that one has replaced the other. Deactivate after discussion and preserve audience responses. Allow roughly 3–4 minutes for the reveal and synthesis.
+
+:::
 
 ## TL;DR: It's complicated
 
@@ -391,6 +426,180 @@ But AI also mediates all our information exchanges
 So we need to co-evolve
 
 Humans have to match AI as well as vice versa
+
+## iGyro contributors {#igyro-credits .credits-slide visibility=uncounted data-bg-caption="Portraits: author profiles and iGyro project"}
+
+::: {.credits-group-title}
+Principal Investigators
+:::
+
+:::: {.credits-grid data-group="pi"}
+
+::: {.contributor data-author="Chen, T."}
+[![](assets/contributors/igyro/chen-t.jpg){fig-alt="Tsuhan Chen"}[Chen]{.surname}](https://www.nus.edu.sg/about/management/chen-tsuhan){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Lee, M. L."}
+[![](assets/contributors/igyro/lee-m-l.jpg){fig-alt="Mong Li Lee"}[Lee]{.surname}](https://www.comp.nus.edu.sg/~leeml/){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Chesterman, S."}
+[![](assets/contributors/igyro/chesterman-s.jpg){fig-alt="Simon Chesterman"}[Chesterman]{.surname}](https://law.nus.edu.sg/people/simon-chesterman/){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Hsu, W."}
+[![](assets/contributors/igyro/hsu-w.jpg){fig-alt="Wynne Hsu"}[Hsu]{.surname}](https://www.comp.nus.edu.sg/~whsu/){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Jaidka, K."}
+[![](assets/contributors/igyro/jaidka-k.jpg){fig-alt="Kokil Jaidka"}[Jaidka]{.surname}](https://kokiljaidka.wordpress.com/){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Kan, M.-Y."}
+[![](assets/contributors/igyro/kan-m-y.jpg){fig-alt="Min-Yen Kan"}[Kan]{.surname}](https://www.comp.nus.edu.sg/~kanmy/){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Kankanhalli, M."}
+[![](assets/contributors/igyro/kankanhalli-m.jpg){fig-alt="Mohan Kankanhalli"}[Kankanhalli]{.surname}](https://www.comp.nus.edu.sg/~mohan/){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Lim, N."}
+[![](assets/contributors/igyro/lim-n.jpg){fig-alt="Noah Lim"}[Lim]{.surname}](https://bizfaculty.nus.edu.sg/faculty-details/?profId=540){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Sim, T."}
+[![](assets/contributors/igyro/sim-t.jpg){fig-alt="Terence Sim"}[Sim]{.surname}](https://www.comp.nus.edu.sg/~tsim/){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Taeihagh, A."}
+[![](assets/contributors/igyro/taeihagh-a.jpg){fig-alt="Araz Taeihagh"}[Taeihagh]{.surname}](https://www.taeihagh.com/){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Tan, R. T."}
+[![](assets/contributors/igyro/tan-r-t.jpg){fig-alt="Robby Tan"}[Tan]{.surname}](https://tanrobby.github.io/index.html){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Tung, A."}
+[![](assets/contributors/igyro/tung-a.jpg){fig-alt="Anthony Tung"}[Tung]{.surname}](https://www.comp.nus.edu.sg/~atung/){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Xiao, X."}
+[![](assets/contributors/igyro/xiao-x.jpg){fig-alt="Xiaokui Xiao"}[Xiao]{.surname}](https://www.comp.nus.edu.sg/~xiaoxk/){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Yu, J."}
+[![](assets/contributors/igyro/yu-j.jpg){fig-alt="Jun Yu"}[Yu]{.surname}](https://discovery.nus.edu.sg/24727-jun-yu){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Yue, A."}
+[![](assets/contributors/igyro/yue-a.jpg){fig-alt="Audrey Yue"}[Yue]{.surname}](https://discovery.nus.edu.sg/10182-ingsun-audrey-yue){target="_blank" rel="noopener"}
+:::
+
+::::
+
+::: {.credits-group-title .coauthors}
+Co-authors
+:::
+
+:::: {.credits-grid data-group="other"}
+
+::: {.contributor data-author="Abbas, F."}
+[![](assets/contributors/igyro/abbas-f.jpg){fig-alt="Fakhar Abbas"}[Abbas]{.surname}](https://sites.google.com/view/fakharabbas/home){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Aneja, H."}
+[[Pending]{.portrait-unavailable aria-label="Portrait pending: Harshit Aneja"}[Aneja]{.surname}](https://www.researchgate.net/scientific-contributions/Harshit-Aneja-2299155909){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Cheng, H."}
+[![](assets/contributors/igyro/cheng-h.jpg){fig-alt="Harry Cheng"}[Cheng]{.surname}](https://xacheng1996.github.io/){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Fan, S."}
+[![](assets/contributors/igyro/fan-s.jpg){fig-alt="Shaojing Fan"}[Fan]{.surname}](https://sites.google.com/site/fanshaojing/){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Huang, Y."}
+[![](assets/contributors/igyro/huang-y.jpg){fig-alt="Yiqian Huang"}[Huang]{.surname}](https://www.comp.nus.edu.sg/~yiqian/){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Koch, I."}
+[![](assets/contributors/igyro/koch-i.jpg){fig-alt="Ingrid Koch"}[Koch]{.surname}](https://www.kenan-flagler.unc.edu/faculty/directory/ingrid-koch/){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Lakshmanan, L. V. S."}
+[![](assets/contributors/igyro/lakshmanan-l-v-s.jpg){fig-alt="Laks V. S. Lakshmanan"}[Lakshmanan]{.surname}](https://www.cs.ubc.ca/~laks/){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Li, S."}
+[![](assets/contributors/igyro/li-s.jpg){fig-alt="Shuwei Li"}[Li]{.surname}](https://nothingiknow.github.io/){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Lin, W."}
+[![](assets/contributors/igyro/lin-w.jpg){fig-alt="Wenqing Lin"}[Lin]{.surname}](https://edwlin.github.io/){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Liu, M.-H."}
+[![](assets/contributors/igyro/liu-m-h.jpg){fig-alt="Ming-Hui Liu"}[Liu]{.surname}](https://mima.sdu.edu.cn/Members/liuminghui/liuminghui.html){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Loh, R. S. M."}
+[![](assets/contributors/igyro/loh-r-s-m.jpg){fig-alt="Renae Sze Ming Loh"}[Loh]{.surname}](https://renaeloh.com/){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Mujtahid, I. B. I."}
+[![](assets/contributors/igyro/mujtahid-i-b-i.jpg){fig-alt="Nur Insyirah Binte Imam Mujtahid"}[Mujtahid]{.surname}](https://www.linkedin.com/in/insyirah-mujtahid/){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Mukerjee, S."}
+[![](assets/contributors/igyro/mukerjee-s.jpg){fig-alt="Subhayan Mukerjee"}[Mukerjee]{.surname}](https://wrahool.github.io/){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Putra, E. N."}
+[![](assets/contributors/igyro/putra-e-n.jpg){fig-alt="Eka Nugraha Putra"}[Putra]{.surname}](https://ekanugrahaputra.wordpress.com/){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Qi, P."}
+[![](assets/contributors/igyro/qi-p.jpg){fig-alt="Peng Qi"}[Qi]{.surname}](https://pengqi.site/){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Salazar, D. F."}
+[![](assets/contributors/igyro/salazar-d-f.jpg){fig-alt="Diego F. Salazar"}[Salazar]{.surname}](https://www.diegosalazar.net/){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Seres, G."}
+[![](assets/contributors/igyro/seres-g.jpg){fig-alt="Gyula Seres"}[Seres]{.surname}](https://gyulaseres.weebly.com/){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Shen, Z."}
+[[Pending]{.portrait-unavailable aria-label="Portrait pending: Zhiqi Shen"}[Shen]{.surname}](https://www.salesforce.com/blog/author/zhiqi-shen/){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Tan, L."}
+[![](assets/contributors/igyro/tan-l.jpg){fig-alt="Lei Tan"}[Tan]{.surname}](https://stone96123.github.io/){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Tang, B."}
+[![](assets/contributors/igyro/tang-b.jpg){fig-alt="Bo Tang"}[Tang]{.surname}](https://acm.sustech.edu.cn/btang/){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Wang, T."}
+[![](assets/contributors/igyro/wang-t.jpg){fig-alt="Tianyi Wang"}[Wang]{.surname}](https://www.tianyiwang.xyz/){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Xu, D."}
+[![](assets/contributors/igyro/xu-d.jpg){fig-alt="Danni Xu"}[Xu]{.surname}](https://openreview.net/profile?id=~danni_xu1){target="_blank" rel="noopener"}
+:::
+
+::: {.contributor data-author="Zhang, S."}
+[![](assets/contributors/igyro/zhang-s.jpg){fig-alt="Shiqi Zhang"}[Zhang]{.surname}](https://www.comp.nus.edu.sg/~s-zhang/){target="_blank" rel="noopener"}
+:::
+
+::::
+
+::: {.background-caption}
+Portraits: author profiles and iGyro project
+:::
 
 # References {visibility=uncounted}
 
@@ -431,13 +640,3 @@ Humans have to match AI as well as vice versa
 | [The Information Gyroscope](#igyro) | Nano Banana 3 | [View prompt](assets/prompts/igyro-nano-banana-3.txt) |
 | [For Want of a Nail](#for-want-of-a-nail) | Nano Banana 3 | [View prompt](assets/prompts/for-want-of-a-nail-banana-3.txt) |
 | [For Want of a Good RAG](#for-want-of-a-rag) | Nano Banana 3 | [View prompt](assets/prompts/for-want-of-a-rag-banana-3.txt) |
-
-## iGyro contributors {#igyro-credits .credits-slide visibility=uncounted data-bg-caption="Portraits: author profiles and iGyro project"}
-
-```{=html}
-{{< include includes/igyro-credits.html >}}
-```
-
-::: {.background-caption}
-Portraits: author profiles and iGyro project
-:::
