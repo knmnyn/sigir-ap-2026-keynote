@@ -2,7 +2,21 @@
 (() => {
   function setup() {
     if (!window.Reveal) return;
+    function updatePromptNumbers() {
+      const counted = Reveal.getSlides().filter(slide =>
+        !["hidden", "uncounted"].includes(slide.dataset.visibility)
+      );
+      const numbers = new Map(counted.map((slide, index) => [slide.id, index + 1]));
+      for (const link of document.querySelectorAll('.background-source tbody td:first-child a[href^="#"]')) {
+        const id = decodeURIComponent(link.getAttribute("href").replace(/^#\/?/, ""));
+        const number = numbers.get(id);
+        link.dataset.slideLabel ||= link.textContent;
+        link.textContent = number === undefined
+          ? link.dataset.slideLabel : `[${number}] ${link.dataset.slideLabel}`;
+      }
+    }
     function update() {
+      updatePromptNumbers();
       const header = document.querySelector(".presentation-header");
       if (!header) return;
       // Leave Reveal's native counter in place for its plugins; mirror its text.

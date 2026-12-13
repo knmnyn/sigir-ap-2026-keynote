@@ -1,29 +1,49 @@
 ---
 title: "Fact Checking is Dead — Long Live Fact Checking"
 subtitle: "SIGIR-AP 2026 Keynote"
-author: "Min-Yen Kan"
+author: "Min-Yen Kan (knmnyn)"
 institute: "National University of Singapore"
 ---
 
-<!--
-OUTLINE PHASE: do not render or preview this file yet.
-
-Develop local/notes/outline.md with the user first. The keynote is 45 minutes and interactive.
-The supplied abstract establishes the title and topic. Develop and agree the
-narrative, interaction plan, and timing before authoring the rest of the deck.
-This file deliberately contains no body slides.
-
-After outline approval, author the slides here. Use # for section dividers,
-## for body slides, and ::: notes blocks for delivery cues and sources.
-Keep interaction instructions on the relevant slide and facilitation details
-in notes. Budget audience response and discussion time inside the 45 minutes.
--->
-
 ## ⚠️ This is a Participatory Keynote
 
-Scan the QR code
+:::: {.columns}
+::: {.column width="65%"}
 
-## The Information Gyroscope {#igyro .muted-background background-image="assets/gyroscope-storm-bridge.png" data-bg-overlay="0.72" data-ken-burns="out" data-kb-duration="30" data-kb-scale="1.10" data-kb-origin="35% 50%" data-bg-caption="Image: Nano Banana 3" data-bg-caption-link="#/ai-image-generation-prompts" data-bg-caption-alpha="0.85"}
+1. Scan/Click the QR code or open **[pollev.com/knmnyn](https://pollev.com/knmnyn)** on your device.
+2. No account needed. Tap **Skip** if you prefer not to give a screen name if asked.
+3. Keep the page or tab open.
+
+Thanks!
+
+:::
+::: {.column width="30%" .participation-qr}
+
+[![https://pollev.com/knmnyn](assets/qr/polleverywhere-knmnyn.png){width=400 fig-alt="QR code for https://pollev.com/knmnyn"}](https://pollev.com/knmnyn)
+
+:::
+::::
+
+## The Information Gyroscope {#igyro .muted-background background-image="assets/gyroscope-storm-bridge.png" data-ken-burns="out" data-kb-duration="30" data-kb-scale="1.10" data-kb-origin="35% 50%" data-bg-caption="Framework: iGyro Website" data-bg-caption-href="https://ctic.nus.edu.sg/igyro/" data-bg-caption-alpha="0.85"}
+
+:::: {.columns .igyro-layout}
+::: {.column width="57%"}
+
+**Consumer behaviour connects the information ecosystem.**
+
+- **Creation:** how misleading content is produced.
+- **Dissemination:** how information spreads through networks.
+- **Consumption:** how people interpret and respond to information.
+
+**Regulation and policy** shape the wider system.
+
+:::
+::: {.column width="38%" .igyro-diagram}
+
+![](assets/igyro-framework.png){height=583 fig-alt="iGyro framework: consumer behaviour connects creation of misinformation, dissemination of information and consumption of digital information, within regulation and policy"}
+
+:::
+::::
 
 ## What is Fact Checking?
 
@@ -33,7 +53,7 @@ Supported, Unsupported, Not Enough Information
 
 So why is Fact Checking dead?
 
-## For Want of a Nail
+## For Want of a Nail {#for-want-of-a-nail .muted-background background-image="assets/for-want-of-a-nail.jpg" background-position="50% 80%" data-ken-burns="out" data-kb-duration="30" data-kb-scale="1.10" data-kb-origin="50% 80%" data-bg-caption="Image: Nano Banana 3" data-bg-caption-link="#/ai-image-generation-prompts" data-bg-caption-alpha="0.85"}
 
 * For want of a nail, the shoe was lost;
 * For want of a shoe, the horse was lost;
@@ -43,7 +63,15 @@ So why is Fact Checking dead?
 
 And all for the want of a horseshoe nail.
 
-## For Want of a good RAG
+## For Want of a Good RAG {#for-want-of-a-rag data-bg-caption="Image: Nano Banana 3" data-bg-caption-link="#/ai-image-generation-prompts" data-bg-caption-alpha="0.85"}
+
+:::: {.columns}
+::: {.column width="33%" .foreground-portrait}
+
+![](assets/prompts/for-want-of-a-rag-banana-3.jpg){width=375 fig-alt="A blacksmith holding a clean rag beside an anvil and a barrel of rags branded WWW"}
+
+:::
+::: {.column width="62%"}
 
 * Facts retrieved within $n$ documents 
 * They must be reranked within $k$
@@ -53,6 +81,9 @@ And all for the want of a horseshoe nail.
 * The user must act 
 
 Where a user can be human or alien
+
+:::
+::::
 
 ## AI Chasm of Death
 
@@ -102,7 +133,15 @@ Making our citizenry more critical is necessary
 
 # Outline 3
 
-## Conclusion 
+## The Future is Centaurian
+
+AI agents are our drivetrain
+
+But AI also mediates all our information exchanges
+
+So we need to co-evolve
+
+Humans have to match AI as well as vice versa
 
 # References {visibility=uncounted}
 
@@ -139,3 +178,5 @@ Making our citizenry more critical is necessary
 | Slide | Generator | Prompt |
 | :--- | :--- | :--- |
 | [The Information Gyroscope](#igyro) | Nano Banana 3 | [View prompt](assets/prompts/igyro-nano-banana-3.txt) |
+| [For Want of a Nail](#for-want-of-a-nail) | Nano Banana 3 | [View prompt](assets/prompts/for-want-of-a-nail-banana-3.txt) |
+| [For Want of a Good RAG](#for-want-of-a-rag) | Nano Banana 3 | [View prompt](assets/prompts/for-want-of-a-rag-banana-3.txt) |

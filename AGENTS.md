@@ -8,6 +8,7 @@
 - Exceptions explicitly requested by the user: render `title-slide.qmd` as a sample cover and `cover-styles.qmd` as three alternative cover designs. This does not authorize rendering or drafting the remaining deck.
 - Apply the general Presentations guidelines for narrative, writing, sources, layout, and review. Apply SOCUG Light for specific style constraints.
 - Prefer simple Markdown over HTML when authoring slides; use HTML only when needed for a layout or behavior that Markdown cannot express cleanly.
+- Use the shared `.background-caption` image-credit class for all image credits, including foreground images. Set `data-bg-caption` and `data-bg-caption-link` on the slide heading to generate the standard caption and prompt link. Keep generated-image prompts in the shared appendix registry.
 - For still-image slide backgrounds, prefer a Ken Burns effect: a slow zoom in or zoom out.
 - Use the local CP4285 slides as a reference for Quarto structure and annotation delivery, without importing course-specific content requirements.
 - Keep chalkboard enabled and `embed-resources: false`. When rendered output is delivered, include its supporting asset directory.
