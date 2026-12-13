@@ -5,7 +5,8 @@
   img { max-width: 100%; object-fit: contain; }
   table { width: 100%; font-size: 0.60em; line-height: 1.3; }
   th, td { width: 50%; vertical-align: top; padding: 0.55em 0.5em; }
-  th:nth-child(2), td:nth-child(2) { background: #fff4e8; border-left: 4px solid #dd7921; }
-  th:nth-child(2), td:nth-child(2) strong { color: #a34d00; }
+  .keybox { font-size: 0.75em; line-height: 1.3; padding: 1em 1.1em; }
   .platform-regulation-note { font-size: 0.52em; line-height: 1.3; color: #44546a; margin-top: 22px; }
+  .knowing-sharers, .knowing-sharers strong { color: #ed7d31; }
+  .innocent-sharers, .innocent-sharers strong { color: #5b9bd5; }
 }

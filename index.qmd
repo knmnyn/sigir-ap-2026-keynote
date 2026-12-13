@@ -7,7 +7,7 @@ author: "Min-Yen Kan (knmnyn)"
 institute: "National University of Singapore"
 format:
   revealjs:
-    theme: [default, styles/socug-light.scss, styles/keynote-cover.scss, styles/platform-regulation.scss, styles/igyro-credits.scss, styles/research-evidence.scss]
+    theme: [default, styles/socug-light.scss, styles/keynote-cover.scss, styles/platform-regulation.scss, styles/igyro-credits.scss, styles/igyro-credits-interactions.scss, styles/conclusion.scss, styles/research-evidence.scss]
 ---
 
 # Fact Checking is Dead —<br>Long Live Fact Checking {#title-slide .sample-cover .keynote-cover data-section-title="Introduction" data-section-start="this-is-a-participatory-keynote"}
@@ -28,7 +28,9 @@ Thanks!
 :::
 ::: {.column width="30%" .participation-qr}
 
-[![https://pollev.com/knmnyn](assets/qr/polleverywhere-knmnyn.png){width=400 fig-alt="QR code for https://pollev.com/knmnyn"}](https://pollev.com/knmnyn)
+[![](assets/qr/polleverywhere-knmnyn.png){width=400 fig-alt="QR code for pollev.com/knmnyn"}](https://pollev.com/knmnyn)
+
+[pollev.com/knmnyn](https://pollev.com/knmnyn)
 
 :::
 ::::
@@ -51,7 +53,7 @@ On your laptop, log in to Poll Everywhere and click **Activate**. If locked, unl
 
 If the external frame cannot connect, use the live-poll link above on the projector window. Use the deck navigation controls to advance if the embedded page has keyboard focus.
 
-Click **Activate** and unlock responses if needed. The projected iframe displays results; advancing this deck does not activate the poll. Participants stay at pollev.com/knmnyn. Their after-response message includes the recording notice and slide/video links.
+Click **Activate** and unlock responses if needed. The projected iframe displays results; advancing this deck does not activate the poll. Participants stay at [pollev.com/knmnyn](https://pollev.com/knmnyn). Their after-response message includes the recording notice and slide/video links.
 
 When finished, lock responses in Poll Everywhere, briefly discuss the audience choices, then advance to The Information Gyroscope. Return focus to speaker view to advance the deck.
 
@@ -189,11 +191,17 @@ Or: _Writing a novel is very different than reading one_
 :::
 ::::
 
-::: {.source-citation .fragment data-fragment-index="1"}
+:::: {.source-citation}
+
+::: {.fragment data-fragment-index="1"}
+
 [[18]](#main-references-6) [Kruger & Dunning (1999). “Unskilled and unaware of it.” *J. Pers. Soc. Psychol.*](https://doi.org/10.1037/0022-3514.77.6.1121)
 
-[[19]](#main-references-6) [Leong (2025). “Beware the AI Chasm of Death.” *Medium*, commentary.](https://benlwl.medium.com/beware-the-ai-chasm-of-death-e7a8083c409d)
 :::
+
+[[19]](#main-references-6) [Leong (2025). “Beware the AI Chasm of Death.” *Medium*, commentary.](https://benlwl.medium.com/beware-the-ai-chasm-of-death-e7a8083c409d)
+
+::::
 
 ::: {.notes}
 
@@ -252,7 +260,9 @@ Rank these categories from **most to fewest laws adopted worldwide (1995–2025)
 :::
 ::: {.column width="25%" .participation-qr}
 
-[![pollev.com/knmnyn](assets/qr/polleverywhere-knmnyn.png){width=250 fig-alt="Scan to rank the three categories at pollev.com/knmnyn"}](https://pollev.com/knmnyn)
+[![](assets/qr/polleverywhere-knmnyn.png){width=250 fig-alt="Scan to rank the three categories at pollev.com/knmnyn"}](https://pollev.com/knmnyn)
+
+[pollev.com/knmnyn](https://pollev.com/knmnyn)
 
 Rank all three, then **Submit**.
 
@@ -270,7 +280,7 @@ Rank all three, then **Submit**.
 
 De/activate link: https://www.polleverywhere.com/ranking_polls/2Jt2zgwKxPlHm1rFwtr25
 
-Click **Activate** and **unlock responses** on your laptop. This switches pollev.com/knmnyn to the ranking question. Ask participants to rank all three categories and submit, then advance to the live-results slide. Return focus to speaker view to advance the deck.
+Click **Activate** and **unlock responses** on your laptop. This switches [pollev.com/knmnyn](https://pollev.com/knmnyn) to the ranking question. Ask participants to rank all three categories and submit, then advance to the live-results slide. Return focus to speaker view to advance the deck.
 
 :::
 
@@ -323,6 +333,8 @@ _N.B._: Categories overlap.
 
 This was up to 2025.
 
+We can see the effects of COVID-19.
+
 :::
 ::::
 
@@ -352,7 +364,9 @@ Rank these actors from **most to fewest laws adopted worldwide (1995–2025)** t
 :::
 ::: {.column width="45%" .participation-qr}
 
-[![pollev.com/knmnyn](assets/qr/polleverywhere-knmnyn.png){width=280 fig-alt="Scan to rank three actors at pollev.com/knmnyn"}](https://pollev.com/knmnyn)
+[![](assets/qr/polleverywhere-knmnyn.png){width=280 fig-alt="Scan to rank three actors at pollev.com/knmnyn"}](https://pollev.com/knmnyn)
+
+[pollev.com/knmnyn](https://pollev.com/knmnyn)
 
 Rank all three, then **Submit**.
 
@@ -365,7 +379,7 @@ Rank all three, then **Submit**.
 
 [Open audience ranking results](https://www.polleverywhere.com/ranking_polls/AvwFgSrEdfDqhXpMGE25O?preview=true&controls=none){target="_blank" rel="noopener"}
 
-Activate this activity and unlock responses on your laptop. Participants stay at pollev.com/knmnyn, reorder all three actors and submit. Poll Everywhere randomizes the initial participant order; the chart aggregates ranking points, not counts of laws. Advance to the live-results slide and start its 30-second timer. Lock responses in Poll Everywhere when time is up, then reveal the figure. Break Sharers down into knowing and innocent sharers during the discussion; the figure does not provide a combined Sharers total.
+Activate this activity and unlock responses on your laptop. Participants stay at [pollev.com/knmnyn](https://pollev.com/knmnyn), reorder all three actors and submit. Poll Everywhere randomizes the initial participant order; the chart aggregates ranking points, not counts of laws. Advance to the live-results slide and start its 30-second timer. Lock responses in Poll Everywhere when time is up, then reveal the figure. Break Sharers down into knowing and innocent sharers during the discussion; the figure does not provide a combined Sharers total.
 
 :::
 
@@ -420,11 +434,15 @@ At zero, **lock responses in Poll Everywhere**, then return to the deck and clic
 | Determine truth or falsity | Assess and manage systemic risks |
 | Correction or removal | Transparency, reporting and notice-and-action |
 
+::: {.keybox .fragment}
+🤔 To think about: How about the resilience of the citizenry?
+:::
+
 :::
 ::::
 
 ::: {.platform-regulation-note}
-N.B. The study distinguishes between **Knowing** and **Innocent Sharers**.
+N.B. The study distinguishes between [**Knowing**]{.knowing-sharers} and [**Innocent Sharers**]{.innocent-sharers}.
 :::
 
 ::: {.source-citation}
@@ -445,13 +463,13 @@ For SIGIR, this brings the design of ranking and recommendation into the regulat
 
 :::
 
-## TL;DR: It's complicated
+##
 
-The misinformation gap is widening
+Governance sets the stage
 
-Making our citizenry more critical is necessary
-
-## What is Fact
+::: {.fragment .governance-technology-reveal}
+Now let's examine the technology
+:::
 
 # Dual-Use Technology
 
@@ -471,9 +489,17 @@ A genuine image can still carry a misleading caption.
 [[8]](#main-references-2) [Tan et al. (2026). “Aggregating diverse cue experts.” *AAAI*.](https://doi.org/10.1609/aaai.v40i11.37890)
 :::
 
-## (Fake) News gets Multilingual {#multilingual-context .research-slide}
+## (Fake) News gets Multilingual {#multilingual-context .research-slide data-bg-caption="Naous et al.: Fig. 1" data-bg-caption-href="https://aclanthology.org/2026.emnlp-main.783.pdf#page=2"}
 
-**Camellia** tests cultural context across **9 Asian languages and 6 cultures**.
+**Camellia** 🌺 tests cultural context across **9 Asian languages and 6 cultures**.
+
+:::: {.columns .camellia-evidence}
+::: {.column width="62%"}
+
+![](assets/research/camellia-figure-1.png){height=410 fig-alt="Camellia Figure 1: six Asian cultures and nine languages, culturally grounded and neutral masked contexts, cultural entities, and three evaluation tasks: cultural context adaptation, sentiment association and entity extractive QA."}
+
+:::
+::: {.column width="34%"}
 
 | Task | What the model must handle |
 |:---|:---|
@@ -482,6 +508,9 @@ A genuine image can still carry a misleading caption.
 | Entity extraction | Implicit context in the language of the source |
 
 Performance and cultural associations vary across model families.
+
+:::
+::::
 
 ::: {.keybox}
 Whose context does a fluent answer assume?
@@ -499,9 +528,12 @@ Source: published EMNLP 2026 paper, sections 3–4 and Limitations. Sahajpreet S
 
 :::
 
-## (Fake) News gets Multistep Reasoning {#multistep-fact-checking .research-slide}
+## (Fake) News gets Multistep Reasoning {#multistep-fact-checking .research-slide data-bg-caption="Ai et al.: M³CHECK architecture" data-bg-caption-href="https://ctic.nus.edu.sg/igyro/assets/igyrosmdm_m3check.pdf"}
 
 **M³CHECK:** Multilingual, Multi-clue, Multi-Hop Fact-Checking
+
+:::: {.columns .m3check-evidence}
+::: {.column width="51%"}
 
 1. **Decompose:** break a complex claim into simpler clues.
 2. **Retrieve and verify:** check each clue against relevant articles.
@@ -512,6 +544,14 @@ The demonstration exposes intermediate clues for inspection.
 ::: {.keybox}
 Which clue or inference would you challenge?
 :::
+
+:::
+::: {.column width="45%"}
+
+![](assets/research/m3check-system-architecture.png){height=550 fig-alt="M³CHECK system architecture: multilingual claim enters decomposer and retriever; retrieved articles support clue verification by a fact-checker, then a fact reasoner produces a label and conclusion."}
+
+:::
+::::
 
 ::: {.source-citation}
 [[13]](#main-references-4) [Ai et al. (2025). “M³CHECK.” *iGYRO SMDM*, demo poster.](https://ctic.nus.edu.sg/igyro/assets/igyrosmdm_m3check.pdf)
@@ -728,7 +768,40 @@ FlowSteer here is Li, Wu, Fu, Jaques, Zhou and Kan, arXiv:2605.11514v2. It studi
 
 :::
 
-## Conclusion {#igyro-credits .credits-slide visibility=uncounted data-bg-caption="Portraits: author profiles and iGyro project"}
+## Conclusion {#igyro-credits .credits-slide .credits-expanded .conclusion-variant visibility=uncounted data-bg-caption="Portraits: author profiles and iGyro project"}
+
+:::::::: {.columns .conclusion-layout}
+::::::: {.column .conclusion-left}
+
+::: {.conclusion-placeholder}
+**Conclusion placeholder**
+
+Replace this text with the final takeaway and closing call to action.
+:::
+
+:::::: {.conclusion-access}
+::::: {.conclusion-qr}
+[![](assets/qr/keynote-access-colour.svg){fig-alt="QR code for the keynote slides"}](https://soc-n.us/knmnyn-sigir-ap-keynote){target="_blank" rel="noopener noreferrer"}
+:::::
+::::: {.conclusion-links}
+
+::: {.conclusion-link}
+**Slides**
+
+[soc-n.us/knmnyn-sigir-ap-keynote](https://soc-n.us/knmnyn-sigir-ap-keynote){target="_blank" rel="noopener noreferrer"}
+:::
+
+::: {.conclusion-link}
+**Video** [Forthcoming]{.forthcoming}
+
+[soc-n.us/knmnyn-sigir-ap-keynote-video](https://soc-n.us/knmnyn-sigir-ap-keynote-video){target="_blank" rel="noopener noreferrer"}
+:::
+
+:::::
+::::::
+
+:::::::
+::::::: {.column .conclusion-right}
 
 ::: {.credits-group-title}
 Principal Investigators
@@ -736,64 +809,64 @@ Principal Investigators
 
 :::: {.credits-grid data-group="pi"}
 
-::: {.contributor data-author="Chen, T."}
-[![](assets/contributors/igyro/chen-t.jpg){fig-alt="Tsuhan Chen"}[Chen]{.surname}](https://www.nus.edu.sg/about/management/chen-tsuhan){target="_blank" rel="noopener"}
+::: {.contributor data-author="Chen, T." data-full-name="Tsuhan Chen"}
+[![](assets/contributors/igyro/chen-t.jpg){fig-alt="Tsuhan Chen"}[Tsuhan Chen]{.full-name aria-hidden="true"}](https://www.nus.edu.sg/about/management/chen-tsuhan){target="_blank" rel="noopener noreferrer" aria-label="Tsuhan Chen — open profile"}
 :::
 
-::: {.contributor data-author="Lee, M. L."}
-[![](assets/contributors/igyro/lee-m-l.jpg){fig-alt="Mong Li Lee"}[Lee]{.surname}](https://www.comp.nus.edu.sg/~leeml/){target="_blank" rel="noopener"}
+::: {.contributor data-author="Lee, M. L." data-full-name="Mong Li Lee"}
+[![](assets/contributors/igyro/lee-m-l.jpg){fig-alt="Mong Li Lee"}[Mong Li Lee]{.full-name aria-hidden="true"}](https://www.comp.nus.edu.sg/~leeml/){target="_blank" rel="noopener noreferrer" aria-label="Mong Li Lee — open profile"}
 :::
 
-::: {.contributor data-author="Chesterman, S."}
-[![](assets/contributors/igyro/chesterman-s.jpg){fig-alt="Simon Chesterman"}[Chesterman]{.surname}](https://law.nus.edu.sg/people/simon-chesterman/){target="_blank" rel="noopener"}
+::: {.contributor data-author="Chesterman, S." data-full-name="Simon Chesterman"}
+[![](assets/contributors/igyro/chesterman-s.jpg){fig-alt="Simon Chesterman"}[Simon Chesterman]{.full-name aria-hidden="true"}](https://law.nus.edu.sg/people/simon-chesterman/){target="_blank" rel="noopener noreferrer" aria-label="Simon Chesterman — open profile"}
 :::
 
-::: {.contributor data-author="Hsu, W."}
-[![](assets/contributors/igyro/hsu-w.jpg){fig-alt="Wynne Hsu"}[Hsu]{.surname}](https://www.comp.nus.edu.sg/~whsu/){target="_blank" rel="noopener"}
+::: {.contributor data-author="Hsu, W." data-full-name="Wynne Hsu"}
+[![](assets/contributors/igyro/hsu-w.jpg){fig-alt="Wynne Hsu"}[Wynne Hsu]{.full-name aria-hidden="true"}](https://www.comp.nus.edu.sg/~whsu/){target="_blank" rel="noopener noreferrer" aria-label="Wynne Hsu — open profile"}
 :::
 
-::: {.contributor data-author="Jaidka, K."}
-[![](assets/contributors/igyro/jaidka-k.jpg){fig-alt="Kokil Jaidka"}[Jaidka]{.surname}](https://kokiljaidka.wordpress.com/){target="_blank" rel="noopener"}
+::: {.contributor data-author="Jaidka, K." data-full-name="Kokil Jaidka"}
+[![](assets/contributors/igyro/jaidka-k.jpg){fig-alt="Kokil Jaidka"}[Kokil Jaidka]{.full-name aria-hidden="true"}](https://kokiljaidka.wordpress.com/){target="_blank" rel="noopener noreferrer" aria-label="Kokil Jaidka — open profile"}
 :::
 
-::: {.contributor data-author="Kan, M.-Y."}
-[![](assets/contributors/igyro/kan-m-y.jpg){fig-alt="Min-Yen Kan"}[Kan]{.surname}](https://www.comp.nus.edu.sg/~kanmy/){target="_blank" rel="noopener"}
+::: {.contributor data-author="Kan, M.-Y." data-full-name="Min-Yen Kan"}
+[![](assets/contributors/igyro/kan-m-y.jpg){fig-alt="Min-Yen Kan"}[Min-Yen Kan]{.full-name aria-hidden="true"}](https://www.comp.nus.edu.sg/~kanmy/){target="_blank" rel="noopener noreferrer" aria-label="Min-Yen Kan — open profile"}
 :::
 
-::: {.contributor data-author="Kankanhalli, M."}
-[![](assets/contributors/igyro/kankanhalli-m.jpg){fig-alt="Mohan Kankanhalli"}[Kankanhalli]{.surname}](https://www.comp.nus.edu.sg/~mohan/){target="_blank" rel="noopener"}
+::: {.contributor data-author="Kankanhalli, M." data-full-name="Mohan Kankanhalli"}
+[![](assets/contributors/igyro/kankanhalli-m.jpg){fig-alt="Mohan Kankanhalli"}[Mohan Kankanhalli]{.full-name aria-hidden="true"}](https://www.comp.nus.edu.sg/~mohan/){target="_blank" rel="noopener noreferrer" aria-label="Mohan Kankanhalli — open profile"}
 :::
 
-::: {.contributor data-author="Lim, N."}
-[![](assets/contributors/igyro/lim-n.jpg){fig-alt="Noah Lim"}[Lim]{.surname}](https://bizfaculty.nus.edu.sg/faculty-details/?profId=540){target="_blank" rel="noopener"}
+::: {.contributor data-author="Lim, N." data-full-name="Noah Lim"}
+[![](assets/contributors/igyro/lim-n.jpg){fig-alt="Noah Lim"}[Noah Lim]{.full-name aria-hidden="true"}](https://bizfaculty.nus.edu.sg/faculty-details/?profId=540){target="_blank" rel="noopener noreferrer" aria-label="Noah Lim — open profile"}
 :::
 
-::: {.contributor data-author="Sim, T."}
-[![](assets/contributors/igyro/sim-t.jpg){fig-alt="Terence Sim"}[Sim]{.surname}](https://www.comp.nus.edu.sg/~tsim/){target="_blank" rel="noopener"}
+::: {.contributor data-author="Sim, T." data-full-name="Terence Sim"}
+[![](assets/contributors/igyro/sim-t.jpg){fig-alt="Terence Sim"}[Terence Sim]{.full-name aria-hidden="true"}](https://www.comp.nus.edu.sg/~tsim/){target="_blank" rel="noopener noreferrer" aria-label="Terence Sim — open profile"}
 :::
 
-::: {.contributor data-author="Taeihagh, A."}
-[![](assets/contributors/igyro/taeihagh-a.jpg){fig-alt="Araz Taeihagh"}[Taeihagh]{.surname}](https://www.taeihagh.com/){target="_blank" rel="noopener"}
+::: {.contributor data-author="Taeihagh, A." data-full-name="Araz Taeihagh"}
+[![](assets/contributors/igyro/taeihagh-a.jpg){fig-alt="Araz Taeihagh"}[Araz Taeihagh]{.full-name aria-hidden="true"}](https://www.taeihagh.com/){target="_blank" rel="noopener noreferrer" aria-label="Araz Taeihagh — open profile"}
 :::
 
-::: {.contributor data-author="Tan, R. T."}
-[![](assets/contributors/igyro/tan-r-t.jpg){fig-alt="Robby Tan"}[Tan]{.surname}](https://tanrobby.github.io/index.html){target="_blank" rel="noopener"}
+::: {.contributor data-author="Tan, R. T." data-full-name="Robby Tan"}
+[![](assets/contributors/igyro/tan-r-t.jpg){fig-alt="Robby Tan"}[Robby Tan]{.full-name aria-hidden="true"}](https://tanrobby.github.io/index.html){target="_blank" rel="noopener noreferrer" aria-label="Robby Tan — open profile"}
 :::
 
-::: {.contributor data-author="Tung, A."}
-[![](assets/contributors/igyro/tung-a.jpg){fig-alt="Anthony Tung"}[Tung]{.surname}](https://www.comp.nus.edu.sg/~atung/){target="_blank" rel="noopener"}
+::: {.contributor data-author="Tung, A." data-full-name="Anthony K. H. Tung"}
+[![](assets/contributors/igyro/tung-a.jpg){fig-alt="Anthony K. H. Tung"}[Anthony K. H. Tung]{.full-name aria-hidden="true"}](https://www.comp.nus.edu.sg/~atung/){target="_blank" rel="noopener noreferrer" aria-label="Anthony K. H. Tung — open profile"}
 :::
 
-::: {.contributor data-author="Xiao, X."}
-[![](assets/contributors/igyro/xiao-x.jpg){fig-alt="Xiaokui Xiao"}[Xiao]{.surname}](https://www.comp.nus.edu.sg/~xiaoxk/){target="_blank" rel="noopener"}
+::: {.contributor data-author="Xiao, X." data-full-name="Xiaokui Xiao"}
+[![](assets/contributors/igyro/xiao-x.jpg){fig-alt="Xiaokui Xiao"}[Xiaokui Xiao]{.full-name aria-hidden="true"}](https://www.comp.nus.edu.sg/~xiaoxk/){target="_blank" rel="noopener noreferrer" aria-label="Xiaokui Xiao — open profile"}
 :::
 
-::: {.contributor data-author="Yu, J."}
-[![](assets/contributors/igyro/yu-j.jpg){fig-alt="Jun Yu"}[Yu]{.surname}](https://discovery.nus.edu.sg/24727-jun-yu){target="_blank" rel="noopener"}
+::: {.contributor data-author="Yu, J." data-full-name="Jun Yu"}
+[![](assets/contributors/igyro/yu-j.jpg){fig-alt="Jun Yu"}[Jun Yu]{.full-name aria-hidden="true"}](https://discovery.nus.edu.sg/24727-jun-yu){target="_blank" rel="noopener noreferrer" aria-label="Jun Yu — open profile"}
 :::
 
-::: {.contributor data-author="Yue, A."}
-[![](assets/contributors/igyro/yue-a.jpg){fig-alt="Audrey Yue"}[Yue]{.surname}](https://discovery.nus.edu.sg/10182-ingsun-audrey-yue){target="_blank" rel="noopener"}
+::: {.contributor data-author="Yue, A." data-full-name="Audrey Yue"}
+[![](assets/contributors/igyro/yue-a.jpg){fig-alt="Audrey Yue"}[Audrey Yue]{.full-name aria-hidden="true"}](https://discovery.nus.edu.sg/10182-ingsun-audrey-yue){target="_blank" rel="noopener noreferrer" aria-label="Audrey Yue — open profile"}
 :::
 
 ::::
@@ -804,99 +877,256 @@ Co-authors
 
 :::: {.credits-grid data-group="other"}
 
-::: {.contributor data-author="Abbas, F."}
-[![](assets/contributors/igyro/abbas-f.jpg){fig-alt="Fakhar Abbas"}[Abbas]{.surname}](https://sites.google.com/view/fakharabbas/home){target="_blank" rel="noopener"}
+::: {.contributor data-author="Abbas, F." data-full-name="Fakhar Abbas"}
+[![](assets/contributors/igyro/abbas-f.jpg){fig-alt="Fakhar Abbas"}[Fakhar Abbas]{.full-name aria-hidden="true"}](https://sites.google.com/view/fakharabbas/home){target="_blank" rel="noopener noreferrer" aria-label="Fakhar Abbas — open profile"}
 :::
 
-::: {.contributor data-author="Aneja, H."}
-[[Pending]{.portrait-unavailable aria-label="Portrait pending: Harshit Aneja"}[Aneja]{.surname}](https://www.researchgate.net/scientific-contributions/Harshit-Aneja-2299155909){target="_blank" rel="noopener"}
+::: {.contributor data-author="Agarwal, S." data-full-name="Sahej Agarwal"}
+[![](assets/contributors/igyro/sahej-agarwal.jpg){fig-alt="Sahej Agarwal"}[Sahej Agarwal]{.full-name aria-hidden="true"}](https://wing.comp.nus.edu.sg/author/sahej-agarwal/){target="_blank" rel="noopener noreferrer" aria-label="Sahej Agarwal — open profile"}
 :::
 
-::: {.contributor data-author="Cheng, H."}
-[![](assets/contributors/igyro/cheng-h.jpg){fig-alt="Harry Cheng"}[Cheng]{.surname}](https://xacheng1996.github.io/){target="_blank" rel="noopener"}
+::: {.contributor data-author="Ai, B. X." data-full-name="Barid Xi Ai"}
+[![](assets/contributors/igyro/barid-xi-ai.jpg){fig-alt="Barid Xi Ai"}[Barid Xi Ai]{.full-name aria-hidden="true"}](https://baridxiai.github.io/){target="_blank" rel="noopener noreferrer" aria-label="Barid Xi Ai — open profile"}
 :::
 
-::: {.contributor data-author="Fan, S."}
-[![](assets/contributors/igyro/fan-s.jpg){fig-alt="Shaojing Fan"}[Fan]{.surname}](https://sites.google.com/site/fanshaojing/){target="_blank" rel="noopener"}
+::: {.contributor data-author="Aneja, H." data-full-name="Harshit Aneja"}
+[[Pending]{.portrait-unavailable aria-label="Portrait pending: Harshit Aneja"}[Harshit Aneja]{.full-name aria-hidden="true"}](https://www.researchgate.net/scientific-contributions/Harshit-Aneja-2299155909){target="_blank" rel="noopener noreferrer" aria-label="Harshit Aneja — open profile"}
 :::
 
-::: {.contributor data-author="Huang, Y."}
-[![](assets/contributors/igyro/huang-y.jpg){fig-alt="Yiqian Huang"}[Huang]{.surname}](https://www.comp.nus.edu.sg/~yiqian/){target="_blank" rel="noopener"}
+::: {.contributor data-author="Arase, Y." data-full-name="Yuki Arase"}
+[![](assets/contributors/igyro/yuki-arase.jpg){fig-alt="Yuki Arase"}[Yuki Arase]{.full-name aria-hidden="true"}](https://yukiar.github.io/){target="_blank" rel="noopener noreferrer" aria-label="Yuki Arase — open profile"}
 :::
 
-::: {.contributor data-author="Koch, I."}
-[![](assets/contributors/igyro/koch-i.jpg){fig-alt="Ingrid Koch"}[Koch]{.surname}](https://www.kenan-flagler.unc.edu/faculty/directory/ingrid-koch/){target="_blank" rel="noopener"}
+::: {.contributor data-author="Bak, J." data-full-name="JinYeong Bak"}
+[![](assets/contributors/igyro/jinyeong-bak.jpg){fig-alt="JinYeong Bak"}[JinYeong Bak]{.full-name aria-hidden="true"}](https://nosyu.kr/){target="_blank" rel="noopener noreferrer" aria-label="JinYeong Bak — open profile"}
 :::
 
-::: {.contributor data-author="Lakshmanan, L. V. S."}
-[![](assets/contributors/igyro/lakshmanan-l-v-s.jpg){fig-alt="Laks V. S. Lakshmanan"}[Lakshmanan]{.surname}](https://www.cs.ubc.ca/~laks/){target="_blank" rel="noopener"}
+::: {.contributor data-author="Catalan, C. R." data-full-name="Carlos Rafael Catalan"}
+[![](assets/contributors/igyro/carlos-rafael-catalan.jpg){fig-alt="Carlos Rafael Catalan"}[Carlos Rafael Catalan]{.full-name aria-hidden="true"}](https://omscs.gatech.edu/news/alumni-spotlight-carlos-rafael-catalan){target="_blank" rel="noopener noreferrer" aria-label="Carlos Rafael Catalan — open profile"}
 :::
 
-::: {.contributor data-author="Li, S."}
-[![](assets/contributors/igyro/li-s.jpg){fig-alt="Shuwei Li"}[Li]{.surname}](https://nothingiknow.github.io/){target="_blank" rel="noopener"}
+::: {.contributor data-author="Chakraborty, T." data-full-name="Tanmoy Chakraborty"}
+[![](assets/contributors/igyro/tanmoy-chakraborty.jpg){fig-alt="Tanmoy Chakraborty"}[Tanmoy Chakraborty]{.full-name aria-hidden="true"}](https://tanmoychak.com/){target="_blank" rel="noopener noreferrer" aria-label="Tanmoy Chakraborty — open profile"}
 :::
 
-::: {.contributor data-author="Lin, W."}
-[![](assets/contributors/igyro/lin-w.jpg){fig-alt="Wenqing Lin"}[Lin]{.surname}](https://edwlin.github.io/){target="_blank" rel="noopener"}
+::: {.contributor data-author="Cheng, H." data-full-name="Harry Cheng"}
+[![](assets/contributors/igyro/cheng-h.jpg){fig-alt="Harry Cheng"}[Harry Cheng]{.full-name aria-hidden="true"}](https://xacheng1996.github.io/){target="_blank" rel="noopener noreferrer" aria-label="Harry Cheng — open profile"}
 :::
 
-::: {.contributor data-author="Liu, M.-H."}
-[![](assets/contributors/igyro/liu-m-h.jpg){fig-alt="Ming-Hui Liu"}[Liu]{.surname}](https://mima.sdu.edu.cn/Members/liuminghui/liuminghui.html){target="_blank" rel="noopener"}
+::: {.contributor data-author="Dizon, L. M." data-full-name="Lheane Marie Dizon"}
+[[Pending]{.portrait-unavailable aria-label="Portrait pending: Lheane Marie Dizon"}[Lheane Marie Dizon]{.full-name aria-hidden="true"}](https://aclanthology.org/2026.emnlp-main.783/){target="_blank" rel="noopener noreferrer" aria-label="Lheane Marie Dizon — open profile"}
 :::
 
-::: {.contributor data-author="Loh, R. S. M."}
-[![](assets/contributors/igyro/loh-r-s-m.jpg){fig-alt="Renae Sze Ming Loh"}[Loh]{.surname}](https://renaeloh.com/){target="_blank" rel="noopener"}
+::: {.contributor data-author="Fan, S." data-full-name="Shaojing Fan"}
+[![](assets/contributors/igyro/fan-s.jpg){fig-alt="Shaojing Fan"}[Shaojing Fan]{.full-name aria-hidden="true"}](https://sites.google.com/site/fanshaojing/){target="_blank" rel="noopener noreferrer" aria-label="Shaojing Fan — open profile"}
 :::
 
-::: {.contributor data-author="Mujtahid, I. B. I."}
-[![](assets/contributors/igyro/mujtahid-i-b-i.jpg){fig-alt="Nur Insyirah Binte Imam Mujtahid"}[Mujtahid]{.surname}](https://www.linkedin.com/in/insyirah-mujtahid/){target="_blank" rel="noopener"}
+::: {.contributor data-author="Fu, T." data-full-name="Tingchao Fu"}
+[![](assets/contributors/igyro/tingchao-fu.jpg){fig-alt="Tingchao Fu"}[Tingchao Fu]{.full-name aria-hidden="true"}](https://tingchaofu.github.io/){target="_blank" rel="noopener noreferrer" aria-label="Tingchao Fu — open profile"}
 :::
 
-::: {.contributor data-author="Mukerjee, S."}
-[![](assets/contributors/igyro/mukerjee-s.jpg){fig-alt="Subhayan Mukerjee"}[Mukerjee]{.surname}](https://wrahool.github.io/){target="_blank" rel="noopener"}
+::: {.contributor data-author="Fu, Z." data-full-name="Zihang Fu"}
+[![](assets/contributors/igyro/zihang-fu.jpg){fig-alt="Zihang Fu"}[Zihang Fu]{.full-name aria-hidden="true"}](https://wing.comp.nus.edu.sg/author/zihang-fu/){target="_blank" rel="noopener noreferrer" aria-label="Zihang Fu — open profile"}
 :::
 
-::: {.contributor data-author="Putra, E. N."}
-[![](assets/contributors/igyro/putra-e-n.jpg){fig-alt="Eka Nugraha Putra"}[Putra]{.surname}](https://ekanugrahaputra.wordpress.com/){target="_blank" rel="noopener"}
+::: {.contributor data-author="Guo, G." data-full-name="Geyang Guo"}
+[![](assets/contributors/igyro/geyang-guo.jpg){fig-alt="Geyang Guo"}[Geyang Guo]{.full-name aria-hidden="true"}](https://guochry.github.io/){target="_blank" rel="noopener noreferrer" aria-label="Geyang Guo — open profile"}
 :::
 
-::: {.contributor data-author="Qi, P."}
-[![](assets/contributors/igyro/qi-p.jpg){fig-alt="Peng Qi"}[Qi]{.surname}](https://pengqi.site/){target="_blank" rel="noopener"}
+::: {.contributor data-author="Guo, J." data-full-name="Jiafeng Guo"}
+[![](assets/contributors/igyro/jiafeng-guo.jpg){fig-alt="Jiafeng Guo"}[Jiafeng Guo]{.full-name aria-hidden="true"}](http://english.ict.cas.cn/people/scien/bln/202303/t20230316_328312.html){target="_blank" rel="noopener noreferrer" aria-label="Jiafeng Guo — open profile"}
 :::
 
-::: {.contributor data-author="Salazar, D. F."}
-[![](assets/contributors/igyro/salazar-d-f.jpg){fig-alt="Diego F. Salazar"}[Salazar]{.surname}](https://www.diegosalazar.net/){target="_blank" rel="noopener"}
+::: {.contributor data-author="Huang, Q." data-full-name="Qiang Huang"}
+[![](assets/contributors/igyro/qiang-huang.jpg){fig-alt="Qiang Huang"}[Qiang Huang]{.full-name aria-hidden="true"}](https://sites.google.com/site/qianghuang2017){target="_blank" rel="noopener noreferrer" aria-label="Qiang Huang — open profile"}
 :::
 
-::: {.contributor data-author="Seres, G."}
-[![](assets/contributors/igyro/seres-g.jpg){fig-alt="Gyula Seres"}[Seres]{.surname}](https://gyulaseres.weebly.com/){target="_blank" rel="noopener"}
+::: {.contributor data-author="Huang, Y." data-full-name="Yiqian Huang"}
+[![](assets/contributors/igyro/huang-y.jpg){fig-alt="Yiqian Huang"}[Yiqian Huang]{.full-name aria-hidden="true"}](https://www.comp.nus.edu.sg/~yiqian/){target="_blank" rel="noopener noreferrer" aria-label="Yiqian Huang — open profile"}
 :::
 
-::: {.contributor data-author="Shen, Z."}
-[[Pending]{.portrait-unavailable aria-label="Portrait pending: Zhiqi Shen"}[Shen]{.surname}](https://www.salesforce.com/blog/author/zhiqi-shen/){target="_blank" rel="noopener"}
+::: {.contributor data-author="Ihsani, M. K." data-full-name="Mahardika Krisna Ihsani"}
+[![](assets/contributors/igyro/mahardika-krisna-ihsani.jpg){fig-alt="Mahardika Krisna Ihsani"}[Mahardika Krisna Ihsani]{.full-name aria-hidden="true"}](https://codefire53.github.io/){target="_blank" rel="noopener noreferrer" aria-label="Mahardika Krisna Ihsani — open profile"}
 :::
 
-::: {.contributor data-author="Tan, L."}
-[![](assets/contributors/igyro/tan-l.jpg){fig-alt="Lei Tan"}[Tan]{.surname}](https://stone96123.github.io/){target="_blank" rel="noopener"}
+::: {.contributor data-author="Jaques, N." data-full-name="Natasha Jaques"}
+[![](assets/contributors/igyro/natasha-jaques.jpg){fig-alt="Natasha Jaques"}[Natasha Jaques]{.full-name aria-hidden="true"}](https://natashamjaques.github.io/){target="_blank" rel="noopener noreferrer" aria-label="Natasha Jaques — open profile"}
 :::
 
-::: {.contributor data-author="Tang, B."}
-[![](assets/contributors/igyro/tang-b.jpg){fig-alt="Bo Tang"}[Tang]{.surname}](https://acm.sustech.edu.cn/btang/){target="_blank" rel="noopener"}
+::: {.contributor data-author="Khan, Z." data-full-name="Zohaib Khan"}
+[![](assets/contributors/igyro/zohaib-khan.jpg){fig-alt="Zohaib Khan"}[Zohaib Khan]{.full-name aria-hidden="true"}](https://zohaib-khan5040.github.io/){target="_blank" rel="noopener noreferrer" aria-label="Zohaib Khan — open profile"}
 :::
 
-::: {.contributor data-author="Wang, T."}
-[![](assets/contributors/igyro/wang-t.jpg){fig-alt="Tianyi Wang"}[Wang]{.surname}](https://www.tianyiwang.xyz/){target="_blank" rel="noopener"}
+::: {.contributor data-author="Koch, I." data-full-name="Ingrid Koch"}
+[![](assets/contributors/igyro/koch-i.jpg){fig-alt="Ingrid Koch"}[Ingrid Koch]{.full-name aria-hidden="true"}](https://www.kenan-flagler.unc.edu/faculty/directory/ingrid-koch/){target="_blank" rel="noopener noreferrer" aria-label="Ingrid Koch — open profile"}
 :::
 
-::: {.contributor data-author="Xu, D."}
-[![](assets/contributors/igyro/xu-d.jpg){fig-alt="Danni Xu"}[Xu]{.surname}](https://openreview.net/profile?id=~danni_xu1){target="_blank" rel="noopener"}
+::: {.contributor data-author="Kothari, N." data-full-name="Neel Kothari"}
+[![](assets/contributors/igyro/neel-kothari.jpg){fig-alt="Neel Kothari"}[Neel Kothari]{.full-name aria-hidden="true"}](https://neelkothari6191.github.io/){target="_blank" rel="noopener noreferrer" aria-label="Neel Kothari — open profile"}
 :::
 
-::: {.contributor data-author="Zhang, S."}
-[![](assets/contributors/igyro/zhang-s.jpg){fig-alt="Shiqi Zhang"}[Zhang]{.surname}](https://www.comp.nus.edu.sg/~s-zhang/){target="_blank" rel="noopener"}
+::: {.contributor data-author="Lakshmanan, L. V. S." data-full-name="Laks V. S. Lakshmanan"}
+[![](assets/contributors/igyro/lakshmanan-l-v-s.jpg){fig-alt="Laks V. S. Lakshmanan"}[Laks V. S. Lakshmanan]{.full-name aria-hidden="true"}](https://www.cs.ubc.ca/~laks/){target="_blank" rel="noopener noreferrer" aria-label="Laks V. S. Lakshmanan — open profile"}
+:::
+
+::: {.contributor data-author="Lee, J." data-full-name="Jaehyeok Lee"}
+[![](assets/contributors/igyro/jaehyeok-lee.jpg){fig-alt="Jaehyeok Lee"}[Jaehyeok Lee]{.full-name aria-hidden="true"}](https://jaehyeoklee-119.github.io/){target="_blank" rel="noopener noreferrer" aria-label="Jaehyeok Lee — open profile"}
+:::
+
+::: {.contributor data-author="Lee, K." data-full-name="Kyungdon Lee"}
+[![](assets/contributors/igyro/kyungdon-lee.jpg){fig-alt="Kyungdon Lee"}[Kyungdon Lee]{.full-name aria-hidden="true"}](https://hli.skku.edu/members){target="_blank" rel="noopener noreferrer" aria-label="Kyungdon Lee — open profile"}
+:::
+
+::: {.contributor data-author="Li, F." data-full-name="Fanxiao Li"}
+[![](assets/contributors/igyro/fanxiao-li.jpg){fig-alt="Fanxiao Li"}[Fanxiao Li]{.full-name aria-hidden="true"}](https://fanxiao15.github.io/){target="_blank" rel="noopener noreferrer" aria-label="Fanxiao Li — open profile"}
+:::
+
+::: {.contributor data-author="Li, S." data-full-name="Shuwei Li"}
+[![](assets/contributors/igyro/li-s.jpg){fig-alt="Shuwei Li"}[Shuwei Li]{.full-name aria-hidden="true"}](https://nothingiknow.github.io/){target="_blank" rel="noopener noreferrer" aria-label="Shuwei Li — open profile"}
+:::
+
+::: {.contributor data-author="Lin, W." data-full-name="Wenqing Lin"}
+[![](assets/contributors/igyro/lin-w.jpg){fig-alt="Wenqing Lin"}[Wenqing Lin]{.full-name aria-hidden="true"}](https://edwlin.github.io/){target="_blank" rel="noopener noreferrer" aria-label="Wenqing Lin — open profile"}
+:::
+
+::: {.contributor data-author="Liu, M.-H." data-full-name="Ming-Hui Liu"}
+[![](assets/contributors/igyro/liu-m-h.jpg){fig-alt="Ming-Hui Liu"}[Ming-Hui Liu]{.full-name aria-hidden="true"}](https://mima.sdu.edu.cn/Members/liuminghui/liuminghui.html){target="_blank" rel="noopener noreferrer" aria-label="Ming-Hui Liu — open profile"}
+:::
+
+::: {.contributor data-author="Loh, R. S. M." data-full-name="Renae Sze Ming Loh"}
+[![](assets/contributors/igyro/loh-r-s-m.jpg){fig-alt="Renae Sze Ming Loh"}[Renae Sze Ming Loh]{.full-name aria-hidden="true"}](https://renaeloh.com/){target="_blank" rel="noopener noreferrer" aria-label="Renae Sze Ming Loh — open profile"}
+:::
+
+::: {.contributor data-author="Lu, X." data-full-name="Xinyuan Lu"}
+[![](assets/contributors/igyro/xinyuan-lu.jpg){fig-alt="Xinyuan Lu"}[Xinyuan Lu]{.full-name aria-hidden="true"}](https://xinyuanlu00.github.io/){target="_blank" rel="noopener noreferrer" aria-label="Xinyuan Lu — open profile"}
+:::
+
+::: {.contributor data-author="Masud, S." data-full-name="Sarah Masud"}
+[[Pending]{.portrait-unavailable aria-label="Portrait pending: Sarah Masud"}[Sarah Masud]{.full-name aria-hidden="true"}](https://scholar.google.com/citations?user=jxe2vbQAAAAJ&hl=en){target="_blank" rel="noopener noreferrer" aria-label="Sarah Masud — open profile"}
+:::
+
+::: {.contributor data-author="Mujtahid, I. B. I." data-full-name="Nur Insyirah Binte Imam Mujtahid"}
+[![](assets/contributors/igyro/mujtahid-i-b-i.jpg){fig-alt="Nur Insyirah Binte Imam Mujtahid"}[Nur Insyirah Binte Imam Mujtahid]{.full-name aria-hidden="true"}](https://www.linkedin.com/in/insyirah-mujtahid/){target="_blank" rel="noopener noreferrer" aria-label="Nur Insyirah Binte Imam Mujtahid — open profile"}
+:::
+
+::: {.contributor data-author="Mukerjee, S." data-full-name="Subhayan Mukerjee"}
+[![](assets/contributors/igyro/mukerjee-s.jpg){fig-alt="Subhayan Mukerjee"}[Subhayan Mukerjee]{.full-name aria-hidden="true"}](https://wrahool.github.io/){target="_blank" rel="noopener noreferrer" aria-label="Subhayan Mukerjee — open profile"}
+:::
+
+::: {.contributor data-author="Nakov, P." data-full-name="Preslav Nakov"}
+[![](assets/contributors/igyro/preslav-nakov.jpg){fig-alt="Preslav Nakov"}[Preslav Nakov]{.full-name aria-hidden="true"}](https://it-u.at/en/persons/lab-experts/preslav-nakov/){target="_blank" rel="noopener noreferrer" aria-label="Preslav Nakov — open profile"}
+:::
+
+::: {.contributor data-author="Naous, T." data-full-name="Tarek Naous"}
+[![](assets/contributors/igyro/tarek-naous.jpg){fig-alt="Tarek Naous"}[Tarek Naous]{.full-name aria-hidden="true"}](https://tareknaous.github.io/){target="_blank" rel="noopener noreferrer" aria-label="Tarek Naous — open profile"}
+:::
+
+::: {.contributor data-author="Pan, L." data-full-name="Liangming Pan"}
+[![](assets/contributors/igyro/liangming-pan.jpg){fig-alt="Liangming Pan"}[Liangming Pan]{.full-name aria-hidden="true"}](https://liangmingpan.bio/){target="_blank" rel="noopener noreferrer" aria-label="Liangming Pan — open profile"}
+:::
+
+::: {.contributor data-author="Patwa, T." data-full-name="Tanish Patwa"}
+[[Pending]{.portrait-unavailable aria-label="Portrait pending: Tanish Patwa"}[Tanish Patwa]{.full-name aria-hidden="true"}](https://aclanthology.org/2026.emnlp-main.783/){target="_blank" rel="noopener noreferrer" aria-label="Tanish Patwa — open profile"}
+:::
+
+::: {.contributor data-author="Putra, E. N." data-full-name="Eka Nugraha Putra"}
+[![](assets/contributors/igyro/putra-e-n.jpg){fig-alt="Eka Nugraha Putra"}[Eka Nugraha Putra]{.full-name aria-hidden="true"}](https://ekanugrahaputra.wordpress.com/){target="_blank" rel="noopener noreferrer" aria-label="Eka Nugraha Putra — open profile"}
+:::
+
+::: {.contributor data-author="Qi, P." data-full-name="Peng Qi"}
+[![](assets/contributors/igyro/qi-p.jpg){fig-alt="Peng Qi"}[Peng Qi]{.full-name aria-hidden="true"}](https://pengqi.site/){target="_blank" rel="noopener noreferrer" aria-label="Peng Qi — open profile"}
+:::
+
+::: {.contributor data-author="Ritter, A." data-full-name="Alan Ritter"}
+[![](assets/contributors/igyro/alan-ritter.jpg){fig-alt="Alan Ritter"}[Alan Ritter]{.full-name aria-hidden="true"}](https://aritter.github.io/){target="_blank" rel="noopener noreferrer" aria-label="Alan Ritter — open profile"}
+:::
+
+::: {.contributor data-author="Sakaguchi, K." data-full-name="Keisuke Sakaguchi"}
+[![](assets/contributors/igyro/keisuke-sakaguchi.jpg){fig-alt="Keisuke Sakaguchi"}[Keisuke Sakaguchi]{.full-name aria-hidden="true"}](https://keisuke-sakaguchi.github.io/){target="_blank" rel="noopener noreferrer" aria-label="Keisuke Sakaguchi — open profile"}
+:::
+
+::: {.contributor data-author="Salazar, D. F." data-full-name="Diego F. Salazar"}
+[![](assets/contributors/igyro/salazar-d-f.jpg){fig-alt="Diego F. Salazar"}[Diego F. Salazar]{.full-name aria-hidden="true"}](https://www.diegosalazar.net/){target="_blank" rel="noopener noreferrer" aria-label="Diego F. Salazar — open profile"}
+:::
+
+::: {.contributor data-author="Savit, A." data-full-name="Anagha Savit"}
+[[Pending]{.portrait-unavailable aria-label="Portrait pending: Anagha Savit"}[Anagha Savit]{.full-name aria-hidden="true"}](https://www.mse.gatech.edu/people/anagha-savit){target="_blank" rel="noopener noreferrer" aria-label="Anagha Savit — open profile"}
+:::
+
+::: {.contributor data-author="Seres, G." data-full-name="Gyula Seres"}
+[![](assets/contributors/igyro/seres-g.jpg){fig-alt="Gyula Seres"}[Gyula Seres]{.full-name aria-hidden="true"}](https://gyulaseres.weebly.com/){target="_blank" rel="noopener noreferrer" aria-label="Gyula Seres — open profile"}
+:::
+
+::: {.contributor data-author="Shen, Z." data-full-name="Zhiqi Shen"}
+[[Pending]{.portrait-unavailable aria-label="Portrait pending: Zhiqi Shen"}[Zhiqi Shen]{.full-name aria-hidden="true"}](https://www.salesforce.com/blog/author/zhiqi-shen/){target="_blank" rel="noopener noreferrer" aria-label="Zhiqi Shen — open profile"}
+:::
+
+::: {.contributor data-author="Singh, S." data-full-name="Sahajpreet Singh"}
+[![](assets/contributors/igyro/sahajpreet-singh.jpg){fig-alt="Sahajpreet Singh"}[Sahajpreet Singh]{.full-name aria-hidden="true"}](https://wing.comp.nus.edu.sg/author/sahajpreet-singh/){target="_blank" rel="noopener noreferrer" aria-label="Sahajpreet Singh — open profile"}
+:::
+
+::: {.contributor data-author="Sun, Y." data-full-name="Yiqun Sun"}
+[![](assets/contributors/igyro/yiqun-sun.jpg){fig-alt="Yiqun Sun"}[Yiqun Sun]{.full-name aria-hidden="true"}](https://www.dukesun99.link/){target="_blank" rel="noopener noreferrer" aria-label="Yiqun Sun — open profile"}
+:::
+
+::: {.contributor data-author="Tan, L." data-full-name="Lei Tan"}
+[![](assets/contributors/igyro/tan-l.jpg){fig-alt="Lei Tan"}[Lei Tan]{.full-name aria-hidden="true"}](https://stone96123.github.io/){target="_blank" rel="noopener noreferrer" aria-label="Lei Tan — open profile"}
+:::
+
+::: {.contributor data-author="Tang, B." data-full-name="Bo Tang"}
+[![](assets/contributors/igyro/tang-b.jpg){fig-alt="Bo Tang"}[Bo Tang]{.full-name aria-hidden="true"}](https://acm.sustech.edu.cn/btang/){target="_blank" rel="noopener noreferrer" aria-label="Bo Tang — open profile"}
+:::
+
+::: {.contributor data-author="Tran, T. T." data-full-name="Trung Thanh Tran"}
+[![](assets/contributors/igyro/trung-thanh-tran.jpg){fig-alt="Trung Thanh Tran"}[Trung Thanh Tran]{.full-name aria-hidden="true"}](https://trungthanhtran.com/){target="_blank" rel="noopener noreferrer" aria-label="Trung Thanh Tran — open profile"}
+:::
+
+::: {.contributor data-author="Wang, H." data-full-name="Haonan Wang"}
+[[Pending]{.portrait-unavailable aria-label="Portrait pending: Haonan Wang"}[Haonan Wang]{.full-name aria-hidden="true"}](https://aclanthology.org/people/haonan-wang-8987/){target="_blank" rel="noopener noreferrer" aria-label="Haonan Wang — open profile"}
+:::
+
+::: {.contributor data-author="Wang, T." data-full-name="Tianyi Wang"}
+[![](assets/contributors/igyro/wang-t.jpg){fig-alt="Tianyi Wang"}[Tianyi Wang]{.full-name aria-hidden="true"}](https://www.tianyiwang.xyz/){target="_blank" rel="noopener noreferrer" aria-label="Tianyi Wang — open profile"}
+:::
+
+::: {.contributor data-author="Wang, Y." data-full-name="Yanhao Wang"}
+[[Pending]{.portrait-unavailable aria-label="Portrait pending: Yanhao Wang"}[Yanhao Wang]{.full-name aria-hidden="true"}](https://pure.ecnu.edu.cn/en/persons/yanhao-wang-2/){target="_blank" rel="noopener noreferrer" aria-label="Yanhao Wang — open profile"}
+:::
+
+::: {.contributor data-author="Wu, J." data-full-name="Jiaying Wu"}
+[![](assets/contributors/igyro/jiaying-wu.jpg){fig-alt="Jiaying Wu"}[Jiaying Wu]{.full-name aria-hidden="true"}](https://jiayingwu19.github.io/){target="_blank" rel="noopener noreferrer" aria-label="Jiaying Wu — open profile"}
+:::
+
+::: {.contributor data-author="Xu, D." data-full-name="Danni Xu"}
+[![](assets/contributors/igyro/xu-d.jpg){fig-alt="Danni Xu"}[Danni Xu]{.full-name aria-hidden="true"}](https://scholar.google.com/citations?user=KdtLOakAAAAJ&hl=en){target="_blank" rel="noopener noreferrer" aria-label="Danni Xu — open profile"}
+:::
+
+::: {.contributor data-author="Xu, W." data-full-name="Wei Xu"}
+[![](assets/contributors/igyro/wei-xu.jpg){fig-alt="Wei Xu"}[Wei Xu]{.full-name aria-hidden="true"}](https://cocoxu.github.io/){target="_blank" rel="noopener noreferrer" aria-label="Wei Xu — open profile"}
+:::
+
+::: {.contributor data-author="Ye, M." data-full-name="Mengyu Ye"}
+[![](assets/contributors/igyro/mengyu-ye.jpg){fig-alt="Mengyu Ye"}[Mengyu Ye]{.full-name aria-hidden="true"}](https://muyo8692.com/){target="_blank" rel="noopener noreferrer" aria-label="Mengyu Ye — open profile"}
+:::
+
+::: {.contributor data-author="Zhang, S." data-full-name="Shiqi Zhang"}
+[![](assets/contributors/igyro/zhang-s.jpg){fig-alt="Shiqi Zhang"}[Shiqi Zhang]{.full-name aria-hidden="true"}](https://www.comp.nus.edu.sg/~s-zhang/){target="_blank" rel="noopener noreferrer" aria-label="Shiqi Zhang — open profile"}
+:::
+
+::: {.contributor data-author="Zhou, W." data-full-name="Wei Zhou"}
+[![](assets/contributors/igyro/wei-zhou.jpg){fig-alt="Wei Zhou"}[Wei Zhou]{.full-name aria-hidden="true"}](http://www.ymi.ynu.edu.cn/info/1033/1152.htm){target="_blank" rel="noopener noreferrer" aria-label="Wei Zhou — open profile"}
+:::
+
+::: {.contributor data-author="Zhu, T." data-full-name="Tianyi Zhu"}
+[[Pending]{.portrait-unavailable aria-label="Portrait pending: Tianyi Zhu"}[Tianyi Zhu]{.full-name aria-hidden="true"}](https://igyro-nus.github.io/){target="_blank" rel="noopener noreferrer" aria-label="Tianyi Zhu — open profile"}
 :::
 
 ::::
+
+
+
+:::::::
+::::::::
 
 ::: {.background-caption}
 Portraits: author profiles and iGyro project

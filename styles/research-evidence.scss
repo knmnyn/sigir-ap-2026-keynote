@@ -33,3 +33,15 @@
   // Keep credits at the shared master size, independent of body density.
   .source-citation, .background-caption { font-size: 16px; }
 }
+
+.reveal .camellia-evidence {
+  align-items: center;
+  table { font-size: 0.78em; }
+  .column > p { font-size: 0.85em; }
+}
+
+.reveal .m3check-evidence {
+  align-items: center;
+  .column > p:has(img) { margin: 0; }
+  img { margin: 0 auto; }
+}

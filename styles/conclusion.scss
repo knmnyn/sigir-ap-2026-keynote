@@ -1,0 +1,104 @@
+/*-- scss:rules --*/
+
+.reveal .slides section.credits-slide.credits-expanded.conclusion-variant {
+  --credits-portrait-size: 56px;
+
+  h2 { margin-bottom: 0.22em; }
+
+  .conclusion-layout {
+    display: grid;
+    grid-template-columns: 44% 52%;
+    column-gap: 4%;
+    height: 558px;
+    align-items: stretch;
+  }
+  .conclusion-layout > .column {
+    width: auto !important;
+    min-width: 0;
+    padding: 0;
+  }
+  .conclusion-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .conclusion-placeholder {
+    padding-top: 0.15em;
+    max-width: 94%;
+    font-size: 32px;
+    line-height: 1.35;
+    p { margin: 0 0 0.5em; }
+    p + p { color: #69788C; font-size: 26px; }
+  }
+
+  .conclusion-access {
+    display: grid;
+    grid-template-columns: 180px minmax(0, 1fr);
+    gap: 24px;
+    align-items: end;
+    padding-bottom: 4px;
+  }
+  .conclusion-qr > p { margin: 0; line-height: 1; }
+  .conclusion-qr img {
+    display: block;
+    width: 180px;
+    height: 180px;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+  }
+  .conclusion-links {
+    font-size: 22px;
+    line-height: 1.35;
+    p { margin: 0; }
+    a { text-decoration: none; overflow-wrap: anywhere; }
+    a:hover, a:focus-visible { text-decoration: underline; color: #B55810; }
+  }
+  .conclusion-link + .conclusion-link { margin-top: 24px; }
+  .conclusion-link strong { font-size: 24px; }
+  .forthcoming { color: #69788C; font-size: 18px; font-weight: normal; }
+
+  .conclusion-right { padding-top: 3px; }
+  .credits-group-title {
+    font-size: 19px;
+    margin: 0 0 9px;
+    line-height: 1.2;
+  }
+  .credits-group-title.coauthors { margin-top: 17px; }
+  .credits-grid {
+    grid-template-columns: repeat(11, minmax(0, 1fr));
+    column-gap: 8px;
+    row-gap: 8px;
+  }
+  .contributor { height: 56px; }
+  .contributor a { width: 56px; margin: 0 auto; }
+  .contributor img,
+  .contributor .portrait-unavailable { margin-bottom: 0; }
+  .contributor .portrait-unavailable { box-sizing: border-box; font-size: 10px; }
+  .contributor .full-name,
+  .contributor:nth-child(13n) .full-name {
+    left: 50%;
+    right: auto;
+    transform: translate(-50%, 5px);
+  }
+  .contributor:hover .full-name,
+  .contributor:focus-within .full-name,
+  .contributor:nth-child(13n):hover .full-name,
+  .contributor:nth-child(13n):focus-within .full-name {
+    transform: translate(-50%, 0);
+  }
+  .contributor:nth-child(11n + 1) .full-name {
+    left: 0;
+    right: auto;
+    transform: translate(0, 5px);
+  }
+  .contributor:nth-child(11n) .full-name {
+    left: auto;
+    right: 0;
+    transform: translate(0, 5px);
+  }
+  .contributor:nth-child(11n + 1):hover .full-name,
+  .contributor:nth-child(11n + 1):focus-within .full-name,
+  .contributor:nth-child(11n):hover .full-name,
+  .contributor:nth-child(11n):focus-within .full-name { transform: translate(0, 0); }
+}
