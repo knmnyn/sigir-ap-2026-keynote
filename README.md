@@ -183,4 +183,12 @@ To name the opening section without adding a divider, add `data-section-title="I
 
 ## Reflection reveals
 
-Use `.keybox .thinkbox .fragment` together for a reflection question that appears on a manual advance. The shared theme supplies the floating “🤔 To think about” label; do not repeat it in the question text. Reserve clearance above the box and below the body content.
+Use `.keybox .thinkbox .fragment` together for a reflection question that appears on a manual advance. The shared theme supplies the border-overlapping “🤔 To Think About” label; do not repeat it in the question text. Reserve clearance above the box and below the body content.
+
+## Reuse
+
+Original keynote text and original slide artwork are available under [CC BY 4.0](LICENSE.md), credited to Min-Yen Kan. Credited third-party material retains its own rights and terms. The conclusion slide links to this repository for reuse.
+
+Use `.keybox .ai-disclosure` for an AI assistance disclosure. Its border-overlapping “🤖 AI Disclosure” label and body text align right, mirroring the left-aligned reflection label. The conclusion places it above the slides QR panel.
+
+Both labels use small caps with full-sized initial capitals and an opaque backing that masks the top border beneath the text.

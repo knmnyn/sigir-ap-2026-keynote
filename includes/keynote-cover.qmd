@@ -3,7 +3,7 @@ SIGIR-AP 2026 Keynote
 :::
 
 ::: {.keynote-cover-author}
-Min-Yen Kan ([knmnyn](https://www.comp.nus.edu.sg/~kanmy))
+Min-Yen Kan ([\@knmnyn](https://www.comp.nus.edu.sg/~kanmy))
 :::
 
 <!-- Use a trailing backslash for Markdown line breaks; space supports four lines. -->
@@ -29,3 +29,8 @@ NUS School of Computing
 [pollev.com/knmnyn](https://pollev.com/knmnyn)
 :::
 ::::
+
+::: {.keynote-cover-license}
+[![](assets/licensing/cc-by-4.0.png){.cc-license-badge fig-alt="Creative Commons Attribution 4.0 International — CC BY 4.0"}](https://creativecommons.org/licenses/by/4.0/){target="_blank" rel="noopener noreferrer"} \
+Except credited third-party material.
+:::

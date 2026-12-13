@@ -3,7 +3,7 @@ pagetitle: "Fact Checking is Dead — Long Live Fact Checking"
 # The editable cover below replaces Pandoc’s automatic title block.
 title: ""
 subtitle: "SIGIR-AP 2026 Keynote"
-author: "Min-Yen Kan (knmnyn)"
+author: "Min-Yen Kan (@knmnyn)"
 institute: "National University of Singapore"
 format:
   revealjs:
@@ -203,11 +203,6 @@ Or: _Writing a novel is very different than reading one_
 
 ::::
 
-::: {.notes}
-
-Kruger and Dunning examine self-assessment in particular skill domains; the 1999 study does not evaluate AI use or validate the shape of the chasm diagram. Leong's 2025 diagram is a conceptual argument in a commentary. Keep these evidential roles distinct.
-
-:::
 
 ## 🔑 Too Long; Didn't Read (TL;DR)
 
@@ -277,8 +272,6 @@ Rank all three, then **Submit**.
 ::: {.notes}
 
 [Open ranking controls](https://www.polleverywhere.com/ranking_polls/2Jt2zgwKxPlHm1rFwtr25){target="_blank" rel="noopener"}
-
-De/activate link: https://www.polleverywhere.com/ranking_polls/2Jt2zgwKxPlHm1rFwtr25
 
 Click **Activate** and **unlock responses** on your laptop. This switches [pollev.com/knmnyn](https://pollev.com/knmnyn) to the ranking question. Ask participants to rank all three categories and submit, then advance to the live-results slide. Return focus to speaker view to advance the deck.
 
@@ -379,7 +372,7 @@ Rank all three, then **Submit**.
 
 [Open audience ranking results](https://www.polleverywhere.com/ranking_polls/AvwFgSrEdfDqhXpMGE25O?preview=true&controls=none){target="_blank" rel="noopener"}
 
-Activate this activity and unlock responses on your laptop. Participants stay at [pollev.com/knmnyn](https://pollev.com/knmnyn), reorder all three actors and submit. Poll Everywhere randomizes the initial participant order; the chart aggregates ranking points, not counts of laws. Advance to the live-results slide and start its 30-second timer. Lock responses in Poll Everywhere when time is up, then reveal the figure. Break Sharers down into knowing and innocent sharers during the discussion; the figure does not provide a combined Sharers total.
+Activate this activity and unlock responses on your laptop. Participants stay at [pollev.com/knmnyn](https://pollev.com/knmnyn), reorder all three actors and submit. Poll Everywhere randomizes the initial participant order; the chart aggregates ranking points. Advance to the live-results slide and start its 30-second timer. Lock responses in Poll Everywhere when time is up, then reveal the figure.
 
 :::
 
@@ -455,11 +448,7 @@ N.B. The study distinguishes between [**Knowing**]{.knowing-sharers} and [**Inno
 
 [Open target-ranking controls](https://www.polleverywhere.com/ranking_polls/jn8yLLnOjcsRzMOVdrhra){target="_blank" rel="noopener"}
 
-Keep responses locked during the reveal. Explain that the broad Sharers choice splits into knowing sharers (185 instruments) and innocent sharers (69). Their overlap is not reported, so do not sum them or claim a definite combined rank against platforms (219). Creators lead with 277. Use this distinction to unpack the audience predictions. Then pivot from WHO is regulated to HOW regulation operates. The platform-systems-governance model imposes procedural and organizational duties; Table 3 describes it as rising sharply since 2022. Its approximate 35% is not the percentage of laws targeting platforms. The truth-policing 25% is a global model share; Singapore POFMA is an example, not its denominator.
-
-For SIGIR, this brings the design of ranking and recommendation into the regulatory conversation. These models can coexist; the chart and table do not establish that one has replaced the other. Deactivate after discussion and preserve audience responses. Allow roughly 3–4 minutes for the reveal and synthesis.
-
-[2] supplies the supporting synthesis: technical countermeasures, platform accountability and education need institutional coordination. It is a systematic review and regulatory desk study, not a causal evaluation of which policy works best. The percentages on this slide come only from [1].
+Keep responses locked during the evidence reveal. Deactivate the activity after discussion and preserve the audience responses.
 
 :::
 
@@ -473,13 +462,28 @@ Now let's examine the technology
 
 # Dual-Use Technology
 
-## (Fake) News goes Multimodal {#multimodal-detection .research-slide data-bg-caption="Tan et al.: Fig. 2 (preprint)" data-bg-caption-href="https://arxiv.org/pdf/2601.08790v1#page=3"}
-
-**MCAN** combines complementary views of the same image.
-
-![](assets/research/mcan-architecture.png){height=310 fig-alt="MCAN architecture: image content, high-frequency detail and chromaticity inconsistency feed specialized adapters and classifiers."}
+## (Fake) News goes Multimodal {#multimodal-detection .research-slide .mcan-evidence-slide data-bg-caption="Tan et al.: Figs. 2–3 (preprint)" data-bg-caption-href="https://arxiv.org/pdf/2601.08790v1#page=3"}
 
 **Task:** distinguish generated images from photographs.
+
+:::: {.columns .mcan-figures}
+::: {.column width="37%"}
+
+**Chromaticity Inconsistency (CI)**
+
+![](assets/research/mcan-chromaticity-inconsistency.png){fig-alt="MCAN Figure 3: photographs and their chromaticity inconsistency transformations. The real-image example has less uniform CI due to acquisition noise; the generated-image example is smoother."}
+
+:::
+::: {.column width="59%"}
+
+**Multi-cue architecture**
+
+![](assets/research/mcan-architecture.png){fig-alt="MCAN Figure 2: image content, high-frequency detail and chromaticity inconsistency feed specialized adapters and classifiers."}
+
+:::
+::::
+
+**MCAN** combines complementary views of the same image.
 
 ::: {.keybox}
 A genuine image can still carry a misleading caption.
@@ -488,6 +492,97 @@ A genuine image can still carry a misleading caption.
 ::: {.source-citation}
 [[8]](#main-references-2) [Tan et al. (2026). “Aggregating diverse cue experts.” *AAAI*.](https://doi.org/10.1609/aaai.v40i11.37890)
 :::
+
+## (Fake) News gets Contextual {#context-and-intent .research-slide .context-intent-slide data-bg-caption="Wu et al. (2026): DeceptionDecoded, Fig. 1" data-bg-caption-href="https://arxiv.org/pdf/2505.15489v4#page=2"}
+
+A genuine image can still carry a misleading caption.
+
+:::: {.columns .context-evidence}
+::: {.column width="48%"}
+
+_SNIFFER_ asks **Does the caption match the image’s original context?**
+
+- Produces a verdict and an explanation.
+
+_Seeing Through Deception_ asks **What misleading narrative does the pairing convey?**
+
+- Tests misleading intent, its source, and desired influence.
+- Theory of Mind: Modeled human in the loop
+
+:::
+::: {.column width="48%" .context-figure}
+
+![](assets/research/deceptiondecoded-figure-1.png){fig-alt="DeceptionDecoded Figure 1: the same iceberg image and trustworthy article support a neutral caption, while a misleading caption falsely attributes the scene to secret underwater nuclear tests; the diagram models desired influence and execution plan."}
+
+:::
+::::
+
+Authenticity, contextual truth, and communicative intent need different checks.
+
+::: {.source-citation}
+[[20]](#main-references-7) [Qi et al. (2024). “SNIFFER.” *CVPR*.](https://arxiv.org/abs/2403.03170)
+
+[[21]](#main-references-7) [Wu et al. (2026). “Seeing Through Deception.” *ICLR*.](https://openreview.net/forum?id=02NbD16OnA)
+:::
+
+## (Fake) News gets Multistep {#multistep-fact-checking .no-master .poster-slide data-fragment-interval="2000" background-image="assets/research/m3check-poster.png" background-size="contain" background-position="center" background-color="#ffffff" data-bg-caption="Poster: Ai et al. (2025)" data-bg-caption-href="https://ctic.nus.edu.sg/igyro/assets/igyrosmdm_m3check.pdf"}
+
+::: {.poster-heading .fragment aria-hidden="true"}
+(Fake) News gets Multistep
+:::
+
+::: {.source-citation}
+[[13]](#main-references-4) [Ai et al. (2025). “M³CHECK.” *iGYRO SMDM*, demo poster.](https://ctic.nus.edu.sg/igyro/assets/igyrosmdm_m3check.pdf)
+:::
+
+
+
+## (Fake) News gets Signed ✍️ {#proactive-watermarking .research-slide data-bg-caption="Wang et al.: Fig. 2" data-bg-caption-href="https://arxiv.org/pdf/2504.09451v2#page=3"}
+
+We can embed a watermark before distribution to detect possible manipulation.
+
+![](assets/research/fractalforensics-workflow.png){height=330 fig-alt="FractalForensics workflow: embed a structured watermark into an image, recover it after processing, and compare the recovered signal to detect and localize changes."}
+
+Compare a live version with the expected watermark.
+
+Localise any changes, heatmap style.
+
+::: {.source-citation}
+[[9]](#main-references-3) [Wang et al. (2025). “FractalForensics.” *ACM MM*.](https://doi.org/10.1145/3746027.3754544)
+:::
+
+
+## (Fake) News goes Viral 🦠 {#news-goes-viral .research-slide .viral-evidence-slide data-bg-caption="Huang et al. (2024), Fig. 1" data-bg-caption-href="https://www.vldb.org/pvldb/vol18/p117-huang.pdf#page=5"}
+
+Choose several sets of **seed users** to maximise expected spread.
+
+![](assets/research/influence-maximization-figure-1.png){height=225 fig-alt="Figure 1 from Huang et al.: four panels illustrate the feasible matroid polytope, a previous continuous-greedy solution, AMP searching and AMP rounding. The example permits selecting at most two of three elements."}
+
+
+| Decision | What the optimizer considers |
+|:---|:---|
+| Who starts each campaign? | Network connections and overlapping reach |
+| Which assignments are allowed? | Shared limits across campaigns or rounds |
+| What counts as success? | The objective supplied to the optimizer |
+
+::: {.keybox .thinkbox .fragment}
+What should we maximise: reach or understanding?
+:::
+
+::: {.source-citation}
+[[3]](#main-references) [Huang et al. (2024). “Influence maximization with a matroid constraint.” *PVLDB*.](https://doi.org/10.14778/3705829.3705833)
+:::
+
+
+::: {.notes}
+
+Figure 1, published p. 121 (PDF page 5), is an algorithm illustration, not measured misinformation diffusion. Explain the constraint first: choose at most two of three elements. Panels (a) and (b) show the feasible space and an earlier solution; (c) and (d) show AMP search and rounding toward a discrete seed choice. The colours in (d) represent the objective value, not truth or understanding.
+
+The figure motivates why the objective and allowable assignments matter. Corrective-intervention allocation is a proposed application; the paper's deployment evaluates user–map engagement in a Tencent game. Do not present it as evidence of improved human understanding or reduced misinformation. Ask the existing reflection question after explaining the diagram.
+
+:::
+
+# Human in the Loop
 
 ## (Fake) News gets Multilingual {#multilingual-context .research-slide data-bg-caption="Naous et al.: Fig. 1" data-bg-caption-href="https://aclanthology.org/2026.emnlp-main.783.pdf#page=2"}
 
@@ -520,102 +615,6 @@ Whose context does a fluent answer assume?
 [[12]](#main-references-4) [Naous et al. (2026). “Camellia: Cultural biases in LLMs for Asian languages.” *EMNLP*.](https://aclanthology.org/2026.emnlp-main.783/)
 :::
 
-::: {.notes}
-
-Allow about 90 seconds. Camellia evaluates cultural adaptation, sentiment association and entity extraction. Its selected cultures and model families limit generalization. This is a cultural-context benchmark, not an experiment on misinformation spread or a fact-checking system. The application to evidence interpretation is our research implication. Ask the audience which local assumptions they would want a mediator to expose.
-
-Source: published EMNLP 2026 paper, sections 3–4 and Limitations. Sahajpreet Singh is a co-author.
-
-:::
-
-## (Fake) News gets Multistep Reasoning {#multistep-fact-checking .research-slide data-bg-caption="Ai et al.: M³CHECK architecture" data-bg-caption-href="https://ctic.nus.edu.sg/igyro/assets/igyrosmdm_m3check.pdf"}
-
-**M³CHECK:** Multilingual, Multi-clue, Multi-Hop Fact-Checking
-
-:::: {.columns .m3check-evidence}
-::: {.column width="51%"}
-
-1. **Decompose:** break a complex claim into simpler clues.
-2. **Retrieve and verify:** check each clue against relevant articles.
-3. **Reason:** combine the checked clues into a conclusion.
-
-The demonstration exposes intermediate clues for inspection.
-
-::: {.keybox .thinkbox .fragment}
-Which clue or inference would you challenge?
-:::
-
-:::
-::: {.column width="45%"}
-
-![](assets/research/m3check-system-architecture.png){height=550 fig-alt="M³CHECK system architecture: multilingual claim enters decomposer and retriever; retrieved articles support clue verification by a fact-checker, then a fact reasoner produces a label and conclusion."}
-
-:::
-::::
-
-::: {.source-citation}
-[[13]](#main-references-4) [Ai et al. (2025). “M³CHECK.” *iGYRO SMDM*, demo poster.](https://ctic.nus.edu.sg/igyro/assets/igyrosmdm_m3check.pdf)
-:::
-
-::: {.notes}
-
-Allow about 90 seconds. This is WING's M³CHECK demonstration, not the unrelated M3-Check article-retrieval dataset. The official poster supplies the seven-author list and workflow. Decomposition and intermediate checks offer inspection points, but do not guarantee completeness, correct evidence or valid inference. The poster reports a demonstration rather than quantified accuracy or improved human learning. The question invites a short reflection, not a new poll.
-
-Source: official iGYRO SMDM 2025 demonstration poster, presented 28 April 2025. The project page is https://wing.comp.nus.edu.sg/project/m3check/.
-
-:::
-
-## (Fake) News gets Signed {#proactive-watermarking .research-slide data-bg-caption="Wang et al.: Fig. 2" data-bg-caption-href="https://arxiv.org/pdf/2504.09451v2#page=3"}
-
-**FractalForensics** embeds a watermark before manipulation.
-
-![](assets/research/fractalforensics-workflow.png){height=330 fig-alt="FractalForensics workflow: embed a structured watermark into an image, recover it after processing, and compare the recovered signal to detect and localize changes."}
-
-Recover the signal later and compare it with the original watermark.
-
-**Coverage requires prior embedding and the corresponding reference.**
-
-::: {.source-citation}
-[[9]](#main-references-3) [Wang et al. (2025). “FractalForensics.” *ACM MM*.](https://doi.org/10.1145/3746027.3754544)
-:::
-
-::: {.notes}
-
-Allow about 90 seconds. Point first to watermark embedding on the left, then the testing and localization workflow on the right. Semi-fragile watermarks aim to tolerate benign processing while exposing relevant manipulation. The evaluation concerns facial imagery; the architecture and qualitative localization do not establish arbitrary-internet coverage. An unwatermarked image is outside this protection scheme, not automatically fake.
-
-Figure: studied arXiv v2, p. 3, Fig. 2. Original paper DOI is in the citation. Distinguish recovery rate, detection AUC and localization quality; do not present AUC as deployment accuracy. Identity authentication and the truth of an attached claim require other evidence.
-
-This is one concrete meaning of proactive verification. The embedding happens before manipulation, while verification still happens later. Next move from properties of artifacts to how material spreads.
-
-:::
-
-## (Fake) News goes Viral 🦠 {#news-goes-viral .research-slide}
-
-Choose several sets of **seed users** to maximise expected spread.
-
-| Decision | What the optimizer considers |
-|:---|:---|
-| Who starts each campaign? | Network connections and overlapping reach |
-| Which assignments are allowed? | Shared limits across campaigns or rounds |
-| What counts as success? | The objective supplied to the optimizer |
-
-::: {.keybox .thinkbox .fragment}
-What should we maximise: reach or understanding?
-:::
-
-::: {.source-citation}
-[[3]](#main-references) [Huang et al. (2024). “Influence maximization with a matroid constraint.” *PVLDB*.](https://doi.org/10.14778/3705829.3705833)
-:::
-
-::: {.notes}
-
-Allow about 2 minutes, including a brief audience response to the question. AMP and RAMP optimize multiple seed-set selection under matroid constraints. A partition matroid can, for example, restrict one user to one campaign. Their approximation guarantee applies to the stated diffusion model and objective, not to social desirability.
-
-Source: published PVLDB paper, sections 2–5 for formulation and algorithms, section 7 for the Tencent game-map recommendation deployment. The measured deployment outcome is engaged user–map pairs. The paper does not demonstrate reduced misinformation or improved learning. Allocation of corrective interventions across communities is a proposed application. Do not describe cross-platform coordination as an evaluated result.
-
-Bridge: optimizing distribution becomes even more consequential when systems can estimate how people will react.
-
-:::
 
 ## Predicting (Fake) News Reaction {#predicting-news-reaction .research-slide}
 
@@ -637,52 +636,121 @@ Predicted acceptance and informed judgment need separate evaluation.
 [[7]](#main-references-2) [Shen et al. (2026). “Modeling human responses.” *Computer*.](https://doi.org/10.1109/MC.2026.3683417)
 :::
 
+
+## 📊 Q3: What remains when the chatbot is gone? {#chatbot-metalearning-predict .research-slide .protected-interests-poll .chatbot-prediction}
+
+**USA · India · Singapore:** authentic photographs paired with misleading captions.
+
+:::: {.columns}
+::: {.column width="68%"}
+
+One week later, **without assistance**, which correction leaves people better able to judge claims than no correction?
+
+- Links to evidence
+- A static explanation
+- A Socratic chatbot
+- None shows a clear lasting advantage
+
+:::
+::: {.column width="28%" .participation-qr}
+
+[![](assets/qr/polleverywhere-knmnyn.png){width=250 fig-alt="Scan to predict what remains after the chatbot at pollev.com/knmnyn"}](https://pollev.com/knmnyn)
+
+[pollev.com/knmnyn](https://pollev.com/knmnyn)
+
+Choose **one**, then **Submit**.
+
+:::
+::::
+
 ::: {.notes}
 
-Allow about 2 minutes. The final Computer article describes MhAIM human responses and T-Lens with HR-MCP response-prediction tools. These outputs estimate reception, not external evidence supporting the content. Participants' perceived AI origin, belief and stated sharing are distinct targets. The paper reports weaker prediction of sharing than belief; do not turn stated intent into observed diffusion.
+[Open chatbot-prediction controls](https://www.polleverywhere.com/multiple_choice_polls/qJc0V1dMRqb9VDYhCFs4G){target="_blank" rel="noopener"}
 
-Use the final article at https://www.computer.org/csdl/magazine/co/2026/07/11599497/2hXt2vdO5PO. Its two composite metrics are trustworthiness and impact; openness appeared only in the earlier preprint and is omitted here. The paper's MCAN benchmark baseline is Wu et al. 2021, not Tan et al. [8]. No shared system or citation lineage is implied.
-
-Ask which objective a protective system should optimize, and which a manipulative system might choose. This is a research implication, not demonstrated misuse by these authors. Later, [5] asks what remains when the assistant is absent.
+Activate and unlock this multiple-choice activity in the SIGIR AP (14 Dec 2026) folder. Participants stay at [pollev.com/knmnyn](https://pollev.com/knmnyn). Do not mark a correct answer before voting. Advance to the response slide and start its 30-second timer.
 
 :::
 
-## Noise Generator
+## Your predictions: learning beyond the chatbot {#chatbot-metalearning-responses .poll-response-slide}
 
-## Gap
+:::: {.columns}
+::: {.column width="72%"}
 
-##
+<iframe class="poll-results" title="Live audience predictions about unaided learning after chatbot corrections" data-src="https://embed.polleverywhere.com/multiple_choice_polls/J9Vw2jvnmvUEfGb6QSpOI?controls=none&amp;short_poll=true" allowfullscreen></iframe>
 
-# Interventions: Savior or Saboteur?
+[Open live results](https://embed.polleverywhere.com/multiple_choice_polls/J9Vw2jvnmvUEfGb6QSpOI?controls=none&short_poll=true){target="_blank" rel="noopener"}
 
-## What remains after the chatbot? {#chatbot-metalearning .research-slide}
+:::
+::: {.column width="24%" .poll-timer-column}
 
-**Out-of-context images:** authentic photographs with misleading captions.
+::: {.countdown-timer data-seconds="30"}
+[00:30]{.countdown-value}
+:::
 
-Compare no correction, source links, static explanation and a scripted Socratic chatbot in the USA, India and Singapore.
+::: {.countdown-reveal hidden="true"}
+Time’s up.
 
-| Assessment | What the study finds |
-|:---|:---|
-| Immediately after correction | A small chatbot benefit in discernment |
-| One week later, without assistance | No demonstrated positive pooled persistence benefit |
+[Reveal evidence](#chatbot-metalearning){.timer-reveal-link}
+:::
 
-::: {.keybox .thinkbox .fragment}
-Could you check a new claim without the chatbot?
+:::
+::::
+
+::: {.notes}
+
+[Open chatbot-prediction controls](https://www.polleverywhere.com/multiple_choice_polls/qJc0V1dMRqb9VDYhCFs4G){target="_blank" rel="noopener"}
+
+Keep the activity active and unlocked while collecting responses. Click **Start timer** for the 30-second countdown; the local timer does not activate or lock Poll Everywhere.
+
+At zero, lock responses in Poll Everywhere, return to the deck and click **Reveal evidence**. The chart displays audience predictions. Do not submit rehearsal votes or clear existing responses.
+
+:::
+
+## Immediate gains did not establish lasting learning {#chatbot-metalearning .research-slide .chatbot-evidence-slide data-bg-caption="Jaidka et al.: Fig. 4" data-bg-caption-href="https://arxiv.org/pdf/2609.32739v1#page=11"}
+
+:::: {.columns .chatbot-evidence}
+::: {.column width="52%"}
+
+![](assets/research/chatbot-metalearning-figure-4.png){height=400 fig-alt="Paper Figure 4: pooled Wave 1 to Wave 2 difference-in-differences in discernment versus control, adjusted for country. Links estimate is +0.017, static explanation −0.014 and chatbot −0.100; all plotted uncertainty intervals cross zero. Negative estimates indicate decay in relative advantage, not raw follow-up accuracy."}
+
+Figure 4: change in discernment **relative to control**, across waves.
+
+:::
+::: {.column width="44%"}
+
+::: {.fragment data-fragment-index="0"}
+
+**Immediately after correction**
+
+- Small chatbot benefit in discernment versus control.
+- All three corrections reduced stated false-claim sharing.
+
+:::
+
+::: {.fragment data-fragment-index="1"}
+
+**One week later, without assistance**
+
+- Persisting independent capability didn't take root.
+- "Decay tracks affordance level": Cognitive offloading, not metalearning.
+:::
+
+:::
+::::
+
+::: {.keybox .thinkbox .fragment data-fragment-index="2"}
+How can we do better without making people frustrated?
 :::
 
 ::: {.source-citation}
-[[5]](#main-references-2) [Jaidka et al. (2026). “Chatbot engagement and metalearning.” *arXiv preprint*.](https://doi.org/10.48550/arXiv.2609.32739)
+[[5]](#main-references-2) [Jaidka et al. (2026). “Chatbot engagement and metalearning.” *arXiv preprint*, Fig. 4; Table 16.](https://arxiv.org/pdf/2609.32739v1#page=11)
 :::
 
 ::: {.notes}
 
-Allow about 3 minutes, including a short audience reflection. This preregistered randomized study distinguishes an immediate corrected judgment from retained human verification capability. Metalearning here means an independently usable checking procedure, not machine-learning meta-training. The chatbot follows a scripted five-step Socratic procedure.
+[Open chatbot-prediction controls](https://www.polleverywhere.com/multiple_choice_polls/qJc0V1dMRqb9VDYhCFs4G){target="_blank" rel="noopener"}
 
-Sources: arXiv:2609.32739v1, sections 3–5 and Table 16. Immediate pooled discernment: d=.097, p=.023 versus control. All three interventions reduce pooled stated false-claim sharing. These are self-reported intentions, not measured diffusion. No condition demonstrates a positive pooled persistence benefit in the unaided follow-up.
-
-The country-adjusted pooled chatbot decline has p=.090. Stronger negative subgroup findings do not establish general chatbot harm. Unreconciled sample-flow and linked-sample denominators preclude a displayed total N. Avoid the claim that chatbots generally reduce skill. The study also does not establish that the chatbot significantly outperforms each other correction condition merely because its control comparison is significant.
-
-Proposed design agenda: assess novel claims after removing assistance, and test whether asking users to articulate evidence needs helps. Fading support and spaced practice are proposals, not remedies validated by this experiment. Connect the reflection back to the opening poll without creating a new activity.
+Keep responses locked during the evidence reveal. Deactivate the poll after discussion, preserving responses.
 
 :::
 
@@ -702,11 +770,6 @@ CrowdNotes+ (Community Notes augmentation)
 [[15]](#main-references-5) [Wu et al. (2026). “Beyond the crowd.” *ACL*.](https://doi.org/10.18653/v1/2026.acl-long.233)
 :::
 
-::: {.notes}
-
-GitSearch organizes retrieval around information gaps. Cite arXiv:2602.08945v2, whose author list adds Preslav Nakov to Singh, Jaidka and Kan. CrowdNotes+ is the health Community Notes augmentation/automation framework in the published ACL paper, not EvoNote or a generic evaluation of the platform. Both evaluate correction outputs; neither establishes durable independent human learning. This distinction connects back to [5].
-
-:::
 
 ## (Fake) News has Diverse Opinions {#diverse-opinions}
 
@@ -716,11 +779,6 @@ DiversiNews:
 [[16]](#main-references-5) [Sun et al. (2024). “DiversiNews.” *PVLDB*, demo.](https://doi.org/10.14778/3685800.3685854)
 :::
 
-::: {.notes}
-
-DiversiNews retrieves relevant but diverse news articles using diversity-aware k-maximum inner product search, with user control over the relevance/diversity trade-off. Source: Sun, Huang, Wang and Tung, PVLDB 17(12), 4277–4280. This is the intended iGyro demonstration, distinct from KALEIDO. The demonstration motivates broader exposure; do not describe it as a randomized finding of reduced polarization or improved factual accuracy.
-
-:::
 
 ## The Future is Centaurian {#future-is-centaurian .research-slide}
 
@@ -756,17 +814,6 @@ Humans have to match AI as well as vice versa
 [[17]](#main-references-6) [Li et al. (2026). “FlowSteer: Prompt-only workflow steering.” *arXiv preprint*.](https://doi.org/10.48550/arXiv.2605.11514)
 :::
 
-::: {.notes}
-
-Allow about 2 minutes. Keep the closing co-evolution argument, and use DRIVE to make institutional responsibility explicit. The framework spans five levels: individual, familial, communal, platform and state. The slide groups families and communities for readability, preserving both levels. These are examples of enabling conditions, not the names of the framework's six drivers or a validated scoring scheme.
-
-Source: Yue, Yu and Loh, sections 4.1–4.3 and 5–6. Digital Resilience Indicators for Veritable Empowerment is a conceptual diagnostic architecture. Responsibility depends on power, control, capacity and applicable obligations. It is not an intervention trial showing that these measures cause resilience.
-
-Return to the governance section: a citizen can ask a critical question only usefully when evidence and a responsive route to challenge are available. The proposed IR agenda includes inspectable contextual evidence and meaningful user control. Do not transfer responsibility for platform architecture onto unsupported citizens.
-
-FlowSteer here is Li, Wu, Fu, Jaques, Zhou and Kan, arXiv:2605.11514v2. It studies planning-time prompt attacks on multi-agent workflow formation and the FlowGuard input-side defense. It is unrelated to similarly named workflow-orchestration, image-restoration or activation-steering papers. It supports scrutiny of agent coordination, not a demonstrated human-learning or resilience benefit. Cite the verified arXiv version rather than assigning unverified proceedings metadata.
-
-:::
 
 ## Long Live Fact Checking! {#igyro-credits .credits-slide .credits-expanded .conclusion-variant visibility=uncounted}
 
@@ -1199,6 +1246,12 @@ Meme: [Allie Brosh (2010), *Hyperbole and a Half*](https://hyperboleandahalf.blo
 18. Kruger, J., & Dunning, D. (1999). Unskilled and unaware of it: How difficulties in recognizing one's own incompetence lead to inflated self-assessments. *Journal of Personality and Social Psychology, 77*(6), 1121–1134. [https://doi.org/10.1037/0022-3514.77.6.1121](https://doi.org/10.1037/0022-3514.77.6.1121).
 
 19. Leong, B. (2025, July 18). *Beware the “AI Chasm of Death”* [Commentary]. Medium. [Original article](https://benlwl.medium.com/beware-the-ai-chasm-of-death-e7a8083c409d).
+
+## References, 7 {#main-references-7 .smaller .references-slide visibility=uncounted}
+
+20. \[[iGyro]{.igyro-tag}\] Qi, P., Yan, Z., Hsu, W., & Lee, M. L. (2024). SNIFFER: Multimodal large language model for explainable out-of-context misinformation detection. In *Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition* (pp. 13052–13062). [Paper](https://openaccess.thecvf.com/content/CVPR2024/papers/Qi_SNIFFER_Multimodal_Large_Language_Model_for_Explainable_Out-of-Context_Misinformation_Detection_CVPR_2024_paper.pdf).
+
+21. \[[iGyro]{.igyro-tag}\] Wu, J., Li, F., Fu, Z., Kan, M.-Y., & Hooi, B. (2026). Seeing through deception: Uncovering misleading creator intent in multimodal news with vision-language models. In *The Fourteenth International Conference on Learning Representations*. [Published paper](https://openreview.net/forum?id=02NbD16OnA) · [Author manuscript](https://arxiv.org/abs/2505.15489v4).
 
 # Appendix {visibility=uncounted}
 

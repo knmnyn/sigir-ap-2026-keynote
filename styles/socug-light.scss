@@ -627,26 +627,42 @@ body:has(.reveal section.poll-full-slide.present) {
   > p:last-child { margin-bottom: 0; }
 }
 
-// Add .thinkbox to .keybox for a floating reflection label.
-// Keeping the label above the border leaves the rounded corner unobscured.
-.reveal .slides .keybox.thinkbox {
+// Reflection/disclosure labels straddle the top border, inset from its corners.
+.reveal .slides .keybox.thinkbox,
+.reveal .slides .keybox.ai-disclosure {
   position: relative;
   overflow: visible;
   margin-top: 2.2em;
 
   &::before {
-    content: "🤔 To think about";
     position: absolute;
     left: 28px;
-    bottom: calc(100% + 0.35em);
+    top: -1.5px;
+    transform: translateY(-50%);
+    padding: 0 0.45em;
+    background-color: inherit;
     color: $socug-navy;
     font-size: 0.65em;
-    font-variant-caps: all-small-caps;
+    font-variant-caps: small-caps;
     font-weight: 600;
     line-height: 1.2;
     letter-spacing: 0.05em;
     text-align: left;
     white-space: nowrap;
+  }
+}
+
+.reveal .slides .keybox.thinkbox::before {
+  content: "🤔 To Think About";
+}
+
+.reveal .slides .keybox.ai-disclosure {
+  text-align: right;
+  &::before {
+    content: "🤖 AI Disclosure";
+    left: auto;
+    right: 28px;
+    text-align: right;
   }
 }
 
@@ -726,4 +742,13 @@ body:has(.reveal section.poll-full-slide.present) {
       &.is-current .route-stop { background: #fff4e8; }
     }
   }
+}
+
+// Official licence badge, linked to its version-specific deed.
+.reveal img.cc-license-badge {
+  display: inline-block;
+  width: 88px;
+  height: 31px;
+  margin: 0;
+  vertical-align: middle;
 }

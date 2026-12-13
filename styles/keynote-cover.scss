@@ -59,3 +59,13 @@
   }
   .slides-access > p:first-child strong { color: #dd7921; }
 }
+
+.reveal .slides section.keynote-cover .keynote-cover-license {
+  position: absolute;
+  left: 0;
+  bottom: 40px;
+  max-width: 1060px;
+  font-size: 18px;
+  line-height: 1.4;
+  color: #44546a;
+}
