@@ -150,7 +150,7 @@ body:has(.reveal #title-slide.present) .presentation-header {
 }
 
 // Opt out of shared branding on a slide with: ## Title {.no-master}
-body:has(.reveal .no-master.present) {
+body:has(.reveal .slides section.no-master.present) {
   .presentation-header,
   .reveal .slide-logo,
   .reveal .footer,
@@ -435,11 +435,9 @@ body:has(.reveal .no-master.present) {
 
 // Blue-screen interlude; bsod-audio.html plays its entry sound.
 // Combine with .no-master to hide shared branding.
-body:has(.reveal .bsod.present) {
-  .reveal .slide-background.present {
-    background-color: #0000ff;
-  }
-
+// Reveal manages each slide's data-background-color. Never recolour all
+// .present backgrounds: a vertical stack's parent background is present too.
+body:has(.reveal .slides section.bsod.present) {
   .reveal .controls,
   .reveal .progress {
     visibility: hidden;
@@ -593,4 +591,9 @@ body:has(.reveal section.poll-full-slide.present) {
   .column > p { font-size: 0.67em; line-height: 1.25; margin-bottom: 0.55em; }
   .column > p:has(img) { text-align: center; }
   img { width: 100%; height: auto; }
+}
+
+.reveal .fact-checking-intro > .fragment {
+  margin-top: 1.4em;
+  > p { margin: 0; }
 }

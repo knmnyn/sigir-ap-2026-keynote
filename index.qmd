@@ -10,7 +10,7 @@ format:
     theme: [default, styles/socug-light.scss, styles/keynote-cover.scss, styles/platform-regulation.scss, styles/igyro-credits.scss]
 ---
 
-## Fact Checking is Dead —<br>Long Live Fact Checking {#title-slide .sample-cover .keynote-cover}
+# Fact Checking is Dead —<br>Long Live Fact Checking {#title-slide .sample-cover .keynote-cover}
 
 {{< include includes/keynote-cover.qmd >}}
 
@@ -82,13 +82,19 @@ _Three interconnected spheres of research_
 :::
 ::::
 
-## What is Fact Checking?
+## What is Fact Checking? {#what-is-fact-checking .fact-checking-intro}
 
 It's about verifying claims.
 
+::: {.fragment}
 Supported, Unsupported, Not Enough Information
+:::
 
+::: {.fragment}
 So why is Fact Checking dead?
+
+We'll come back to this later ...
+:::
 
 ## For Want of a Nail {#for-want-of-a-nail .muted-background background-image="assets/for-want-of-a-nail.jpg" background-position="50% 80%" data-ken-burns="out" data-kb-duration="30" data-kb-scale="1.10" data-kb-origin="50% 80%" data-bg-caption="Image: Nano Banana 3" data-bg-caption-link="#/ai-image-generation-prompts" data-bg-caption-alpha="0.85"}
 
@@ -113,8 +119,8 @@ And all for the want of a horseshoe nail.
 * Facts retrieved within $n$ documents
 * They must be reranked within $k$
 * They must be presented within a generated summary
-* They may be recommended or exposed to the information
-* The user must consider the evidence and be convinced
+* They may be recommended or exposed to the user
+* The user must consider the facts and be convinced
 * The user must act
 
 ::: {.rag-evidence}
@@ -192,9 +198,9 @@ Press any key to continue \_
 
 ::::
 
-# iGyro: Done and Dusted
+# The State of Governance
 
-## What do misinformation laws protect? {#protected-interests-predict .protected-interests-poll data-bg-caption="Report cover: Abbas et al. (2026)" data-bg-caption-href="https://ctic.nus.edu.sg/igyro/Beyond-Falsehoods-2026-Report.pdf"}
+## Q1: What do misinformation laws protect? {#protected-interests-predict .protected-interests-poll data-bg-caption="Report cover: Abbas et al. (2026)" data-bg-caption-href="https://ctic.nus.edu.sg/igyro/Beyond-Falsehoods-2026-Report.pdf"}
 
 Rank these categories from **most to fewest laws adopted worldwide (1995–2025)**.
 
@@ -265,7 +271,7 @@ At zero, **lock responses in Poll Everywhere**, then return to the deck and clic
 
 :::
 
-## National security leads the coded coverage {#protected-interests-reveal .protected-interests-reveal data-bg-caption="Figure 5" data-bg-caption-href="https://ctic.nus.edu.sg/igyro/Beyond-Falsehoods-2026-Report.pdf#page=18"}
+## National security, Minors, Public Health, then Elections {#protected-interests-reveal .protected-interests-reveal data-bg-caption="Figure 5" data-bg-caption-href="https://ctic.nus.edu.sg/igyro/Beyond-Falsehoods-2026-Report.pdf#page=18"}
 
 :::: {.columns}
 ::: {.column width="74%"}
@@ -276,6 +282,8 @@ At zero, **lock responses in Poll Everywhere**, then return to the deck and clic
 ::: {.column width="22%"}
 
 _N.B._: Categories overlap.
+
+This was up to 2025.
 
 :::
 ::::
@@ -292,19 +300,19 @@ Keep responses locked during the reveal. Deactivate the ranking activity after t
 
 :::
 
-## Whom do misinformation laws target? {#targets-predict .protected-interests-poll}
-
-Rank these actors from **most to fewest laws adopted worldwide (1995–2025)** targeting them.
+## Q2: Whom do misinformation laws target? {#targets-predict .protected-interests-poll}
 
 :::: {.columns}
-::: {.column width="65%"}
+::: {.column width="45%"}
+
+Rank these actors from **most to fewest laws adopted worldwide (1995–2025)** targeting them.
 
 - Creators
 - Platforms
 - Sharers
 
 :::
-::: {.column width="30%" .participation-qr}
+::: {.column width="45%" .participation-qr}
 
 [![pollev.com/knmnyn](assets/qr/polleverywhere-knmnyn.png){width=280 fig-alt="Scan to rank three actors at pollev.com/knmnyn"}](https://pollev.com/knmnyn)
 
