@@ -2,8 +2,19 @@
 
 .reveal .slides section.credits-slide.credits-expanded.conclusion-variant {
   --credits-portrait-size: 56px;
+  --conclusion-resource-font-size: 18px;
 
-  h2 { margin-bottom: 0.22em; }
+  h2 { margin-bottom: 0.22em; padding-left: 170px; }
+
+  .conclusion-meme {
+    position: absolute;
+    top: 110px;
+    left: 0;
+    width: 150px;
+    p { margin: 0; }
+    img { display: block; width: 150px; height: auto; margin: 0; }
+  }
+  .background-caption { font-size: 16px; }
 
   .conclusion-layout {
     display: grid;
@@ -34,8 +45,8 @@
   .conclusion-access {
     display: grid;
     grid-template-columns: 180px minmax(0, 1fr);
-    gap: 24px;
-    align-items: end;
+    gap: 16px;
+    align-items: center;
     padding-bottom: 4px;
   }
   .conclusion-qr > p { margin: 0; line-height: 1; }
@@ -48,15 +59,17 @@
     margin: 0;
   }
   .conclusion-links {
-    font-size: 22px;
+    min-width: 0;
+    font-size: var(--conclusion-resource-font-size);
     line-height: 1.35;
     p { margin: 0; }
-    a { text-decoration: none; overflow-wrap: anywhere; }
+    a { color: #153a75; text-decoration: underline; text-underline-offset: 0.15em; }
     a:hover, a:focus-visible { text-decoration: underline; color: #B55810; }
   }
   .conclusion-link + .conclusion-link { margin-top: 24px; }
-  .conclusion-link strong { font-size: 24px; }
-  .forthcoming { color: #69788C; font-size: 18px; font-weight: normal; }
+  .conclusion-link strong { font-size: inherit; }
+  .conclusion-link > p:last-child a { display: inline-block; white-space: nowrap; }
+  .forthcoming { color: #69788C; font-size: inherit; font-weight: normal; }
 
   .conclusion-right { padding-top: 3px; }
   .credits-group-title {
@@ -101,4 +114,14 @@
   .contributor:nth-child(11n + 1):focus-within .full-name,
   .contributor:nth-child(11n):hover .full-name,
   .contributor:nth-child(11n):focus-within .full-name { transform: translate(0, 0); }
+}
+
+.reveal .slides section.conclusion-variant .conclusion-reuse {
+  margin: 12px 0;
+  font-size: var(--conclusion-resource-font-size);
+  line-height: 1.4;
+  color: #44546a;
+  p { display: flex; align-items: center; gap: 6px; margin: 0; white-space: nowrap; }
+  a { color: #153a75; text-decoration: underline; }
+  .cc-license-badge { width: 64px; height: auto; max-width: none; }
 }

@@ -768,15 +768,23 @@ FlowSteer here is Li, Wu, Fu, Jaques, Zhou and Kan, arXiv:2605.11514v2. It studi
 
 :::
 
-## Conclusion {#igyro-credits .credits-slide .credits-expanded .conclusion-variant visibility=uncounted data-bg-caption="Portraits: author profiles and iGyro project"}
+## Long Live Fact Checking! {#igyro-credits .credits-slide .credits-expanded .conclusion-variant visibility=uncounted}
+
+::: {.conclusion-meme}
+[![](assets/memes/all-the-things.png){fig-alt="All the Things meme: Allie Brosh’s cartoon character enthusiastically raises a broom and a fist against a yellow burst."}](https://hyperboleandahalf.blogspot.com/2010/06/this-is-why-ill-never-be-adult.html){target="_blank" rel="noopener noreferrer"}
+:::
 
 :::::::: {.columns .conclusion-layout}
 ::::::: {.column .conclusion-left}
 
 ::: {.conclusion-placeholder}
-**Conclusion placeholder**
+**With Improved Human Judgment**
 
-Replace this text with the final takeaway and closing call to action.
+[Have better loss functions.]{.fragment}
+
+[Double down on humanity.]{.fragment}
+
+[Encourage critical thinking and diverse perspectives.]{.fragment}
 :::
 
 :::::: {.conclusion-access}
@@ -789,6 +797,10 @@ Replace this text with the final takeaway and closing call to action.
 **Slides**
 
 [soc-n.us/knmnyn-sigir-ap-keynote](https://soc-n.us/knmnyn-sigir-ap-keynote){target="_blank" rel="noopener noreferrer"}
+:::
+
+::: {.conclusion-reuse}
+[![](assets/licensing/cc-by-4.0.png){.cc-license-badge fig-alt="Creative Commons Attribution 4.0 International — CC BY 4.0"}](https://creativecommons.org/licenses/by/4.0/){target="_blank" rel="noopener noreferrer"} [Reuse on GitHub](https://github.com/knmnyn/sigir-ap-2026-keynote){target="_blank" rel="noopener noreferrer"} [Except credited third-party material.]{.reuse-exception}
 :::
 
 ::: {.conclusion-link}
@@ -804,7 +816,7 @@ Replace this text with the final takeaway and closing call to action.
 ::::::: {.column .conclusion-right}
 
 ::: {.credits-group-title}
-Principal Investigators
+iGyro Principal Investigators
 :::
 
 :::: {.credits-grid data-group="pi"}
@@ -1129,7 +1141,7 @@ Co-authors
 ::::::::
 
 ::: {.background-caption}
-Portraits: author profiles and iGyro project
+Meme: [Allie Brosh (2010), *Hyperbole and a Half*](https://hyperboleandahalf.blogspot.com/2010/06/this-is-why-ill-never-be-adult.html) · Portraits: author profiles and iGyro project
 :::
 
 # References {visibility=uncounted}
