@@ -780,14 +780,18 @@ FlowSteer here is Li, Wu, Fu, Jaques, Zhou and Kan, arXiv:2605.11514v2. It studi
 ::: {.conclusion-placeholder}
 **With Improved Human Judgment**
 
-[Have better loss functions.]{.fragment}
+[Have better loss functions.]{.fragment data-fragment-index="0"}
 
-[Double down on humanity.]{.fragment}
+[Double down on humanity.]{.fragment data-fragment-index="1"}
 
-[Encourage critical thinking and diverse perspectives.]{.fragment}
+[Encourage critical thinking and diverse perspectives.]{.fragment data-fragment-index="2"}
 :::
 
-:::::: {.conclusion-access}
+::: {.keybox .ai-disclosure .fragment data-fragment-index="3"}
+OpenAI Codex and Manus AI assisted research, writing and slide production.
+:::
+
+:::::: {.conclusion-access .fragment data-fragment-index="3"}
 ::::: {.conclusion-qr}
 [![](assets/qr/keynote-access-colour.svg){fig-alt="QR code for the keynote slides"}](https://soc-n.us/knmnyn-sigir-ap-keynote){target="_blank" rel="noopener noreferrer"}
 :::::
@@ -813,7 +817,7 @@ FlowSteer here is Li, Wu, Fu, Jaques, Zhou and Kan, arXiv:2605.11514v2. It studi
 ::::::
 
 :::::::
-::::::: {.column .conclusion-right}
+::::::: {.column .conclusion-right .fragment data-fragment-index="4"}
 
 ::: {.credits-group-title}
 iGyro Principal Investigators

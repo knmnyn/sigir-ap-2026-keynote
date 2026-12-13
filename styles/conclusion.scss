@@ -125,3 +125,32 @@
   a { color: #153a75; text-decoration: underline; }
   .cc-license-badge { width: 64px; height: auto; max-width: none; }
 }
+
+.reveal .slides section.conclusion-variant .keybox.ai-disclosure {
+  position: relative;
+  overflow: visible;
+  text-align: right;
+  flex-shrink: 0;
+  margin: 1.6em 0 0.6em;
+  padding: 0.55em 0.8em;
+  font-size: 22px;
+  line-height: 1.3;
+  &::before {
+    content: "🤖 AI Disclosure";
+    position: absolute;
+    top: -1.5px;
+    right: 28px;
+    left: auto;
+    transform: translateY(-50%);
+    padding: 0 0.45em;
+    background-color: inherit;
+    color: #153a75;
+    font-size: 18px;
+    font-variant-caps: small-caps;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: 0.05em;
+    text-align: right;
+    white-space: nowrap;
+  }
+}
