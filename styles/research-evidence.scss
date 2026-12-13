@@ -1,0 +1,35 @@
+/*-- scss:rules --*/
+// Scoped to the research slides approved on 13 December 2026.
+.reveal .research-slide {
+  font-size: 34px;
+
+  > p { margin: 0.65em 0; }
+
+  table {
+    width: 100%;
+    margin: 0.8em 0;
+    font-size: 0.94em;
+  }
+
+  th, td {
+    padding: 0.35em 0.45em;
+    vertical-align: top;
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+    object-fit: contain;
+    margin: 0.5em auto;
+  }
+
+  .keybox {
+    font-size: 1em;
+    padding: 0.5em 0.8em;
+    margin-top: 0.7em;
+    p { margin: 0; }
+  }
+
+  // Keep credits at the shared master size, independent of body density.
+  .source-citation, .background-caption { font-size: 16px; }
+}

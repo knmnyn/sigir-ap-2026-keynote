@@ -173,3 +173,11 @@ The canonical keynote is now `index.qmd`; render it with `quarto render index.qm
 The uncounted credits slide appears immediately before References. Its contributor content is authored directly in `index.qmd` using Markdown containers and linked portraits, with scoped styling in `styles/igyro-credits.scss`. It lists all 38 distinct authors from the ten iGyro-tagged references, with the 15 project PIs first. The 36 available portraits are square JPEGs displayed as circles; each portrait and surname caption share a profile link. Harshit Aneja and Zhiqi Shen retain explicit pending-portrait placeholders and fallback author-profile links. Identity and portrait-source records stay under Git-ignored `local/notes/igyro-credits/`; do not publish those working notes.
 
 Preserve the latest body slides and Poll Everywhere links in future edits. Keep GitHub Pages targeting `title-slide.qmd` until the full deck is ready. The detailed handover and validation records are in Git-ignored `local/notes/HANDOFF.md` on this shared local checkout; they are absent from a public clone.
+
+## Automatic section route maps
+
+Level 1 (`#`) section dividers display a vertical route map generated from the deck headings. The current section is enlarged and orange, completed sections have filled circles, and future sections have open circles. Labels link to their sections. The title cover is excluded. Add, rename, or reorder Level 1 headings and render or refresh Quarto preview to update all maps automatically; there is no separate outline list to maintain.
+
+Sections marked `{visibility=hidden}` are omitted from the route. Sections marked `{visibility=uncounted}` remain visible with dashed circles and connectors and do not affect the slide counter. This also applies to References and Appendix. The behaviour lives with the existing navigation helper; the original headings remain accessible and continue to supply section names to the header.
+
+To name the opening section without adding a divider, add `data-section-title="Introduction"` to the existing cover heading. Optionally set `data-section-start="this-is-a-participatory-keynote"` to make its route link open the first content slide. This labels the opening breadcrumbs and adds the section to all route maps while preserving the cover title and slide count.

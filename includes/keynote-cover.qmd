@@ -6,12 +6,11 @@ SIGIR-AP 2026 Keynote
 Min-Yen Kan ([knmnyn](https://www.comp.nus.edu.sg/~kanmy))
 :::
 
+<!-- Use a trailing backslash for Markdown line breaks; space supports four lines. -->
 ::: {.keynote-cover-affiliation}
-National University of Singapore
-:::
-
-::: {.keynote-cover-date}
-{{< meta presentation-date >}}, Singapore
+<sup>1</sup> Web IR / NLP Group (WING) and \
+<sup>2</sup> iGyro Research Centre for AI Governance (iGyro) \
+NUS School of Computing
 :::
 
 :::: {.keynote-access-panel}

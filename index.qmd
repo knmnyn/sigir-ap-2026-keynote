@@ -7,10 +7,10 @@ author: "Min-Yen Kan (knmnyn)"
 institute: "National University of Singapore"
 format:
   revealjs:
-    theme: [default, styles/socug-light.scss, styles/keynote-cover.scss, styles/platform-regulation.scss, styles/igyro-credits.scss]
+    theme: [default, styles/socug-light.scss, styles/keynote-cover.scss, styles/platform-regulation.scss, styles/igyro-credits.scss, styles/research-evidence.scss]
 ---
 
-# Fact Checking is Dead —<br>Long Live Fact Checking {#title-slide .sample-cover .keynote-cover}
+# Fact Checking is Dead —<br>Long Live Fact Checking {#title-slide .sample-cover .keynote-cover data-section-title="Introduction" data-section-start="this-is-a-participatory-keynote"}
 
 {{< include includes/keynote-cover.qmd >}}
 
@@ -82,21 +82,27 @@ _Three interconnected spheres of research_
 :::
 ::::
 
+::: {.source-citation}
+[[4]](#main-references) [Jaidka et al. (2025). “Misinformation, disinformation, and generative AI.” *Digit. Gov.: Res. Pract.*](https://doi.org/10.1145/3689372)
+:::
+
 ## What is Fact Checking? {#what-is-fact-checking .fact-checking-intro}
 
-It's about verifying claims.
+It's about verifying claims 🕵️.
 
 ::: {.fragment}
-Supported, Unsupported, Not Enough Information
+Supported ✅, Unsupported ❌, Not Enough Information (NEI) 🤷‍♀️
 :::
 
 ::: {.fragment}
-So why is Fact Checking dead?
+So why is Fact Checking dead 😵?
 
 We'll come back to this later ...
 :::
 
-## For Want of a Nail {#for-want-of-a-nail .muted-background background-image="assets/for-want-of-a-nail.jpg" background-position="50% 80%" data-ken-burns="out" data-kb-duration="30" data-kb-scale="1.10" data-kb-origin="50% 80%" data-bg-caption="Image: Nano Banana 3" data-bg-caption-link="#/ai-image-generation-prompts" data-bg-caption-alpha="0.85"}
+## 🎵 For Want of a Nail 🎵 {#for-want-of-a-nail .muted-background data-fragment-interval="2000" data-fragment-start="0" background-image="assets/for-want-of-a-nail.jpg" background-position="50% 80%" data-ken-burns="out" data-kb-duration="30" data-kb-scale="1.10" data-kb-origin="50% 80%" data-bg-caption="Image: Nano Banana 3" data-bg-caption-link="#/ai-image-generation-prompts" data-bg-caption-alpha="0.85"}
+
+::: {.incremental}
 
 * For want of a nail, the shoe was lost;
 * For want of a shoe, the horse was lost;
@@ -104,9 +110,15 @@ We'll come back to this later ...
 * For want of a rider, the battle was lost;
 * For want of a battle, the kingdom was lost—
 
+:::
+
+::: {.fragment}
+
 And all for the want of a horseshoe nail.
 
-## For Want of a Good RAG {#for-want-of-a-rag}
+:::
+
+## For Want of a Good RAG {#for-want-of-a-rag data-fragment-interval="2000" data-fragment-start="0"}
 
 :::: {.columns}
 ::: {.column width="33%" .foreground-portrait}
@@ -116,6 +128,8 @@ And all for the want of a horseshoe nail.
 :::
 ::: {.column width="62%" .rag-details}
 
+::: {.incremental}
+
 * Facts retrieved within $n$ documents
 * They must be reranked within $k$
 * They must be presented within a generated summary
@@ -123,7 +137,9 @@ And all for the want of a horseshoe nail.
 * The user must consider the facts and be convinced
 * The user must act
 
-::: {.rag-evidence}
+:::
+
+::: {.rag-evidence .fragment data-fragment-group="rag-paper" data-fragment-manual="true"}
 
 ![](assets/bakshy-2015-exposure-stages.png){fig-alt="Figure 3A: potential content from a network is filtered into exposed content and then selected content. Cross-cutting proportions in this schematic are one third, one half and zero of one; these are illustrative, not study estimates."}
 
@@ -132,8 +148,8 @@ And all for the want of a horseshoe nail.
 :::
 ::::
 
-::: {.source-citation}
-[Bakshy et al. (2015). “Exposure to diverse news.” *Science*.](https://gregoryeady.com/SocialMediaDataCourse/assets/readings/Echo_Chambers/Bakshy,%20Eytan%20et%20al.%20-%202015%20-%20Exposure%20to%20Ideologically%20Diverse%20News%20and%20Opinion%20on%20Facebook.pdf#page=2)
+::: {.source-citation .fragment data-fragment-group="rag-paper" data-fragment-manual="true"}
+[[11]](#main-references-3) [Bakshy et al. (2015). “Exposure to diverse news.” *Science*.](https://gregoryeady.com/SocialMediaDataCourse/assets/readings/Echo_Chambers/Bakshy,%20Eytan%20et%20al.%20-%202015%20-%20Exposure%20to%20Ideologically%20Diverse%20News%20and%20Opinion%20on%20Facebook.pdf#page=2)
 :::
 
 ::: {.background-caption}
@@ -145,17 +161,25 @@ Image: Nano Banana 3 · [prompt](#ai-image-generation-prompts)
 :::: {.columns}
 ::: {.column width="52%"}
 
+::: {.fragment data-fragment-index="0"}
+
 Going to the right, Encompassing more expertise
 
 Chasm is growing wider, it's harder to cross
 
 Commoditisation of the middle – Illusion of competency
 
-**Dunning-Kruger**: Playing to people with low competence in a task may overestimate their ability, partly because they lack the skills needed to recognise their mistakes.
+:::
+
+::: {.fragment data-fragment-index="1"}
+
+> **Dunning-Kruger**: People with low competence in a task may overestimate their ability, partly because they lack the skills needed to recognise their mistakes.
 
 Overheard: _"Why didn't I do well on the midterm?  I understand the code?"_
 
 Or: _Writing a novel is very different than reading one_
+
+:::
 
 :::
 ::: {.column width="44%"}
@@ -165,8 +189,21 @@ Or: _Writing a novel is very different than reading one_
 :::
 ::::
 
-## Too Long; Didn't Listen
+::: {.source-citation .fragment data-fragment-index="1"}
+[[18]](#main-references-6) [Kruger & Dunning (1999). “Unskilled and unaware of it.” *J. Pers. Soc. Psychol.*](https://doi.org/10.1037/0022-3514.77.6.1121)
 
+[[19]](#main-references-6) [Leong (2025). “Beware the AI Chasm of Death.” *Medium*, commentary.](https://benlwl.medium.com/beware-the-ai-chasm-of-death-e7a8083c409d)
+:::
+
+::: {.notes}
+
+Kruger and Dunning examine self-assessment in particular skill domains; the 1999 study does not evaluate AI use or validate the shape of the chasm diagram. Leong's 2025 diagram is a conceptual argument in a commentary. Keep these evidential roles distinct.
+
+:::
+
+## 🔑 Too Long; Didn't Read (TL;DR)
+
+::: {.keybox}
 Checking truthfulness is dead.
 
 The chasm is widening because people use agents.
@@ -174,6 +211,7 @@ The chasm is widening because people use agents.
 Human bandwidth is limited; AI is not.
 
 We need holistic systems that inculcate skeptic friction.
+:::
 
 ## { .no-master .bsod background-color="#0000FF" }
 
@@ -200,7 +238,7 @@ Press any key to continue \_
 
 # The State of Governance
 
-## Q1: What do misinformation laws protect? {#protected-interests-predict .protected-interests-poll data-bg-caption="Report cover: Abbas et al. (2026)" data-bg-caption-href="https://ctic.nus.edu.sg/igyro/Beyond-Falsehoods-2026-Report.pdf"}
+## 📊 Q1: What do misinformation laws protect? {#protected-interests-predict .protected-interests-poll data-bg-caption="Report cover: Abbas et al. (2026)" data-bg-caption-href="https://ctic.nus.edu.sg/igyro/Beyond-Falsehoods-2026-Report.pdf"}
 
 Rank these categories from **most to fewest laws adopted worldwide (1995–2025)**.
 
@@ -300,7 +338,7 @@ Keep responses locked during the reveal. Deactivate the ranking activity after t
 
 :::
 
-## Q2: Whom do misinformation laws target? {#targets-predict .protected-interests-poll}
+## 📊 Q2: Whom do misinformation laws target? {#targets-predict .protected-interests-poll}
 
 :::: {.columns}
 ::: {.column width="45%"}
@@ -376,7 +414,7 @@ At zero, **lock responses in Poll Everywhere**, then return to the deck and clic
 :::
 ::: {.column width="42%"}
 
-| Judge the claim | Govern the platform |
+| ⚖️ Judge the claim | 🧑‍⚖️ Govern the platform |
 |:---|:---|
 | **Truth-policing: ~25%** | **Platform systems governance: ~35%** |
 | Determine truth or falsity | Assess and manage systemic risks |
@@ -386,11 +424,13 @@ At zero, **lock responses in Poll Everywhere**, then return to the deck and clic
 ::::
 
 ::: {.platform-regulation-note}
-Approximate, overlapping shares of hard-law instruments. Figure 6 counts targeted actors; the percentages describe regulatory models.
+N.B. The study distinguishes between **Knowing** and **Innocent Sharers**.
 :::
 
 ::: {.source-citation}
 [[1]](#main-references) [Abbas et al. (2026). “Beyond Falsehoods 2026.” *CTIC report*, Fig. 6, p. 21; Table 3, pp. 28–29.](https://ctic.nus.edu.sg/igyro/Beyond-Falsehoods-2026-Report.pdf#page=30)
+
+[[2]](#main-references) [Abbas et al. (2026). “Building trust in the generative AI era.” *AI & Soc.*](https://doi.org/10.1007/s00146-025-02698-9)
 :::
 
 ::: {.notes}
@@ -400,6 +440,8 @@ Approximate, overlapping shares of hard-law instruments. Figure 6 counts targete
 Keep responses locked during the reveal. Explain that the broad Sharers choice splits into knowing sharers (185 instruments) and innocent sharers (69). Their overlap is not reported, so do not sum them or claim a definite combined rank against platforms (219). Creators lead with 277. Use this distinction to unpack the audience predictions. Then pivot from WHO is regulated to HOW regulation operates. The platform-systems-governance model imposes procedural and organizational duties; Table 3 describes it as rising sharply since 2022. Its approximate 35% is not the percentage of laws targeting platforms. The truth-policing 25% is a global model share; Singapore POFMA is an example, not its denominator.
 
 For SIGIR, this brings the design of ranking and recommendation into the regulatory conversation. These models can coexist; the chart and table do not establish that one has replaced the other. Deactivate after discussion and preserve audience responses. Allow roughly 3–4 minutes for the reveal and synthesis.
+
+[2] supplies the supporting synthesis: technical countermeasures, platform accountability and education need institutional coordination. It is a systematic review and regulatory desk study, not a causal evaluation of which policy works best. The percentages on this slide come only from [1].
 
 :::
 
@@ -411,13 +453,241 @@ Making our citizenry more critical is necessary
 
 ## What is Fact
 
-# Outline 2
+# Dual-Use Technology
 
-## Slide 2 in Section 2
+## (Fake) News goes Multimodal {#multimodal-detection .research-slide data-bg-caption="Tan et al.: Fig. 2 (preprint)" data-bg-caption-href="https://arxiv.org/pdf/2601.08790v1#page=3"}
 
-# Outline 3
+**MCAN** combines complementary views of the same image.
 
-## The Future is Centaurian
+![](assets/research/mcan-architecture.png){height=310 fig-alt="MCAN architecture: image content, high-frequency detail and chromaticity inconsistency feed specialized adapters and classifiers."}
+
+**Task:** distinguish generated images from photographs.
+
+::: {.keybox}
+A genuine image can still carry a misleading caption.
+:::
+
+::: {.source-citation}
+[[8]](#main-references-2) [Tan et al. (2026). “Aggregating diverse cue experts.” *AAAI*.](https://doi.org/10.1609/aaai.v40i11.37890)
+:::
+
+## (Fake) News gets Multilingual {#multilingual-context .research-slide}
+
+**Camellia** tests cultural context across **9 Asian languages and 6 cultures**.
+
+| Task | What the model must handle |
+|:---|:---|
+| Cultural adaptation | Entities appropriate to the local context |
+| Sentiment association | Cultural associations that can affect judgments |
+| Entity extraction | Implicit context in the language of the source |
+
+Performance and cultural associations vary across model families.
+
+::: {.keybox}
+Whose context does a fluent answer assume?
+:::
+
+::: {.source-citation}
+[[12]](#main-references-4) [Naous et al. (2026). “Camellia: Cultural biases in LLMs for Asian languages.” *EMNLP*.](https://aclanthology.org/2026.emnlp-main.783/)
+:::
+
+::: {.notes}
+
+Allow about 90 seconds. Camellia evaluates cultural adaptation, sentiment association and entity extraction. Its selected cultures and model families limit generalization. This is a cultural-context benchmark, not an experiment on misinformation spread or a fact-checking system. The application to evidence interpretation is our research implication. Ask the audience which local assumptions they would want a mediator to expose.
+
+Source: published EMNLP 2026 paper, sections 3–4 and Limitations. Sahajpreet Singh is a co-author.
+
+:::
+
+## (Fake) News gets Multistep Reasoning {#multistep-fact-checking .research-slide}
+
+**M³CHECK:** Multilingual, Multi-clue, Multi-Hop Fact-Checking
+
+1. **Decompose:** break a complex claim into simpler clues.
+2. **Retrieve and verify:** check each clue against relevant articles.
+3. **Reason:** combine the checked clues into a conclusion.
+
+The demonstration exposes intermediate clues for inspection.
+
+::: {.keybox}
+Which clue or inference would you challenge?
+:::
+
+::: {.source-citation}
+[[13]](#main-references-4) [Ai et al. (2025). “M³CHECK.” *iGYRO SMDM*, demo poster.](https://ctic.nus.edu.sg/igyro/assets/igyrosmdm_m3check.pdf)
+:::
+
+::: {.notes}
+
+Allow about 90 seconds. This is WING's M³CHECK demonstration, not the unrelated M3-Check article-retrieval dataset. The official poster supplies the seven-author list and workflow. Decomposition and intermediate checks offer inspection points, but do not guarantee completeness, correct evidence or valid inference. The poster reports a demonstration rather than quantified accuracy or improved human learning. The question invites a short reflection, not a new poll.
+
+Source: official iGYRO SMDM 2025 demonstration poster, presented 28 April 2025. The project page is https://wing.comp.nus.edu.sg/project/m3check/.
+
+:::
+
+## (Fake) News gets Signed {#proactive-watermarking .research-slide data-bg-caption="Wang et al.: Fig. 2" data-bg-caption-href="https://arxiv.org/pdf/2504.09451v2#page=3"}
+
+**FractalForensics** embeds a watermark before manipulation.
+
+![](assets/research/fractalforensics-workflow.png){height=330 fig-alt="FractalForensics workflow: embed a structured watermark into an image, recover it after processing, and compare the recovered signal to detect and localize changes."}
+
+Recover the signal later and compare it with the original watermark.
+
+**Coverage requires prior embedding and the corresponding reference.**
+
+::: {.source-citation}
+[[9]](#main-references-3) [Wang et al. (2025). “FractalForensics.” *ACM MM*.](https://doi.org/10.1145/3746027.3754544)
+:::
+
+::: {.notes}
+
+Allow about 90 seconds. Point first to watermark embedding on the left, then the testing and localization workflow on the right. Semi-fragile watermarks aim to tolerate benign processing while exposing relevant manipulation. The evaluation concerns facial imagery; the architecture and qualitative localization do not establish arbitrary-internet coverage. An unwatermarked image is outside this protection scheme, not automatically fake.
+
+Figure: studied arXiv v2, p. 3, Fig. 2. Original paper DOI is in the citation. Distinguish recovery rate, detection AUC and localization quality; do not present AUC as deployment accuracy. Identity authentication and the truth of an attached claim require other evidence.
+
+This is one concrete meaning of proactive verification. The embedding happens before manipulation, while verification still happens later. Next move from properties of artifacts to how material spreads.
+
+:::
+
+## (Fake) News goes Viral 🦠 {#news-goes-viral .research-slide}
+
+Choose several sets of **seed users** to maximise expected spread.
+
+| Decision | What the optimizer considers |
+|:---|:---|
+| Who starts each campaign? | Network connections and overlapping reach |
+| Which assignments are allowed? | Shared limits across campaigns or rounds |
+| What counts as success? | The objective supplied to the optimizer |
+
+::: {.keybox}
+What should we maximise: reach or understanding?
+:::
+
+::: {.source-citation}
+[[3]](#main-references) [Huang et al. (2024). “Influence maximization with a matroid constraint.” *PVLDB*.](https://doi.org/10.14778/3705829.3705833)
+:::
+
+::: {.notes}
+
+Allow about 2 minutes, including a brief audience response to the question. AMP and RAMP optimize multiple seed-set selection under matroid constraints. A partition matroid can, for example, restrict one user to one campaign. Their approximation guarantee applies to the stated diffusion model and objective, not to social desirability.
+
+Source: published PVLDB paper, sections 2–5 for formulation and algorithms, section 7 for the Tencent game-map recommendation deployment. The measured deployment outcome is engaged user–map pairs. The paper does not demonstrate reduced misinformation or improved learning. Allocation of corrective interventions across communities is a proposed application. Do not describe cross-platform coordination as an evaluated result.
+
+Bridge: optimizing distribution becomes even more consequential when systems can estimate how people will react.
+
+:::
+
+## Predicting (Fake) News Reaction {#predicting-news-reaction .research-slide}
+
+**T-Lens** models human responses to multimodal content.
+
+| Question asked of participants | Response to predict |
+|:---|:---|
+| Does this seem AI-generated? | Perceived AI origin |
+| Do you believe the content? | Belief |
+| Would you share it? | Sharing intention |
+
+The study finds sharing intention harder to predict than belief.
+
+::: {.keybox}
+Predicted acceptance and informed judgment need separate evaluation.
+:::
+
+::: {.source-citation}
+[[7]](#main-references-2) [Shen et al. (2026). “Modeling human responses.” *Computer*.](https://doi.org/10.1109/MC.2026.3683417)
+:::
+
+::: {.notes}
+
+Allow about 2 minutes. The final Computer article describes MhAIM human responses and T-Lens with HR-MCP response-prediction tools. These outputs estimate reception, not external evidence supporting the content. Participants' perceived AI origin, belief and stated sharing are distinct targets. The paper reports weaker prediction of sharing than belief; do not turn stated intent into observed diffusion.
+
+Use the final article at https://www.computer.org/csdl/magazine/co/2026/07/11599497/2hXt2vdO5PO. Its two composite metrics are trustworthiness and impact; openness appeared only in the earlier preprint and is omitted here. The paper's MCAN benchmark baseline is Wu et al. 2021, not Tan et al. [8]. No shared system or citation lineage is implied.
+
+Ask which objective a protective system should optimize, and which a manipulative system might choose. This is a research implication, not demonstrated misuse by these authors. Later, [5] asks what remains when the assistant is absent.
+
+:::
+
+## Noise Generator
+
+## Gap
+
+##
+
+# Interventions: Savior or Saboteur?
+
+## What remains after the chatbot? {#chatbot-metalearning .research-slide}
+
+**Out-of-context images:** authentic photographs with misleading captions.
+
+Compare no correction, source links, static explanation and a scripted Socratic chatbot in the USA, India and Singapore.
+
+| Assessment | What the study finds |
+|:---|:---|
+| Immediately after correction | A small chatbot benefit in discernment |
+| One week later, without assistance | No demonstrated positive pooled persistence benefit |
+
+::: {.keybox}
+Could you check a new claim without the chatbot?
+:::
+
+::: {.source-citation}
+[[5]](#main-references-2) [Jaidka et al. (2026). “Chatbot engagement and metalearning.” *arXiv preprint*.](https://doi.org/10.48550/arXiv.2609.32739)
+:::
+
+::: {.notes}
+
+Allow about 3 minutes, including a short audience reflection. This preregistered randomized study distinguishes an immediate corrected judgment from retained human verification capability. Metalearning here means an independently usable checking procedure, not machine-learning meta-training. The chatbot follows a scripted five-step Socratic procedure.
+
+Sources: arXiv:2609.32739v1, sections 3–5 and Table 16. Immediate pooled discernment: d=.097, p=.023 versus control. All three interventions reduce pooled stated false-claim sharing. These are self-reported intentions, not measured diffusion. No condition demonstrates a positive pooled persistence benefit in the unaided follow-up.
+
+The country-adjusted pooled chatbot decline has p=.090. Stronger negative subgroup findings do not establish general chatbot harm. Unreconciled sample-flow and linked-sample denominators preclude a displayed total N. Avoid the claim that chatbots generally reduce skill. The study also does not establish that the chatbot significantly outperforms each other correction condition merely because its control comparison is significant.
+
+Proposed design agenda: assess novel claims after removing assistance, and test whether asking users to articulate evidence needs helps. Fading support and spaced practice are proposals, not remedies validated by this experiment. Connect the reflection back to the opening poll without creating a new activity.
+
+:::
+
+# Conclusion: "It's Complicated"
+
+As we can predict how we will respond to content, we can design interventions that help us respond better.
+
+## (Fake) News has Missing Content {#missing-content}
+
+GitSearch
+
+CrowdNotes+ (Community Notes augmentation)
+
+::: {.source-citation}
+[[14]](#main-references-5) [Singh et al. (2026). “GitSearch.” *arXiv preprint*.](https://doi.org/10.48550/arXiv.2602.08945)
+
+[[15]](#main-references-5) [Wu et al. (2026). “Beyond the crowd.” *ACL*.](https://doi.org/10.18653/v1/2026.acl-long.233)
+:::
+
+::: {.notes}
+
+GitSearch organizes retrieval around information gaps. Cite arXiv:2602.08945v2, whose author list adds Preslav Nakov to Singh, Jaidka and Kan. CrowdNotes+ is the health Community Notes augmentation/automation framework in the published ACL paper, not EvoNote or a generic evaluation of the platform. Both evaluate correction outputs; neither establishes durable independent human learning. This distinction connects back to [5].
+
+:::
+
+## (Fake) News has Diverse Opinions {#diverse-opinions}
+
+DiversiNews:
+
+::: {.source-citation}
+[[16]](#main-references-5) [Sun et al. (2024). “DiversiNews.” *PVLDB*, demo.](https://doi.org/10.14778/3685800.3685854)
+:::
+
+::: {.notes}
+
+DiversiNews retrieves relevant but diverse news articles using diversity-aware k-maximum inner product search, with user control over the relevance/diversity trade-off. Source: Sun, Huang, Wang and Tung, PVLDB 17(12), 4277–4280. This is the intended iGyro demonstration, distinct from KALEIDO. The demonstration motivates broader exposure; do not describe it as a randomized finding of reduced polarization or improved factual accuracy.
+
+:::
+
+## The Future is Centaurian {#future-is-centaurian .research-slide}
+
+FlowSteer
+
+:::: {.columns}
+::: {.column width="46%"}
 
 AI agents are our drivetrain
 
@@ -427,7 +697,38 @@ So we need to co-evolve
 
 Humans have to match AI as well as vice versa
 
-## iGyro contributors {#igyro-credits .credits-slide visibility=uncounted data-bg-caption="Portraits: author profiles and iGyro project"}
+:::
+::: {.column width="50%"}
+
+**DRIVE: conditions for digital resilience**
+
+- **Individuals:** skills and critical judgment
+- **Families and communities:** support for acting on them
+- **Platforms:** meaningful controls and transparency
+- **States:** enforceable rights and remedies
+
+:::
+::::
+
+::: {.source-citation}
+[[10]](#main-references-3) [Yue et al. (2026). “Governing for digital resilience.” *Policy Internet*.](https://doi.org/10.1002/poi3.70067)
+
+[[17]](#main-references-6) [Li et al. (2026). “FlowSteer: Prompt-only workflow steering.” *arXiv preprint*.](https://doi.org/10.48550/arXiv.2605.11514)
+:::
+
+::: {.notes}
+
+Allow about 2 minutes. Keep the closing co-evolution argument, and use DRIVE to make institutional responsibility explicit. The framework spans five levels: individual, familial, communal, platform and state. The slide groups families and communities for readability, preserving both levels. These are examples of enabling conditions, not the names of the framework's six drivers or a validated scoring scheme.
+
+Source: Yue, Yu and Loh, sections 4.1–4.3 and 5–6. Digital Resilience Indicators for Veritable Empowerment is a conceptual diagnostic architecture. Responsibility depends on power, control, capacity and applicable obligations. It is not an intervention trial showing that these measures cause resilience.
+
+Return to the governance section: a citizen can ask a critical question only usefully when evidence and a responsive route to challenge are available. The proposed IR agenda includes inspectable contextual evidence and meaningful user control. Do not transfer responsibility for platform architecture onto unsupported citizens.
+
+FlowSteer here is Li, Wu, Fu, Jaques, Zhou and Kan, arXiv:2605.11514v2. It studies planning-time prompt attacks on multi-agent workflow formation and the FlowGuard input-side defense. It is unrelated to similarly named workflow-orchestration, image-restoration or activation-steering papers. It supports scrutiny of agent coordination, not a demonstrated human-learning or resilience benefit. Cite the verified arXiv version rather than assigning unverified proceedings metadata.
+
+:::
+
+## Conclusion {#igyro-credits .credits-slide visibility=uncounted data-bg-caption="Portraits: author profiles and iGyro project"}
 
 ::: {.credits-group-title}
 Principal Investigators
@@ -630,6 +931,28 @@ Portraits: author profiles and iGyro project
 10. \[[iGyro]{.igyro-tag}\] Yue, A., Yu, J., & Loh, R. S. M. (2026). Governing for digital resilience: Rethinking inclusion for WSIS+20 and beyond. *Policy & Internet, 18*(4), Article e70067. [https://doi.org/10.1002/poi3.70067](https://doi.org/10.1002/poi3.70067)
 
 11. Bakshy, E., Messing, S., & Adamic, L. A. (2015). Exposure to ideologically diverse news and opinion on Facebook. *Science, 348*(6239), 1130–1132. [https://doi.org/10.1126/science.aaa1160](https://doi.org/10.1126/science.aaa1160)
+
+## References, 4 {#main-references-4 .smaller .references-slide visibility=uncounted}
+
+12. \[[iGyro]{.igyro-tag}\] Naous, T., Savit, A., Catalan, C. R., Guo, G., Lee, J., Lee, K., Dizon, L. M., Ye, M., Kothari, N., Singh, S., Masud, S., Patwa, T., Tran, T. T., Khan, Z., Ritter, A., Chakraborty, T., Arase, Y., Sakaguchi, K., Bak, J., & Xu, W. (2026). Camellia: Benchmarking cultural biases in LLMs for Asian languages. In *Proceedings of EMNLP 2026* (pp. 18203–18226). Association for Computational Linguistics. [https://doi.org/10.18653/2026.emnlp-main.783](https://doi.org/10.18653/2026.emnlp-main.783).
+
+13. \[[iGyro]{.igyro-tag}\] Ai, B. X., Lu, X., Pan, L., Zhu, T., Agarwal, S., Ihsani, M. K., & Kan, M.-Y. (2025, April 28). *M³CHECK: A demonstration system for multilingual multi-clue multi-hop fact-checking* [Demonstration poster]. Information Gyroscope Symposium on Mis-, Dis-, and Mal-Information, National University of Singapore. [Official poster](https://ctic.nus.edu.sg/igyro/assets/igyrosmdm_m3check.pdf).
+
+## References, 5 {#main-references-5 .smaller .references-slide visibility=uncounted}
+
+14. \[[iGyro]{.igyro-tag}\] Singh, S., Jaidka, K., Kan, M.-Y., & Nakov, P. (2026). *GitSearch: Enhancing Community Notes generation with gap-informed targeted search* [Preprint, v2]. arXiv. [https://doi.org/10.48550/arXiv.2602.08945](https://doi.org/10.48550/arXiv.2602.08945).
+
+15. \[[iGyro]{.igyro-tag}\] Wu, J., Fu, Z., Wang, H., Li, F., Guo, J., Nakov, P., & Kan, M.-Y. (2026). Beyond the crowd: LLM-augmented Community Notes for governing health misinformation. In *Proceedings of ACL 2026, Volume 1: Long Papers* (pp. 5152–5171). Association for Computational Linguistics. [https://doi.org/10.18653/v1/2026.acl-long.233](https://doi.org/10.18653/v1/2026.acl-long.233).
+
+16. \[[iGyro]{.igyro-tag}\] Sun, Y., Huang, Q., Wang, Y., & Tung, A. K. H. (2024). DiversiNews: Enriching news consumption with relevant yet diverse news articles retrieval. *Proceedings of the VLDB Endowment, 17*(12), 4277–4280. [https://doi.org/10.14778/3685800.3685854](https://doi.org/10.14778/3685800.3685854).
+
+## References, 6 {#main-references-6 .smaller .references-slide visibility=uncounted}
+
+17. \[[iGyro]{.igyro-tag}\] Li, F., Wu, J., Fu, T., Jaques, N., Zhou, W., & Kan, M.-Y. (2026). *FlowSteer: Prompt-only workflow steering exposes planning-time vulnerabilities in multi-agent LLM systems* [Preprint, v2]. arXiv. [https://doi.org/10.48550/arXiv.2605.11514](https://doi.org/10.48550/arXiv.2605.11514).
+
+18. Kruger, J., & Dunning, D. (1999). Unskilled and unaware of it: How difficulties in recognizing one's own incompetence lead to inflated self-assessments. *Journal of Personality and Social Psychology, 77*(6), 1121–1134. [https://doi.org/10.1037/0022-3514.77.6.1121](https://doi.org/10.1037/0022-3514.77.6.1121).
+
+19. Leong, B. (2025, July 18). *Beware the “AI Chasm of Death”* [Commentary]. Medium. [Original article](https://benlwl.medium.com/beware-the-ai-chasm-of-death-e7a8083c409d).
 
 # Appendix {visibility=uncounted}
 

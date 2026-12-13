@@ -1,0 +1,61 @@
+<script>
+// Opt in on a slide with data-fragment-interval="2000".
+// data-fragment-start="0" shows the first fragment immediately.
+// A fragment with data-fragment-manual waits for a normal manual advance.
+// Matching data-fragment-group values reveal together in document order.
+// Advance fragments only: the last reveal never advances the slide.
+(() => {
+  function setup() {
+    if (!window.Reveal) return;
+    let timer;
+
+    function enterSlide() {
+      clearTimeout(timer);
+      const slide = Reveal.getCurrentSlide();
+      const interval = Number(slide?.dataset.fragmentInterval);
+      if (!(interval > 0) || document.documentElement.classList.contains("print-pdf")) return;
+
+      // Reveal sorts explicit indices ahead of unindexed incremental bullets.
+      // Assign every fragment an index before synchronizing a grouped slide.
+      const fragments = Array.from(slide.querySelectorAll(".fragment"));
+      if (fragments.some(fragment => fragment.dataset.fragmentGroup)) {
+        const groups = new Map();
+        let nextIndex = 0;
+        for (const fragment of fragments) {
+          const group = fragment.dataset.fragmentGroup;
+          if (group && !groups.has(group)) groups.set(group, nextIndex++);
+          fragment.dataset.fragmentIndex = String(group ? groups.get(group) : nextIndex++);
+        }
+        Reveal.syncFragments(slide);
+      }
+
+      const start = Number(slide.dataset.fragmentStart ?? -1);
+      Reveal.navigateFragment(Number.isInteger(start) ? start : -1);
+
+      function canAdvanceAutomatically() {
+        const pending = Array.from(slide.querySelectorAll(".fragment:not(.visible)"));
+        if (!pending.length) return false;
+        const nextIndex = Math.min(...pending.map(fragment => Number(fragment.dataset.fragmentIndex)));
+        return pending.filter(fragment => Number(fragment.dataset.fragmentIndex) === nextIndex)
+          .every(fragment => !fragment.hasAttribute("data-fragment-manual"));
+      }
+
+      function step() {
+        if (Reveal.getCurrentSlide() !== slide || !canAdvanceAutomatically()) return;
+        if (!Reveal.isPaused() && !Reveal.isOverview() && !document.hidden) {
+          Reveal.nextFragment();
+        }
+        if (canAdvanceAutomatically()) timer = setTimeout(step, interval);
+      }
+      if (canAdvanceAutomatically()) timer = setTimeout(step, interval);
+    }
+
+    Reveal.on("ready", enterSlide);
+    Reveal.on("slidechanged", enterSlide);
+    if (Reveal.isReady()) enterSlide();
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", setup, {once: true});
+  } else setup();
+})();
+</script>

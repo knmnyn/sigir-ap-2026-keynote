@@ -2,6 +2,61 @@
 (() => {
   function setup() {
     if (!window.Reveal) return;
+    const isCover = section => section.id === "title-slide" || section.classList.contains("sample-cover");
+    const sectionLabel = section => section.dataset.sectionTitle || section.querySelector(":scope > h1")?.textContent.trim();
+    const sectionTarget = section => section.dataset.sectionStart || section.id;
+    let routeSignature = "";
+    function updateSectionRoutes() {
+      // Read the DOM because Reveal.getSlides() intentionally omits uncounted slides.
+      const allSections = [...document.querySelectorAll(".reveal .slides section.level1")];
+      // Reveal adds HTML hidden attributes to inactive slides; only the authoring
+      // visibility flag means a section should be omitted from the route.
+      const sections = allSections.filter(section =>
+        (!isCover(section) || section.dataset.sectionTitle)
+        && !section.closest('section[data-visibility="hidden"]')
+        && section.querySelector(":scope > h1")
+      );
+      const signature = JSON.stringify(sections.map(section => [
+        section.id, sectionLabel(section), sectionTarget(section), section.dataset.visibility
+      ]));
+      if (signature === routeSignature) return;
+      routeSignature = signature;
+      for (const section of allSections) {
+        section.querySelector(":scope > .section-route")?.remove();
+        section.classList.remove("section-route-slide");
+      }
+      for (const [current, section] of sections.entries()) {
+        if (isCover(section)) continue; // A labelled opening section needs no extra divider.
+        section.classList.add("section-route-slide");
+        const nav = document.createElement("nav");
+        nav.className = "section-route";
+        nav.setAttribute("aria-label", "Keynote sections");
+        const list = document.createElement("ol");
+        list.style.setProperty("--route-scale", Math.min(1, 6 / sections.length));
+        for (const [index, target] of sections.entries()) {
+          const status = index < current ? "completed" : index === current ? "current" : "upcoming";
+          const uncounted = target.dataset.visibility === "uncounted";
+          const item = document.createElement("li");
+          item.className = `route-station is-${status}${uncounted ? " is-uncounted" : ""}`;
+          const link = document.createElement("a");
+          link.href = `#/${sectionTarget(target)}`;
+          const title = sectionLabel(target);
+          link.setAttribute("aria-label", `${title} (${status}${uncounted ? ", uncounted" : ""})`);
+          if (index === current) link.setAttribute("aria-current", "step");
+          const stop = document.createElement("span");
+          stop.className = "route-stop";
+          stop.setAttribute("aria-hidden", "true");
+          const label = document.createElement("span");
+          label.className = "route-label";
+          label.textContent = title;
+          link.append(stop, label);
+          item.append(link);
+          list.append(item);
+        }
+        nav.append(list);
+        section.append(nav);
+      }
+    }
     function updatePromptNumbers() {
       const counted = Reveal.getSlides().filter(slide =>
         !["hidden", "uncounted"].includes(slide.dataset.visibility)
@@ -16,6 +71,7 @@
       }
     }
     function update() {
+      updateSectionRoutes();
       updatePromptNumbers();
       const header = document.querySelector(".presentation-header");
       if (!header) return;
@@ -31,12 +87,12 @@
       const stack = slide.parentElement;
       const section = stack?.classList.contains("stack")
         ? stack.querySelector(":scope > section.level1") : null;
-      const parentTitle = section?.querySelector("h1")?.textContent.trim();
+      const parentTitle = section ? sectionLabel(section) : "";
       const crumb = document.createElement("a");
       crumb.className = "breadcrumb-section";
       crumb.textContent = parentTitle || "Keynote";
       crumb.title = crumb.textContent;
-      crumb.href = `#/${section?.id || "title-slide"}`;
+      crumb.href = `#/${section ? sectionTarget(section) : "title-slide"}`;
       nav.append(crumb);
       // Beamer-style mini-navigation for the current section's counted slides.
       const slides = Reveal.getSlides().filter(item =>
@@ -72,7 +128,8 @@
     Reveal.on("slidechanged", update);
     if (Reveal.isReady()) update();
   }
-  if (document.readyState === "complete") setup();
-  else window.addEventListener("load", setup, { once: true });
+  // Navigation must not wait for external poll frames or images to finish loading.
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", setup, { once: true });
+  else setup();
 })();
 </script>

@@ -53,6 +53,7 @@ format:
       - includes/background-effects.html
       - includes/header-navigation.html
       - includes/activity-timer.html
+      - includes/automatic-fragments.html
     code-line-numbers: true
     highlight-style: github
     pdf-separate-fragments: false
