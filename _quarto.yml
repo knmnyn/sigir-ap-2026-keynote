@@ -3,6 +3,7 @@ project:
   output-dir: _site
   render:
     - index.qmd
+    - index-test.qmd
     - title-slide.qmd
     - cover-styles.qmd
   resources:
@@ -52,6 +53,7 @@ format:
       - includes/bsod-audio.html
       - includes/background-effects.html
       - includes/header-navigation.html
+      - includes/activity-timer.html
     code-line-numbers: true
     highlight-style: github
     pdf-separate-fragments: false

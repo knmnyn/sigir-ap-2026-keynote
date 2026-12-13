@@ -1,0 +1,36 @@
+## From judging claims to governing platforms {#targets-reveal .platform-regulation-slide data-bg-caption="Figure 6" data-bg-caption-href="https://ctic.nus.edu.sg/igyro/Beyond-Falsehoods-2026-Report.pdf#page=22"}
+
+:::: {.columns}
+::: {.column width="54%"}
+
+![](assets/beyond-falsehoods-2026-targets.png){height=455 fig-alt="Figure 6: creators are the most frequently targeted actors by 2025; platforms are second, followed by media, knowing sharers and innocent sharers."}
+
+:::
+::: {.column width="42%"}
+
+| Judge the claim | Govern the platform |
+|:---|:---|
+| **Truth-policing: ~25%** | **Platform systems governance: ~35%** |
+| Determine truth or falsity | Assess and manage systemic risks |
+| Correction or removal | Transparency, reporting and notice-and-action |
+
+:::
+::::
+
+::: {.platform-regulation-note}
+Approximate, overlapping shares of hard-law instruments. Figure 6 counts targeted actors; the percentages describe regulatory models.
+:::
+
+::: {.source-citation}
+[[1]](#main-references) [Abbas et al. (2026). “Beyond Falsehoods 2026.” *CTIC report*, Fig. 6, p. 21; Table 3, pp. 28–29.](https://ctic.nus.edu.sg/igyro/Beyond-Falsehoods-2026-Report.pdf#page=30)
+:::
+
+::: {.notes}
+
+[Open target-ranking controls](https://www.polleverywhere.com/ranking_polls/jn8yLLnOjcsRzMOVdrhra){target="_blank" rel="noopener"}
+
+Keep responses locked during the reveal. Explain that the broad Sharers choice splits into knowing sharers (185 instruments) and innocent sharers (69). Their overlap is not reported, so do not sum them or claim a definite combined rank against platforms (219). Creators lead with 277. Use this distinction to unpack the audience predictions. Then pivot from WHO is regulated to HOW regulation operates. The platform-systems-governance model imposes procedural and organizational duties; Table 3 describes it as rising sharply since 2022. Its approximate 35% is not the percentage of laws targeting platforms. The truth-policing 25% is a global model share; Singapore POFMA is an example, not its denominator.
+
+For SIGIR, this brings the design of ranking and recommendation into the regulatory conversation. These models can coexist; the chart and table do not establish that one has replaced the other. Deactivate after discussion and preserve audience responses. Allow roughly 3–4 minutes for the reveal and synthesis.
+
+:::

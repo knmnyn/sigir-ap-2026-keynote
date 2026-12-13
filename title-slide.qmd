@@ -2,12 +2,12 @@
 pagetitle: "Fact Checking is Dead — Long Live Fact Checking"
 format:
   revealjs:
-    theme: [default, styles/socug-light.scss, styles/title-slide.scss]
+    theme: [default, styles/socug-light.scss, styles/keynote-cover.scss]
     footer: ""
     progress: false
     slide-number: false
 ---
 
-# Fact Checking is Dead —<br>Long Live Fact Checking {#fact-checking-is-dead-long-live-fact-checking .sample-cover .cover-corner}
+# Fact Checking is Dead —<br>Long Live Fact Checking {#fact-checking-is-dead-long-live-fact-checking .sample-cover .keynote-cover}
 
-{{< include includes/cover-details.qmd >}}
+{{< include includes/keynote-cover.qmd >}}

@@ -286,6 +286,30 @@ body:has(.reveal .no-master.present) {
   }
 }
 
+// Keep the research schematic beneath the RAG steps in the right column.
+.reveal #for-want-of-a-rag {
+  .rag-details {
+    font-size: 0.8em;
+    p { margin: 0.25em 0; }
+    li { margin: 0.1em 0; }
+    ul { margin-bottom: 0.25em; }
+  }
+
+  .rag-evidence img {
+    display: block;
+    max-height: 200px;
+    width: auto;
+    max-width: 100%;
+    margin: 0.25em auto 0;
+  }
+
+}
+
+.reveal .igyro-tag {
+  color: $socug-orange;
+  white-space: nowrap;
+}
+
 // Bibliography slides: reserve room for two-digit markers and keep links in-bounds.
 .reveal .slides section.references-slide {
   ol {
@@ -372,7 +396,8 @@ body:has(.reveal .no-master.present) {
   to { transform: scale(var(--kb-scale)); }
 }
 
-.reveal .background-caption {
+.reveal .background-caption,
+.reveal .source-citation {
   position: absolute;
   bottom: calc(var(--slide-height, 900px) * 0.013333333);
   right: 0;
@@ -384,6 +409,16 @@ body:has(.reveal .no-master.present) {
   font-size: 0.4em;
   line-height: 1.3;
   text-align: right;
+
+  p { margin: 0; }
+}
+
+// Compact research references share the credit panel, anchored at bottom left.
+.reveal .source-citation {
+  left: 0;
+  right: auto;
+  max-width: 55%;
+  text-align: left;
 }
 
 @keyframes keynote-kb-out {
@@ -473,4 +508,89 @@ body:has(.reveal .bsod.present) {
   .bsod-prompt p {
     margin-bottom: 0;
   }
+}
+
+// Prediction and evidence reveal for Beyond Falsehoods Figure 5.
+.reveal .protected-interests-poll {
+  > p { font-size: 0.9em; }
+  .columns { align-items: center; }
+  .column > ul { font-size: 0.9em; line-height: 1.28; }
+  .column > ul > li { margin-bottom: 0.16em; }
+  .participation-qr > p { font-size: 0.75em; text-align: center; }
+}
+
+.reveal .protected-interests-reveal {
+  .columns { align-items: center; }
+  .column > p:has(img) { margin: 0; text-align: center; }
+  .column > p > img { margin: 0; object-fit: contain; }
+  .column > p:not(:has(img)) {
+    font-size: 0.65em;
+    color: $socug-muted;
+  }
+}
+
+// Live polling beside a local timer; only the chart requires internet access.
+.reveal .poll-response-slide {
+  .columns { align-items: center; }
+  .poll-results { width: 100%; height: 530px; border: 0; display: block; }
+  .column > p { font-size: 0.55em; }
+  > p:has(.poll-results-link) { font-size: 0.55em; }
+  .poll-timer-column { text-align: center; }
+}
+
+.reveal .countdown-timer {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  svg { width: 260px; height: 260px; }
+  circle { fill: none; stroke-width: 12; }
+  .countdown-track { stroke: #e4e9f0; }
+  .countdown-ring { stroke: $socug-orange; stroke-linecap: round; }
+  .countdown-value { fill: $socug-navy; font-family: inherit; font-size: 35px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  &[data-state="complete"] .countdown-track { stroke: $socug-navy; }
+}
+
+.reveal .countdown-button,
+.reveal .timer-reveal-link {
+  display: inline-block;
+  border: 2px solid $socug-navy;
+  border-radius: 6px;
+  padding: 12px 20px;
+  background: $socug-navy;
+  color: $socug-white;
+  font: inherit;
+  font-size: 24px;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+  &:focus-visible { outline: 3px solid $socug-orange; outline-offset: 4px; }
+}
+
+.reveal .countdown-reveal {
+  font-size: 26px;
+  margin-top: 20px;
+  p { margin: 0.4em 0; }
+  &[hidden] { display: none; }
+}
+
+.countdown-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+// Let the opening activity own the full canvas; notes remain available in speaker view.
+.reveal .slides section.poll-full-slide > h2 { display: none; }
+body:has(.reveal section.poll-full-slide.present) {
+  .presentation-header, .reveal .slide-logo { display: none !important; }
+}
+
+.reveal .ai-chasm-slide {
+  .columns { align-items: center; }
+  .column > p { font-size: 0.67em; line-height: 1.25; margin-bottom: 0.55em; }
+  .column > p:has(img) { text-align: center; }
+  img { width: 100%; height: auto; }
 }

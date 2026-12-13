@@ -1,0 +1,53 @@
+/*-- scss:rules --*/
+.reveal .slides section.keynote-cover {
+  top: 0 !important;
+  height: 900px;
+  padding: 0;
+  text-align: left;
+  > h1, > h2 {
+    position: absolute;
+    top: 220px;
+    left: 0;
+    width: 1060px;
+    margin: 0;
+    padding: 0 0 32px;
+    border-bottom: 5px solid #dd7921;
+    color: #153a75;
+    font-size: 72px;
+    line-height: 1.18;
+    font-weight: 600;
+    letter-spacing: -1px;
+  }
+  p { margin: 0; }
+  .keynote-cover-event { position: absolute; top: 135px; left: 0; font-size: 27px; }
+  .keynote-cover-author { position: absolute; top: 510px; left: 0; font-size: 40px; }
+  .keynote-cover-affiliation { position: absolute; top: 570px; left: 0; font-size: 29px; color: #44546a; }
+  .keynote-cover-date { position: absolute; top: 625px; left: 0; font-size: 25px; color: #44546a; font-style: italic; }
+  .keynote-cover-video { position: absolute; top: 760px; left: 0; font-size: 23px; color: #44546a; line-height: 1.5; }
+  a { color: #153a75; text-decoration: underline; }
+  .keynote-access-panel {
+    position: absolute;
+    top: 175px;
+    left: 1140px;
+    width: 420px;
+    padding: 22px 16px;
+    box-sizing: border-box;
+    border: 2px solid #153a75;
+    border-radius: 26px;
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+  .keynote-access-card {
+    font-size: 18px;
+    line-height: 1.35;
+    > p:first-child { font-size: 25px; }
+    > p:has(img) { margin: 2px 0 8px; line-height: 0; }
+    > p:last-child a { white-space: nowrap; }
+    img { width: 210px; height: 210px; margin: 0; }
+    figure { margin: 0; }
+  }
+  .slides-access > p:first-child strong { color: #dd7921; }
+}

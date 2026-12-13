@@ -1,0 +1,37 @@
+::: {.keynote-cover-event}
+SIGIR-AP 2026 Keynote
+:::
+
+::: {.keynote-cover-author}
+Min-Yen Kan ([knmnyn](https://www.comp.nus.edu.sg/~kanmy))
+:::
+
+::: {.keynote-cover-affiliation}
+National University of Singapore
+:::
+
+::: {.keynote-cover-date}
+{{< meta presentation-date >}}, Singapore
+:::
+
+:::: {.keynote-access-panel}
+::: {.keynote-access-card .slides-access}
+**Slides**
+
+[![](assets/qr/keynote-access-colour.svg){width=210 fig-alt="QR code for keynote slides; orange finder corners and NUS-blue data modules"}](https://soc-n.us/knmnyn-sigir-ap-keynote)
+
+[soc-n.us/knmnyn-sigir-ap-keynote](https://soc-n.us/knmnyn-sigir-ap-keynote)
+:::
+::: {.keynote-access-card .poll-access}
+**Participate**
+
+[![](assets/qr/polleverywhere-knmnyn.png){width=210 fig-alt="QR code to join Poll Everywhere at pollev.com/knmnyn"}](https://pollev.com/knmnyn)
+
+[pollev.com/knmnyn](https://pollev.com/knmnyn)
+:::
+::::
+
+::: {.keynote-cover-video}
+Video recording forthcoming:\
+[soc-n.us/knmnyn-sigir-ap-keynote-video](https://soc-n.us/knmnyn-sigir-ap-keynote-video)
+:::

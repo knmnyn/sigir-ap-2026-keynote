@@ -1,0 +1,101 @@
+<script>
+// Circular Start/Pause/Resume interaction adapted from CP4285's cp-timer.html.
+// Markdown declares the timer; this shared helper creates its interactive UI.
+(() => {
+  const format = seconds => `${String(Math.floor(seconds / 60)).padStart(2, "0")}:${String(seconds % 60).padStart(2, "0")}`;
+  const svgElement = (name, attributes) => {
+    const element = document.createElementNS("http://www.w3.org/2000/svg", name);
+    for (const [key, value] of Object.entries(attributes)) element.setAttribute(key, value);
+    return element;
+  };
+
+  function setup() {
+    document.querySelectorAll(".countdown-timer[data-seconds]").forEach(host => {
+      if (host.dataset.bound) return;
+      const duration = Number(host.dataset.seconds);
+      if (!Number.isFinite(duration) || duration <= 0) return;
+      host.dataset.bound = "true";
+      const slide = host.closest("section");
+      const reveal = slide.querySelector(".countdown-reveal");
+      const circumference = 2 * Math.PI * 75;
+      const svg = svgElement("svg", {viewBox: "0 0 180 180", role: "img", "aria-label": `${duration}-second countdown`});
+      const track = svgElement("circle", {cx: 90, cy: 90, r: 75, class: "countdown-track"});
+      const ring = svgElement("circle", {cx: 90, cy: 90, r: 75, class: "countdown-ring", "stroke-dasharray": circumference, transform: "rotate(-90 90 90)"});
+      const text = svgElement("text", {x: 90, y: 101, "text-anchor": "middle", class: "countdown-value"});
+      svg.append(track, ring, text);
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "countdown-button";
+      const status = document.createElement("span");
+      status.className = "countdown-status";
+      status.setAttribute("role", "timer");
+      status.setAttribute("aria-live", "off");
+      host.replaceChildren(svg, button, status);
+      let remaining = duration, deadline = 0, interval = null, state = "idle", audio;
+
+      function paint() {
+        text.textContent = format(remaining);
+        status.textContent = state === "complete" ? "Time’s up" : format(remaining);
+        ring.setAttribute("stroke-dashoffset", circumference * (1 - remaining / duration));
+        host.dataset.state = state;
+        button.textContent = {idle: "Start timer", running: "Pause", paused: "Resume", complete: "Restart timer"}[state];
+        if (reveal) reveal.hidden = state !== "complete";
+      }
+
+      function pause() {
+        if (state !== "running") return;
+        remaining = Math.max(0, Math.ceil((deadline - performance.now()) / 1000));
+        clearInterval(interval);
+        state = remaining ? "paused" : "complete";
+        paint();
+      }
+
+      function chime() {
+        if (!audio || audio.state !== "running") return;
+        const tone = audio.createOscillator(), gain = audio.createGain(), now = audio.currentTime;
+        tone.frequency.value = 880;
+        gain.gain.setValueAtTime(0.06, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.4);
+        tone.connect(gain);
+        gain.connect(audio.destination);
+        tone.start(now);
+        tone.stop(now + 0.4);
+        tone.onended = () => { tone.disconnect(); gain.disconnect(); };
+      }
+
+      button.addEventListener("click", event => {
+        event.stopPropagation();
+        if (state === "running") return pause();
+        if (state === "complete") remaining = duration;
+        const Audio = window.AudioContext || window.webkitAudioContext;
+        if (Audio) {
+          audio ||= new Audio();
+          audio.resume().catch(() => {});
+        }
+        state = "running";
+        deadline = performance.now() + remaining * 1000;
+        paint();
+        interval = setInterval(() => {
+          remaining = Math.max(0, Math.ceil((deadline - performance.now()) / 1000));
+          if (!remaining) {
+            clearInterval(interval);
+            state = "complete";
+            chime();
+          }
+          paint();
+        }, 100);
+      });
+      Reveal.on("slidechanged", event => { if (event.previousSlide === slide) pause(); });
+      paint();
+    });
+  }
+
+  function init() {
+    if (!window.Reveal) return;
+    Reveal.on("ready", setup);
+    if (Reveal.isReady()) setup();
+  }
+  if (document.readyState === "complete") init();
+  else window.addEventListener("load", init, {once: true});
+})();
+</script>

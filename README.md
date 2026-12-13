@@ -50,6 +50,16 @@ GitHub Actions starts from committed source, so the Git-ignored `local/` directo
 
 References: [Quarto on GitHub Pages](https://quarto.org/docs/publishing/github-pages.html), [GitHub Pages custom workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
 
+## Live ranking and timer
+
+The protected-interests exercise has three slides: the ranking prompt, live audience results with a 30-second circular timer, and Figure 5 from the report. The results iframe uses Poll Everywhere's public chart URL and needs internet; an “Open live results” link provides a fallback.
+
+Click **Start timer** on the results slide. The control supports Pause/Resume and pauses automatically on slide exit. At zero, a short chime sounds when browser audio is available and **Reveal figure** appears. Click it to advance; the timer never advances the slide automatically. **Restart timer** starts another 30 seconds.
+
+Activate/unlock the activity in Poll Everywhere before collecting responses and lock it when voting ends. The local timer does not change poll state. Presenter links and the runbook stay in `local/notes/protected-interests-ranking.md`.
+
+The timer interaction follows the local CP4285 `cp-timer.html` pattern, adapted to SOCUG Light. Declare a timer with a Markdown `.countdown-timer` div and `data-seconds`; `includes/activity-timer.html` supplies the ring and controls.
+
 ## Annotation controls
 
 | Key | Action |
@@ -123,6 +133,16 @@ The uncounted **AI Image Generation Prompts** appendix slide is a shared registr
 
 Keep supplied prompts verbatim under `assets/prompts/` when intended for publication. Point each image caption at `data-bg-caption-link="#/ai-image-generation-prompts"`. The shared `.background-caption` class is the image-credit style for both foreground and background images. Foreground-image slides use the same caption attributes without adding `.muted-background`.
 
+## Compact research citations
+
+Use a Markdown `.source-citation` block for a linked research citation at bottom left. It shares the image-credit panel styling, while image credits remain at bottom right. Use only the lead author plus `et al.`, year, abbreviated title in quotation marks, and abbreviated venue in italics. Keep full bibliographic details in References when needed.
+
+```markdown
+::: {.source-citation}
+[Bakshy et al. (2015). “Exposure to diverse news.” *Science*.](https://gregoryeady.com/SocialMediaDataCourse/assets/readings/Echo_Chambers/Bakshy,%20Eytan%20et%20al.%20-%202015%20-%20Exposure%20to%20Ideologically%20Diverse%20News%20and%20Opinion%20on%20Facebook.pdf#page=2)
+:::
+```
+
 ## Design references
 
 SOCUG Light supplies the white `#FFFFFF` background, navy `#153A75` text, Century Gothic typography, orange `#DD7921` accent, and NUS Computing branding. `assets/nus-computing-transparent.png` is the unmodified transparent colour logo from the NUS School of Computing template, with its proportions preserved. The header scales within a fitted 16:9 frame (14px at 1600×900). It has three regions: section name and slide-progress circles at left; SIGIR AP – Singapore (14 Dec 2026) centred; and the dynamic slide counter at right. Equal-width outer columns keep the merged event label centred on the slide. The breadcrumb shows only the Markdown section (`#`) name; slide (`##`) titles appear in circle tooltips, and section links are clickable. Circle diameter is 0.571429em of the header font (8px at 1600×900), scaling with the display. Slide circles show completed slides filled grey, the current slide filled white with a slate border, and upcoming slides open; circles link to slides in the current section. The breadcrumb group is left-aligned, with a fixed proportional section-name slot so the circles keep the same starting position across sections. Hidden and uncounted slides are excluded. The section-name slot is 8% of the frame width, and the logo is 15% wide on a separate row below the header. Century Gothic falls back to Arial or Helvetica when unavailable.
@@ -145,3 +165,9 @@ The following directories exist **only in the local checkout** and are excluded 
 Suggested note files are `local/notes/outline.md`, `bibliography-review.md`, `conference-style.md`, and `HANDOFF.md`. Share the complete local directory directly with Manus if those notes are needed; a public Git clone will not include them.
 
 Public presentation source, theme, branding assets, and this README stay outside `local/`. Do not force-add files from `local/`, copy working notes into public files, or place private content in public slide speaker notes. Keep a separate local backup if needed. Restoring drawings through `chalkboard.src` includes them in the rendered deck, so enable that only when those drawings are intended for the presentation.
+
+## Current working deck and Manus handover
+
+The complete current keynote is `index-test.qmd`; render it with `quarto render index-test.qmd` and open `http://127.0.0.1:8767/index-test.html` while the local server is running. It contains the revised cover, three-option ranking exercises, live results and timers, and the platform-governance comparison. The current local `index.qmd` is an incomplete working copy and must not replace the complete deck.
+
+Manus owns completion of the iGyro contributor credits and integration with the complete deck. Preserve the latest body slides and new Poll Everywhere links when reconciling the canonical entry point. Keep GitHub Pages targeting `title-slide.qmd` until the full deck is ready. The detailed handover and validation records are in the Git-ignored `local/notes/HANDOFF.md` on this shared local checkout; they are absent from a public clone.
