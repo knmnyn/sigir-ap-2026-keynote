@@ -1,9 +1,18 @@
 ---
-title: "Fact Checking is Dead — Long Live Fact Checking"
+pagetitle: "Fact Checking is Dead — Long Live Fact Checking"
+# The editable cover below replaces Pandoc’s automatic title block.
+title: ""
 subtitle: "SIGIR-AP 2026 Keynote"
 author: "Min-Yen Kan (knmnyn)"
 institute: "National University of Singapore"
+format:
+  revealjs:
+    theme: [default, styles/socug-light.scss, styles/keynote-cover.scss, styles/platform-regulation.scss, styles/igyro-credits.scss]
 ---
+
+## Fact Checking is Dead —<br>Long Live Fact Checking {#title-slide .sample-cover .keynote-cover}
+
+{{< include includes/keynote-cover.qmd >}}
 
 ## ⚠️ This is a Participatory Keynote
 
@@ -24,18 +33,46 @@ Thanks!
 :::
 ::::
 
+::: {.notes}
+
+[Open opening-poll controls](https://www.polleverywhere.com/multiple_choice_polls/F7ZgC2ECtqvX9blXtnJXn){target="_blank" rel="noopener"}
+
+On your laptop, log in to Poll Everywhere and click **Activate**. If locked, unlock responses before inviting the audience to submit. Keep the controls tab open.
+
+:::
+
+## Before sharing a surprising claim, which check would you do first? {#before-sharing .poll-full-slide background-iframe="https://embed.polleverywhere.com/multiple_choice_polls/mvRb74xuILRbqGM6zqWOH?controls=none&short_poll=true" background-interactive="true"}
+
+::: {.notes}
+
+[Open opening-poll controls](https://www.polleverywhere.com/multiple_choice_polls/F7ZgC2ECtqvX9blXtnJXn){target="_blank" rel="noopener"}
+
+[Open live opening poll in a separate window](https://embed.polleverywhere.com/multiple_choice_polls/mvRb74xuILRbqGM6zqWOH?controls=none&short_poll=true){target="_blank" rel="noopener"}
+
+If the external frame cannot connect, use the live-poll link above on the projector window. Use the deck navigation controls to advance if the embedded page has keyboard focus.
+
+Click **Activate** and unlock responses if needed. The projected iframe displays results; advancing this deck does not activate the poll. Participants stay at pollev.com/knmnyn. Their after-response message includes the recording notice and slide/video links.
+
+When finished, lock responses in Poll Everywhere, briefly discuss the audience choices, then advance to The Information Gyroscope. Return focus to speaker view to advance the deck.
+
+:::
+
 ## The Information Gyroscope {#igyro .muted-background background-image="assets/gyroscope-storm-bridge.png" data-ken-burns="out" data-kb-duration="30" data-kb-scale="1.10" data-kb-origin="35% 50%" data-bg-caption="Framework: iGyro Website" data-bg-caption-href="https://ctic.nus.edu.sg/igyro/" data-bg-caption-alpha="0.85"}
 
 :::: {.columns .igyro-layout}
 ::: {.column width="57%"}
 
-**Consumer behaviour connects the information ecosystem.**
+_Three interconnected spheres of research_
 
-- **Creation:** how misleading content is produced.
-- **Dissemination:** how information spreads through networks.
-- **Consumption:** how people interpret and respond to information.
+**1. Consumer behaviour** studies our use of the info ecosystem.
 
-**Regulation and policy** shape the wider system.
+**2. Technology** creates the AI mediation:
+
+- **Creation:** how (misleading) content is produced.
+- **Dissemination:** how information spreads.
+- **Consumption:** how people interpret & respond.
+
+**3. Regulation and policy** shape the wider system.
 
 :::
 ::: {.column width="38%" .igyro-diagram}
@@ -49,7 +86,7 @@ Thanks!
 
 It's about verifying claims.
 
-Supported, Unsupported, Not Enough Information 
+Supported, Unsupported, Not Enough Information
 
 So why is Fact Checking dead?
 
@@ -63,7 +100,7 @@ So why is Fact Checking dead?
 
 And all for the want of a horseshoe nail.
 
-## For Want of a Good RAG {#for-want-of-a-rag data-bg-caption="Image: Nano Banana 3" data-bg-caption-link="#/ai-image-generation-prompts" data-bg-caption-alpha="0.85"}
+## For Want of a Good RAG {#for-want-of-a-rag}
 
 :::: {.columns}
 ::: {.column width="33%" .foreground-portrait}
@@ -71,28 +108,66 @@ And all for the want of a horseshoe nail.
 ![](assets/prompts/for-want-of-a-rag-banana-3.jpg){width=375 fig-alt="A blacksmith holding a clean rag beside an anvil and a barrel of rags branded WWW"}
 
 :::
-::: {.column width="62%"}
+::: {.column width="62%" .rag-details}
 
-* Facts retrieved within $n$ documents 
+* Facts retrieved within $n$ documents
 * They must be reranked within $k$
 * They must be presented within a generated summary
-* The user must consider the evidence 
-* The user must be convinced 
-* The user must act 
+* They may be recommended or exposed to the information
+* The user must consider the evidence and be convinced
+* The user must act
 
-Where a user can be human or alien
+::: {.rag-evidence}
+
+![](assets/bakshy-2015-exposure-stages.png){fig-alt="Figure 3A: potential content from a network is filtered into exposed content and then selected content. Cross-cutting proportions in this schematic are one third, one half and zero of one; these are illustrative, not study estimates."}
+
+:::
 
 :::
 ::::
 
-## AI Chasm of Death
+::: {.source-citation}
+[Bakshy et al. (2015). “Exposure to diverse news.” *Science*.](https://gregoryeady.com/SocialMediaDataCourse/assets/readings/Echo_Chambers/Bakshy,%20Eytan%20et%20al.%20-%202015%20-%20Exposure%20to%20Ideologically%20Diverse%20News%20and%20Opinion%20on%20Facebook.pdf#page=2)
+:::
 
-Going to the right, getting more expert
-Gap is growing wider, the chasm harder to cross
+::: {.background-caption}
+Image: Nano Banana 3 · [prompt](#ai-image-generation-prompts)
+:::
 
-Commoditisation of the middle - Illusion of competency
+## AI Chasm of Death {#ai-chasm-of-death .ai-chasm-slide data-bg-caption="Image: Ben Leong (2025)" data-bg-caption-href="https://benlwl.medium.com/beware-the-ai-chasm-of-death-e7a8083c409d"}
+
+:::: {.columns}
+::: {.column width="52%"}
+
+Going to the right, Encompassing more expertise
+
+Chasm is growing wider, it's harder to cross
+
+Commoditisation of the middle – Illusion of competency
 
 **Dunning-Kruger**: Playing to people with low competence in a task may overestimate their ability, partly because they lack the skills needed to recognise their mistakes.
+
+Overheard: _"Why didn't I do well on the midterm?  I understand the code?"_
+
+Or: _Writing a novel is very different than reading one_
+
+:::
+::: {.column width="44%"}
+
+[![](assets/ben-leong-ai-chasm-of-death.png){width=650 fig-alt="Ben Leong’s conceptual AI Chasm of Death diagram: a curve of people by skill, with a ChatGPT band near the drop between beginners and experts."}](https://benlwl.medium.com/beware-the-ai-chasm-of-death-e7a8083c409d){target="_blank" rel="noopener"}
+
+:::
+::::
+
+## Too Long; Didn't Listen
+
+Checking truthfulness is dead.
+
+The chasm is widening because people use agents.
+
+Human bandwidth is limited; AI is not.
+
+We need holistic systems that inculcate skeptic friction.
 
 ## { .no-master .bsod background-color="#0000FF" }
 
@@ -117,7 +192,173 @@ Press any key to continue \_
 
 ::::
 
-# Outline 1 
+# iGyro: Done and Dusted
+
+## What do misinformation laws protect? {#protected-interests-predict .protected-interests-poll data-bg-caption="Report cover: Abbas et al. (2026)" data-bg-caption-href="https://ctic.nus.edu.sg/igyro/Beyond-Falsehoods-2026-Report.pdf"}
+
+Rank these categories from **most to fewest laws adopted worldwide (1995–2025)**.
+
+:::: {.columns}
+::: {.column width="43%"}
+
+- Elections
+- Minors
+- National security/terrorism
+
+:::
+::: {.column width="25%" .participation-qr}
+
+[![pollev.com/knmnyn](assets/qr/polleverywhere-knmnyn.png){width=250 fig-alt="Scan to rank the three categories at pollev.com/knmnyn"}](https://pollev.com/knmnyn)
+
+Rank all three, then **Submit**.
+
+:::
+::: {.column width="27%" .report-cover}
+
+[![](assets/beyond-falsehoods-2026-cover.png){height=440 fig-alt="Cover of Beyond Falsehoods 2026: Global Trends in the Regulation of Misinformation and Disinformation"}](https://ctic.nus.edu.sg/igyro/Beyond-Falsehoods-2026-Report.pdf){target="_blank"}
+
+:::
+::::
+
+::: {.notes}
+
+[Open ranking controls](https://www.polleverywhere.com/ranking_polls/2Jt2zgwKxPlHm1rFwtr25){target="_blank" rel="noopener"}
+
+De/activate link: https://www.polleverywhere.com/ranking_polls/2Jt2zgwKxPlHm1rFwtr25
+
+Click **Activate** and **unlock responses** on your laptop. This switches pollev.com/knmnyn to the ranking question. Ask participants to rank all three categories and submit, then advance to the live-results slide. Return focus to speaker view to advance the deck.
+
+:::
+
+## Your predictions {#protected-interests-responses .poll-response-slide}
+
+:::: {.columns}
+::: {.column width="72%"}
+
+<iframe class="poll-results" title="Live audience ranking of protected interests" data-src="https://embed.polleverywhere.com/ranking_polls/ETOI2zqz4o09CBDtgfHCF?controls=none&amp;short_poll=true" allowfullscreen></iframe>
+
+[Open live results](https://embed.polleverywhere.com/ranking_polls/ETOI2zqz4o09CBDtgfHCF?controls=none&short_poll=true){target="_blank"}
+
+:::
+::: {.column width="24%" .poll-timer-column}
+
+::: {.countdown-timer data-seconds="30"}
+[00:30]{.countdown-value}
+:::
+
+::: {.countdown-reveal hidden="true"}
+Time’s up.
+
+[Reveal figure](#protected-interests-reveal){.timer-reveal-link}
+:::
+
+:::
+::::
+
+::: {.notes}
+
+[Open ranking controls](https://www.polleverywhere.com/ranking_polls/2Jt2zgwKxPlHm1rFwtr25){target="_blank" rel="noopener"}
+
+Keep this ranking activity active and unlocked while collecting responses. Click **Start timer** on the projected deck to start the 30-second countdown; the timer does not activate or lock the poll.
+
+At zero, **lock responses in Poll Everywhere**, then return to the deck and click **Reveal figure**. The embedded chart aggregates audience ranking points, not numbers of laws.
+
+:::
+
+## National security leads the coded coverage {#protected-interests-reveal .protected-interests-reveal data-bg-caption="Figure 5" data-bg-caption-href="https://ctic.nus.edu.sg/igyro/Beyond-Falsehoods-2026-Report.pdf#page=18"}
+
+:::: {.columns}
+::: {.column width="74%"}
+
+![](assets/beyond-falsehoods-2026-protected-interests.png){height=590 fig-alt="Figure 5: cumulative coverage of seven coded categories from 1995 to 2025. National security/terrorism ends highest, followed by minors. Public health and disinformation are close, followed by elections, foreign intelligence and misinformation."}
+
+:::
+::: {.column width="22%"}
+
+_N.B._: Categories overlap.
+
+:::
+::::
+
+::: {.source-citation}
+[[1]](#main-references) [Abbas et al. (2026). “Beyond Falsehoods 2026.” *CTIC report*, p. 17, Fig. 5.](https://ctic.nus.edu.sg/igyro/Beyond-Falsehoods-2026-Report.pdf#page=18)
+:::
+
+::: {.notes}
+
+[Open ranking controls](https://www.polleverywhere.com/ranking_polls/2Jt2zgwKxPlHm1rFwtr25){target="_blank" rel="noopener"}
+
+Keep responses locked during the reveal. Deactivate the ranking activity after the discussion; preserve the audience responses.
+
+:::
+
+## Whom do misinformation laws target? {#targets-predict .protected-interests-poll}
+
+Rank these actors from **most to fewest laws adopted worldwide (1995–2025)** targeting them.
+
+:::: {.columns}
+::: {.column width="65%"}
+
+- Creators
+- Platforms
+- Sharers
+
+:::
+::: {.column width="30%" .participation-qr}
+
+[![pollev.com/knmnyn](assets/qr/polleverywhere-knmnyn.png){width=280 fig-alt="Scan to rank three actors at pollev.com/knmnyn"}](https://pollev.com/knmnyn)
+
+Rank all three, then **Submit**.
+
+:::
+::::
+
+::: {.notes}
+
+[Open target-ranking controls](https://www.polleverywhere.com/ranking_polls/jn8yLLnOjcsRzMOVdrhra){target="_blank" rel="noopener"}
+
+[Open audience ranking results](https://www.polleverywhere.com/ranking_polls/AvwFgSrEdfDqhXpMGE25O?preview=true&controls=none){target="_blank" rel="noopener"}
+
+Activate this activity and unlock responses on your laptop. Participants stay at pollev.com/knmnyn, reorder all three actors and submit. Poll Everywhere randomizes the initial participant order; the chart aggregates ranking points, not counts of laws. Advance to the live-results slide and start its 30-second timer. Lock responses in Poll Everywhere when time is up, then reveal the figure. Break Sharers down into knowing and innocent sharers during the discussion; the figure does not provide a combined Sharers total.
+
+:::
+
+## Your predictions: targeted actors {#targets-responses .poll-response-slide}
+
+:::: {.columns}
+::: {.column width="72%"}
+
+<iframe class="poll-results" title="Live audience ranking of actors targeted by misinformation laws" data-src="https://embed.polleverywhere.com/ranking_polls/AvwFgSrEdfDqhXpMGE25O?controls=none&amp;short_poll=true" allowfullscreen></iframe>
+
+[Open live results](https://embed.polleverywhere.com/ranking_polls/AvwFgSrEdfDqhXpMGE25O?controls=none&short_poll=true){target="_blank"}
+
+:::
+::: {.column width="24%" .poll-timer-column}
+
+::: {.countdown-timer data-seconds="30"}
+[00:30]{.countdown-value}
+:::
+
+::: {.countdown-reveal hidden="true"}
+Time’s up.
+
+[Reveal figure](#targets-reveal){.timer-reveal-link}
+:::
+
+:::
+::::
+
+::: {.notes}
+
+[Open target-ranking controls](https://www.polleverywhere.com/ranking_polls/jn8yLLnOjcsRzMOVdrhra){target="_blank" rel="noopener"}
+
+Keep this ranking activity active and unlocked while collecting responses. Click **Start timer** on the projected deck to start the 30-second countdown; the timer does not activate or lock the poll.
+
+At zero, **lock responses in Poll Everywhere**, then return to the deck and click **Reveal figure**. The embedded chart aggregates audience ranking points, not numbers of laws.
+
+:::
+
+{{< include includes/platform-regulation.qmd >}}
 
 ## TL;DR: It's complicated
 
@@ -147,29 +388,31 @@ Humans have to match AI as well as vice versa
 
 ## References, 1 {#main-references .smaller .references-slide visibility=uncounted}
 
-1. Abbas, F., Chesterman, S., & Putra, E. N. (2026). *Beyond falsehoods 2026: Global trends in the regulation of misinformation and disinformation* [Technical report]. Centre for Trusted Internet and Community, National University of Singapore. [https://ctic.nus.edu.sg/igyro/Beyond-Falsehoods-2026-Report.pdf](https://ctic.nus.edu.sg/igyro/Beyond-Falsehoods-2026-Report.pdf)
+1. \[[iGyro]{.igyro-tag}\] Abbas, F., Chesterman, S., & Putra, E. N. (2026). *Beyond falsehoods 2026: Global trends in the regulation of misinformation and disinformation* [Technical report]. Centre for Trusted Internet and Community, National University of Singapore. [https://ctic.nus.edu.sg/igyro/Beyond-Falsehoods-2026-Report.pdf](https://ctic.nus.edu.sg/igyro/Beyond-Falsehoods-2026-Report.pdf)
 
-2. Abbas, F., Chesterman, S., & Taeihagh, A. (2026). Building trust in the generative AI era: A systematic review of global regulatory frameworks to combat the risks of mis-, dis-, and mal-information. *AI & Society, 41*, 3913–3950. [https://doi.org/10.1007/s00146-025-02698-9](https://doi.org/10.1007/s00146-025-02698-9)
+2. \[[iGyro]{.igyro-tag}\] Abbas, F., Chesterman, S., & Taeihagh, A. (2026). Building trust in the generative AI era: A systematic review of global regulatory frameworks to combat the risks of mis-, dis-, and mal-information. *AI & Society, 41*, 3913–3950. [https://doi.org/10.1007/s00146-025-02698-9](https://doi.org/10.1007/s00146-025-02698-9)
 
-3. Huang, Y., Zhang, S., Lakshmanan, L. V. S., Lin, W., Xiao, X., & Tang, B. (2024). Efficient and effective algorithms for a family of influence maximization problems with a matroid constraint. *Proceedings of the VLDB Endowment, 18*(2), 117–129. [https://doi.org/10.14778/3705829.3705833](https://doi.org/10.14778/3705829.3705833)
+3. \[[iGyro]{.igyro-tag}\] Huang, Y., Zhang, S., Lakshmanan, L. V. S., Lin, W., Xiao, X., & Tang, B. (2024). Efficient and effective algorithms for a family of influence maximization problems with a matroid constraint. *Proceedings of the VLDB Endowment, 18*(2), 117–129. [https://doi.org/10.14778/3705829.3705833](https://doi.org/10.14778/3705829.3705833)
 
-4. Jaidka, K., Chen, T., Chesterman, S., Hsu, W., Kan, M.-Y., Kankanhalli, M., Lee, M. L., Seres, G., Sim, T., Taeihagh, A., Tung, A., Xiao, X., & Yue, A. (2025). Misinformation, disinformation, and generative AI: Implications for perception and policy. *Digital Government: Research and Practice, 6*(1), Article 11. [https://doi.org/10.1145/3689372](https://doi.org/10.1145/3689372)
+4. \[[iGyro]{.igyro-tag}\] Jaidka, K., Chen, T., Chesterman, S., Hsu, W., Kan, M.-Y., Kankanhalli, M., Lee, M. L., Seres, G., Sim, T., Taeihagh, A., Tung, A., Xiao, X., & Yue, A. (2025). Misinformation, disinformation, and generative AI: Implications for perception and policy. *Digital Government: Research and Practice, 6*(1), Article 11. [https://doi.org/10.1145/3689372](https://doi.org/10.1145/3689372)
 
 ## References, 2 {#main-references-2 .smaller .references-slide visibility=uncounted}
 
-5. Jaidka, K., Mujtahid, I. B. I., Qi, P., Aneja, H., Mukerjee, S., Hsu, W., Lee, M. L., & Chen, T. (2026). *Chatbot engagement does not always beget metalearning: Evidence from three countries* [Preprint]. arXiv. [https://doi.org/10.48550/arXiv.2609.32739](https://doi.org/10.48550/arXiv.2609.32739)
+5. \[[iGyro]{.igyro-tag}\] Jaidka, K., Mujtahid, I. B. I., Qi, P., Aneja, H., Mukerjee, S., Hsu, W., Lee, M. L., & Chen, T. (2026). *Chatbot engagement does not always beget metalearning: Evidence from three countries* [Preprint]. arXiv. [https://doi.org/10.48550/arXiv.2609.32739](https://doi.org/10.48550/arXiv.2609.32739)
 
-6. Koch, I., Lim, N., & Salazar, D. F. (n.d.). *Consumer trust signals in credence goods markets: A field experimental study* [Unpublished working paper]. [https://sites.google.com/view/diegosalazar55/home/research](https://sites.google.com/view/diegosalazar55/home/research)
+6. \[[iGyro]{.igyro-tag}\] Koch, I., Lim, N., & Salazar, D. F. (n.d.). *Consumer trust signals in credence goods markets: A field experimental study* [Unpublished working paper]. [https://sites.google.com/view/diegosalazar55/home/research](https://sites.google.com/view/diegosalazar55/home/research)
 
-7. Shen, Z., Fan, S., Xu, D., Sim, T., & Kankanhalli, M. (2026). Modeling human responses to multimodal AI content. *Computer, 59*(7), 34–44. [https://doi.org/10.1109/MC.2026.3683417](https://doi.org/10.1109/MC.2026.3683417)
+7. \[[iGyro]{.igyro-tag}\] Shen, Z., Fan, S., Xu, D., Sim, T., & Kankanhalli, M. (2026). Modeling human responses to multimodal AI content. *Computer, 59*(7), 34–44. [https://doi.org/10.1109/MC.2026.3683417](https://doi.org/10.1109/MC.2026.3683417)
 
-8. Tan, L., Li, S., Kankanhalli, M., & Tan, R. T. (2026). Aggregating diverse cue experts for AI-generated image detection. *Proceedings of the AAAI Conference on Artificial Intelligence, 40*(11), 9314–9322. [https://doi.org/10.1609/aaai.v40i11.37890](https://doi.org/10.1609/aaai.v40i11.37890)
+8. \[[iGyro]{.igyro-tag}\] Tan, L., Li, S., Kankanhalli, M., & Tan, R. T. (2026). Aggregating diverse cue experts for AI-generated image detection. *Proceedings of the AAAI Conference on Artificial Intelligence, 40*(11), 9314–9322. [https://doi.org/10.1609/aaai.v40i11.37890](https://doi.org/10.1609/aaai.v40i11.37890)
 
 ## References, 3 {#main-references-3 .smaller .references-slide visibility=uncounted}
 
-9. Wang, T., Cheng, H., Liu, M.-H., & Kankanhalli, M. (2025). FractalForensics: Proactive deepfake detection and localization via fractal watermarks. In *Proceedings of the 33rd ACM International Conference on Multimedia* (pp. 7210–7219). Association for Computing Machinery. [https://doi.org/10.1145/3746027.3754544](https://doi.org/10.1145/3746027.3754544)
+9. \[[iGyro]{.igyro-tag}\] Wang, T., Cheng, H., Liu, M.-H., & Kankanhalli, M. (2025). FractalForensics: Proactive deepfake detection and localization via fractal watermarks. In *Proceedings of the 33rd ACM International Conference on Multimedia* (pp. 7210–7219). Association for Computing Machinery. [https://doi.org/10.1145/3746027.3754544](https://doi.org/10.1145/3746027.3754544)
 
-10. Yue, A., Yu, J., & Loh, R. S. M. (2026). Governing for digital resilience: Rethinking inclusion for WSIS+20 and beyond. *Policy & Internet, 18*(4), Article e70067. [https://doi.org/10.1002/poi3.70067](https://doi.org/10.1002/poi3.70067)
+10. \[[iGyro]{.igyro-tag}\] Yue, A., Yu, J., & Loh, R. S. M. (2026). Governing for digital resilience: Rethinking inclusion for WSIS+20 and beyond. *Policy & Internet, 18*(4), Article e70067. [https://doi.org/10.1002/poi3.70067](https://doi.org/10.1002/poi3.70067)
+
+11. Bakshy, E., Messing, S., & Adamic, L. A. (2015). Exposure to ideologically diverse news and opinion on Facebook. *Science, 348*(6239), 1130–1132. [https://doi.org/10.1126/science.aaa1160](https://doi.org/10.1126/science.aaa1160)
 
 # Appendix {visibility=uncounted}
 
@@ -180,3 +423,13 @@ Humans have to match AI as well as vice versa
 | [The Information Gyroscope](#igyro) | Nano Banana 3 | [View prompt](assets/prompts/igyro-nano-banana-3.txt) |
 | [For Want of a Nail](#for-want-of-a-nail) | Nano Banana 3 | [View prompt](assets/prompts/for-want-of-a-nail-banana-3.txt) |
 | [For Want of a Good RAG](#for-want-of-a-rag) | Nano Banana 3 | [View prompt](assets/prompts/for-want-of-a-rag-banana-3.txt) |
+
+## iGyro contributors {#igyro-credits .credits-slide visibility=uncounted data-bg-caption="Portraits: author profiles and iGyro project"}
+
+```{=html}
+{{< include includes/igyro-credits.html >}}
+```
+
+::: {.background-caption}
+Portraits: author profiles and iGyro project
+:::

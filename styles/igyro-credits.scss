@@ -1,0 +1,76 @@
+/*-- scss:rules --*/
+
+// Final contributor credits: square source portraits, displayed as circles.
+// Scoped to this slide so the shared master and bibliography remain unchanged.
+.reveal .slides section.credits-slide {
+  --credits-portrait-size: calc(var(--slide-height) * 0.084444444);
+
+  h2 {
+    margin-bottom: 0.18em;
+  }
+
+  .credits-group-title {
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0.25em 0 0.35em;
+  }
+
+  .credits-group-title.coauthors {
+    margin-top: 0.5em;
+  }
+
+  .credits-grid {
+    display: grid;
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+    column-gap: 0.3em;
+    row-gap: 0.10em;
+  }
+
+  .contributor,
+  .contributor p {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+  }
+
+  .contributor img {
+    display: block;
+    width: var(--credits-portrait-size);
+    height: var(--credits-portrait-size);
+    max-width: none;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 0 auto 0.1em;
+  }
+
+  .contributor .surname {
+    display: block;
+    font-size: 22px;
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+
+  .contributor a {
+    text-decoration: none;
+  }
+
+  .contributor a:focus-visible {
+    outline: 2px solid #DD7921;
+    outline-offset: 3px;
+  }
+
+  .portrait-unavailable {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--credits-portrait-size);
+    height: var(--credits-portrait-size);
+    border: 1px solid #758397;
+    border-radius: 50%;
+    color: #153A75;
+    font-size: 12px;
+    line-height: 1.2;
+    margin: 0 auto 0.1em;
+  }
+}

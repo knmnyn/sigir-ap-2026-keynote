@@ -11,7 +11,7 @@ A 45-minute interactive keynote, authored in Quarto Reveal.js with SOCUG Light s
 - `title-slide.qmd`: the separately requested sample cover, rendered with `quarto render title-slide.qmd`.
 - `cover-styles.qmd`: three requested alternatives: Quiet corner, Reading rail, and Resource footer. Render with `quarto render cover-styles.qmd`.
 - `includes/cover-details.qmd`: shared author, date, keynote QR and resource links for all cover options.
-- `index.qmd`: reserved presentation entry point, containing metadata and authoring comments only.
+- `index.qmd`: canonical keynote source, including the explicitly requested body-slide edits and final iGyro contributor credits.
 - `_quarto.yml`: Reveal.js settings, 1600 × 900 canvas, and chalkboard configuration.
 - `styles/socug-light.scss`: shared presentation theme.
 - `local/annotations/`: optional saved chalkboard drawing files.
@@ -168,6 +168,8 @@ Public presentation source, theme, branding assets, and this README stay outside
 
 ## Current working deck and Manus handover
 
-The complete current keynote is `index-test.qmd`; render it with `quarto render index-test.qmd` and open `http://127.0.0.1:8767/index-test.html` while the local server is running. It contains the revised cover, three-option ranking exercises, live results and timers, and the platform-governance comparison. The current local `index.qmd` is an incomplete working copy and must not replace the complete deck.
+The canonical keynote is now `index.qmd`; render it with `quarto render index.qmd` and serve the complete `_site/` directory. Open `index.html#/igyro-credits` for the final credits. The user explicitly approved integration after the OpenAI handover. The completed body from `index-test.qmd` was preserved, including the revised cover, three-option ranking exercises, live results and timers, and platform-governance comparison. `index-test.qmd` remains the pre-integration handover snapshot, not the canonical source for future edits.
 
-Manus owns completion of the iGyro contributor credits and integration with the complete deck. Preserve the latest body slides and new Poll Everywhere links when reconciling the canonical entry point. Keep GitHub Pages targeting `title-slide.qmd` until the full deck is ready. The detailed handover and validation records are in the Git-ignored `local/notes/HANDOFF.md` on this shared local checkout; they are absent from a public clone.
+The final uncounted credits slide uses `includes/igyro-credits.html` and scoped `styles/igyro-credits.scss`. It lists all 38 distinct authors from the ten iGyro-tagged references, with the 15 project PIs first. The 36 available portraits are square JPEGs displayed as circles; each portrait and surname caption share a profile link. Harshit Aneja and Zhiqi Shen retain explicit pending-portrait placeholders and fallback author-profile links. Identity and portrait-source records stay under Git-ignored `local/notes/igyro-credits/`; do not publish those working notes.
+
+Preserve the latest body slides and Poll Everywhere links in future edits. Keep GitHub Pages targeting `title-slide.qmd` until the full deck is ready. The detailed handover and validation records are in Git-ignored `local/notes/HANDOFF.md` on this shared local checkout; they are absent from a public clone.
