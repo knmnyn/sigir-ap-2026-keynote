@@ -2,7 +2,7 @@
 
 A 45-minute interactive keynote, authored in Quarto Reveal.js with SOCUG Light styling and chalkboard annotations.
 
-**Current phase: outline. Do not render or preview the main deck until the outline is agreed.** The supplied title is “Fact Checking is Dead — Long Live Fact Checking,” by Min-Yen Kan. The interaction plan is pending. The user has separately requested one sample cover in `title-slide.qmd`.
+**Current phase: working deck under active development.** “Fact Checking is Dead — Long Live Fact Checking,” by Min-Yen Kan, is authored in `index.qmd`. The user has explicitly authorized main-deck rendering and review. Some slides and the closing takeaway remain unfinished; GitHub Pages still publishes only the sample cover.
 
 ## Working files
 
@@ -20,11 +20,11 @@ A 45-minute interactive keynote, authored in Quarto Reveal.js with SOCUG Light s
 
 1. Agree the central question and what the audience should take away.
 2. Develop the outline and interaction plan, accounting for the full 45 minutes.
-3. Agree the outline before drafting slides or running any render or preview command.
+3. Follow outline-first planning for new material; the current deck has explicit authorization for drafting, rendering, and review.
 4. Author slides in `index.qmd`, with concise visible text and delivery cues and sources in `::: notes` blocks.
 5. Once authorized, render and inspect every slide, including each fragment state and annotation controls.
 
-After the outline is agreed, use Quarto 1.10.18 or a compatible newer version:
+For the authorized working deck, use Quarto 1.10.18 or a compatible newer version:
 
 ```sh
 quarto preview index.qmd
@@ -89,9 +89,7 @@ Both links currently resolve to this deck. The video alias opens its cover and c
 
 The corrected presentation date is **Monday, 14 December 2026, Singapore**. It is set in `_quarto.yml` and shown by the shared header and cover details.
 
-The default sample uses **Quiet corner**. The alternative review deck at `cover-styles.html` also shows **Reading rail** and **Resource footer**. These are cover proposals only; the main outline is still to be agreed.
-
-To select an alternative later, change `.cover-corner` on the heading in `title-slide.qmd` to `.cover-side` or `.cover-footer`. The shared cover content and QR stay the same.
+The current sample and main deck share `includes/keynote-cover.qmd` and `styles/keynote-cover.scss`, with slide and Poll Everywhere QR codes. The earlier **Quiet corner**, **Reading rail**, and **Resource footer** proposals remain separately available in `cover-styles.qmd`; they do not control the current cover.
 
 The master header and logo use relative coordinates inside a fitted 16:9 frame. Shared geometry and effect defaults are defined once in `styles/socug-light.scss`. The VGA font is loaded through `styles/fonts.css` so its URL is independent of Quarto’s generated theme path.
 
@@ -161,6 +159,7 @@ The following directories exist **only in the local checkout** and are excluded 
 | `local/references/` | Downloaded papers, extracted text, and source records |
 | `local/annotations/` | Saved chalkboard drawings and session backups |
 | `local/build/` | Temporary checks and local review scripts |
+| `local/poll-prototype/` | Local polling prototypes |
 
 Suggested note files are `local/notes/outline.md`, `bibliography-review.md`, `conference-style.md`, and `HANDOFF.md`. Share the complete local directory directly with Manus if those notes are needed; a public Git clone will not include them.
 
@@ -170,7 +169,7 @@ Public presentation source, theme, branding assets, and this README stay outside
 
 The canonical keynote is now `index.qmd`; render it with `quarto render index.qmd` and serve the complete `_site/` directory. Open `index.html#/igyro-credits` for the final credits. The user explicitly approved integration after the OpenAI handover. The deck includes the revised cover, three-option ranking exercises, live results and timers, and platform-governance comparison.
 
-The uncounted credits slide appears immediately before References. Its contributor content is authored directly in `index.qmd` using Markdown containers and linked portraits, with scoped styling in `styles/igyro-credits.scss`. It lists all 38 distinct authors from the ten iGyro-tagged references, with the 15 project PIs first. The 36 available portraits are square JPEGs displayed as circles; each portrait and surname caption share a profile link. Harshit Aneja and Zhiqi Shen retain explicit pending-portrait placeholders and fallback author-profile links. Identity and portrait-source records stay under Git-ignored `local/notes/igyro-credits/`; do not publish those working notes.
+The uncounted credits slide appears immediately before References. Its contributor content is authored directly in `index.qmd` using Markdown containers and linked portraits, with scoped styling in `styles/igyro-credits.scss`. The Manus-designed two-column conclusion lists 76 contributors, with 15 project PIs first and 61 coauthors. The right column displays 67 photographic portraits and nine shared navy unisex avatars where a portrait could not be verified. Names appear on hover or keyboard focus, and portraits link to profiles. The left column holds the closing takeaway placeholder, slides QR, and slides/video shortlinks. Additional scoped layout and interaction rules live in `styles/conclusion.scss` and `styles/igyro-credits-interactions.scss`. Identity and portrait-source records stay under Git-ignored `local/notes/igyro-credits/`; do not publish those working notes.
 
 Preserve the latest body slides and Poll Everywhere links in future edits. Keep GitHub Pages targeting `title-slide.qmd` until the full deck is ready. The detailed handover and validation records are in Git-ignored `local/notes/HANDOFF.md` on this shared local checkout; they are absent from a public clone.
 
@@ -181,3 +180,7 @@ Level 1 (`#`) section dividers display a vertical route map generated from the d
 Sections marked `{visibility=hidden}` are omitted from the route. Sections marked `{visibility=uncounted}` remain visible with dashed circles and connectors and do not affect the slide counter. This also applies to References and Appendix. The behaviour lives with the existing navigation helper; the original headings remain accessible and continue to supply section names to the header.
 
 To name the opening section without adding a divider, add `data-section-title="Introduction"` to the existing cover heading. Optionally set `data-section-start="this-is-a-participatory-keynote"` to make its route link open the first content slide. This labels the opening breadcrumbs and adds the section to all route maps while preserving the cover title and slide count.
+
+## Reflection reveals
+
+Use `.keybox .thinkbox .fragment` together for a reflection question that appears on a manual advance. The shared theme supplies the floating “🤔 To think about” label; do not repeat it in the question text. Reserve clearance above the box and below the body content.

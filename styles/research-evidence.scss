@@ -34,14 +34,23 @@
   .source-citation, .background-caption { font-size: 16px; }
 }
 
-.reveal .camellia-evidence {
+.reveal .research-slide .camellia-evidence {
   align-items: center;
-  table { font-size: 0.78em; }
-  .column > p { font-size: 0.85em; }
+  table { font-size: 0.64em; }
+  .column > p { font-size: 0.7em; }
+  img { height: 340px; }
 }
 
 .reveal .m3check-evidence {
   align-items: center;
+  ol { font-size: 0.88em; line-height: 1.25; }
+  li { margin-bottom: 0.35em; }
+  .column > p:not(:has(img)) { font-size: 0.88em; }
   .column > p:has(img) { margin: 0; }
   img { margin: 0 auto; }
+}
+
+.reveal .slides #multilingual-context .keybox.thinkbox,
+.reveal .slides #multistep-fact-checking .keybox.thinkbox {
+  margin-top: 1.5em;
 }

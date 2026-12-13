@@ -5,8 +5,10 @@ project:
     - index.qmd
     - title-slide.qmd
     - cover-styles.qmd
+    - "!local/**"
   resources:
     - assets/
+    - "!local/**"
 
 lang: en
 date: 2026-12-14

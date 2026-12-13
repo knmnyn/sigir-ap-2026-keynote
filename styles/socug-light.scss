@@ -627,6 +627,29 @@ body:has(.reveal section.poll-full-slide.present) {
   > p:last-child { margin-bottom: 0; }
 }
 
+// Add .thinkbox to .keybox for a floating reflection label.
+// Keeping the label above the border leaves the rounded corner unobscured.
+.reveal .slides .keybox.thinkbox {
+  position: relative;
+  overflow: visible;
+  margin-top: 2.2em;
+
+  &::before {
+    content: "🤔 To think about";
+    position: absolute;
+    left: 28px;
+    bottom: calc(100% + 0.35em);
+    color: $socug-navy;
+    font-size: 0.65em;
+    font-variant-caps: all-small-caps;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: 0.05em;
+    text-align: left;
+    white-space: nowrap;
+  }
+}
+
 // Level-1 section dividers: an automatically generated vertical route map.
 .reveal .slides section.section-route-slide {
   height: 900px;

@@ -434,8 +434,8 @@ At zero, **lock responses in Poll Everywhere**, then return to the deck and clic
 | Determine truth or falsity | Assess and manage systemic risks |
 | Correction or removal | Transparency, reporting and notice-and-action |
 
-::: {.keybox .fragment}
-🤔 To think about: How about the resilience of the citizenry?
+::: {.keybox .thinkbox .fragment}
+How about the resilience of the citizenry?
 :::
 
 :::
@@ -512,7 +512,7 @@ Performance and cultural associations vary across model families.
 :::
 ::::
 
-::: {.keybox}
+::: {.keybox .thinkbox .fragment}
 Whose context does a fluent answer assume?
 :::
 
@@ -541,7 +541,7 @@ Source: published EMNLP 2026 paper, sections 3–4 and Limitations. Sahajpreet S
 
 The demonstration exposes intermediate clues for inspection.
 
-::: {.keybox}
+::: {.keybox .thinkbox .fragment}
 Which clue or inference would you challenge?
 :::
 
@@ -599,7 +599,7 @@ Choose several sets of **seed users** to maximise expected spread.
 | Which assignments are allowed? | Shared limits across campaigns or rounds |
 | What counts as success? | The objective supplied to the optimizer |
 
-::: {.keybox}
+::: {.keybox .thinkbox .fragment}
 What should we maximise: reach or understanding?
 :::
 
@@ -666,7 +666,7 @@ Compare no correction, source links, static explanation and a scripted Socratic 
 | Immediately after correction | A small chatbot benefit in discernment |
 | One week later, without assistance | No demonstrated positive pooled persistence benefit |
 
-::: {.keybox}
+::: {.keybox .thinkbox .fragment}
 Could you check a new claim without the chatbot?
 :::
 
@@ -890,7 +890,7 @@ Co-authors
 :::
 
 ::: {.contributor data-author="Aneja, H." data-full-name="Harshit Aneja"}
-[[Pending]{.portrait-unavailable aria-label="Portrait pending: Harshit Aneja"}[Harshit Aneja]{.full-name aria-hidden="true"}](https://www.researchgate.net/scientific-contributions/Harshit-Aneja-2299155909){target="_blank" rel="noopener noreferrer" aria-label="Harshit Aneja — open profile"}
+[![](assets/contributors/neutral-avatar.svg){.portrait-unavailable fig-alt="Generic avatar for Harshit Aneja; verified portrait unavailable"}[Harshit Aneja]{.full-name aria-hidden="true"}](https://www.researchgate.net/scientific-contributions/Harshit-Aneja-2299155909){target="_blank" rel="noopener noreferrer" aria-label="Harshit Aneja — open profile"}
 :::
 
 ::: {.contributor data-author="Arase, Y." data-full-name="Yuki Arase"}
@@ -914,7 +914,7 @@ Co-authors
 :::
 
 ::: {.contributor data-author="Dizon, L. M." data-full-name="Lheane Marie Dizon"}
-[[Pending]{.portrait-unavailable aria-label="Portrait pending: Lheane Marie Dizon"}[Lheane Marie Dizon]{.full-name aria-hidden="true"}](https://aclanthology.org/2026.emnlp-main.783/){target="_blank" rel="noopener noreferrer" aria-label="Lheane Marie Dizon — open profile"}
+[![](assets/contributors/neutral-avatar.svg){.portrait-unavailable fig-alt="Generic avatar for Lheane Marie Dizon; verified portrait unavailable"}[Lheane Marie Dizon]{.full-name aria-hidden="true"}](https://aclanthology.org/2026.emnlp-main.783/){target="_blank" rel="noopener noreferrer" aria-label="Lheane Marie Dizon — open profile"}
 :::
 
 ::: {.contributor data-author="Fan, S." data-full-name="Shaojing Fan"}
@@ -1002,7 +1002,7 @@ Co-authors
 :::
 
 ::: {.contributor data-author="Masud, S." data-full-name="Sarah Masud"}
-[[Pending]{.portrait-unavailable aria-label="Portrait pending: Sarah Masud"}[Sarah Masud]{.full-name aria-hidden="true"}](https://scholar.google.com/citations?user=jxe2vbQAAAAJ&hl=en){target="_blank" rel="noopener noreferrer" aria-label="Sarah Masud — open profile"}
+[![](assets/contributors/neutral-avatar.svg){.portrait-unavailable fig-alt="Generic avatar for Sarah Masud; verified portrait unavailable"}[Sarah Masud]{.full-name aria-hidden="true"}](https://scholar.google.com/citations?user=jxe2vbQAAAAJ&hl=en){target="_blank" rel="noopener noreferrer" aria-label="Sarah Masud — open profile"}
 :::
 
 ::: {.contributor data-author="Mujtahid, I. B. I." data-full-name="Nur Insyirah Binte Imam Mujtahid"}
@@ -1026,7 +1026,7 @@ Co-authors
 :::
 
 ::: {.contributor data-author="Patwa, T." data-full-name="Tanish Patwa"}
-[[Pending]{.portrait-unavailable aria-label="Portrait pending: Tanish Patwa"}[Tanish Patwa]{.full-name aria-hidden="true"}](https://aclanthology.org/2026.emnlp-main.783/){target="_blank" rel="noopener noreferrer" aria-label="Tanish Patwa — open profile"}
+[![](assets/contributors/neutral-avatar.svg){.portrait-unavailable fig-alt="Generic avatar for Tanish Patwa; verified portrait unavailable"}[Tanish Patwa]{.full-name aria-hidden="true"}](https://aclanthology.org/2026.emnlp-main.783/){target="_blank" rel="noopener noreferrer" aria-label="Tanish Patwa — open profile"}
 :::
 
 ::: {.contributor data-author="Putra, E. N." data-full-name="Eka Nugraha Putra"}
@@ -1050,7 +1050,7 @@ Co-authors
 :::
 
 ::: {.contributor data-author="Savit, A." data-full-name="Anagha Savit"}
-[[Pending]{.portrait-unavailable aria-label="Portrait pending: Anagha Savit"}[Anagha Savit]{.full-name aria-hidden="true"}](https://www.mse.gatech.edu/people/anagha-savit){target="_blank" rel="noopener noreferrer" aria-label="Anagha Savit — open profile"}
+[![](assets/contributors/neutral-avatar.svg){.portrait-unavailable fig-alt="Generic avatar for Anagha Savit; verified portrait unavailable"}[Anagha Savit]{.full-name aria-hidden="true"}](https://www.mse.gatech.edu/people/anagha-savit){target="_blank" rel="noopener noreferrer" aria-label="Anagha Savit — open profile"}
 :::
 
 ::: {.contributor data-author="Seres, G." data-full-name="Gyula Seres"}
@@ -1058,7 +1058,7 @@ Co-authors
 :::
 
 ::: {.contributor data-author="Shen, Z." data-full-name="Zhiqi Shen"}
-[[Pending]{.portrait-unavailable aria-label="Portrait pending: Zhiqi Shen"}[Zhiqi Shen]{.full-name aria-hidden="true"}](https://www.salesforce.com/blog/author/zhiqi-shen/){target="_blank" rel="noopener noreferrer" aria-label="Zhiqi Shen — open profile"}
+[![](assets/contributors/neutral-avatar.svg){.portrait-unavailable fig-alt="Generic avatar for Zhiqi Shen; verified portrait unavailable"}[Zhiqi Shen]{.full-name aria-hidden="true"}](https://www.salesforce.com/blog/author/zhiqi-shen/){target="_blank" rel="noopener noreferrer" aria-label="Zhiqi Shen — open profile"}
 :::
 
 ::: {.contributor data-author="Singh, S." data-full-name="Sahajpreet Singh"}
@@ -1082,7 +1082,7 @@ Co-authors
 :::
 
 ::: {.contributor data-author="Wang, H." data-full-name="Haonan Wang"}
-[[Pending]{.portrait-unavailable aria-label="Portrait pending: Haonan Wang"}[Haonan Wang]{.full-name aria-hidden="true"}](https://aclanthology.org/people/haonan-wang-8987/){target="_blank" rel="noopener noreferrer" aria-label="Haonan Wang — open profile"}
+[![](assets/contributors/neutral-avatar.svg){.portrait-unavailable fig-alt="Generic avatar for Haonan Wang; verified portrait unavailable"}[Haonan Wang]{.full-name aria-hidden="true"}](https://aclanthology.org/people/haonan-wang-8987/){target="_blank" rel="noopener noreferrer" aria-label="Haonan Wang — open profile"}
 :::
 
 ::: {.contributor data-author="Wang, T." data-full-name="Tianyi Wang"}
@@ -1090,7 +1090,7 @@ Co-authors
 :::
 
 ::: {.contributor data-author="Wang, Y." data-full-name="Yanhao Wang"}
-[[Pending]{.portrait-unavailable aria-label="Portrait pending: Yanhao Wang"}[Yanhao Wang]{.full-name aria-hidden="true"}](https://pure.ecnu.edu.cn/en/persons/yanhao-wang-2/){target="_blank" rel="noopener noreferrer" aria-label="Yanhao Wang — open profile"}
+[![](assets/contributors/neutral-avatar.svg){.portrait-unavailable fig-alt="Generic avatar for Yanhao Wang; verified portrait unavailable"}[Yanhao Wang]{.full-name aria-hidden="true"}](https://pure.ecnu.edu.cn/en/persons/yanhao-wang-2/){target="_blank" rel="noopener noreferrer" aria-label="Yanhao Wang — open profile"}
 :::
 
 ::: {.contributor data-author="Wu, J." data-full-name="Jiaying Wu"}
@@ -1118,7 +1118,7 @@ Co-authors
 :::
 
 ::: {.contributor data-author="Zhu, T." data-full-name="Tianyi Zhu"}
-[[Pending]{.portrait-unavailable aria-label="Portrait pending: Tianyi Zhu"}[Tianyi Zhu]{.full-name aria-hidden="true"}](https://igyro-nus.github.io/){target="_blank" rel="noopener noreferrer" aria-label="Tianyi Zhu — open profile"}
+[![](assets/contributors/neutral-avatar.svg){.portrait-unavailable fig-alt="Generic avatar for Tianyi Zhu; verified portrait unavailable"}[Tianyi Zhu]{.full-name aria-hidden="true"}](https://igyro-nus.github.io/){target="_blank" rel="noopener noreferrer" aria-label="Tianyi Zhu — open profile"}
 :::
 
 ::::
