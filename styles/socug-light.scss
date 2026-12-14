@@ -753,11 +753,30 @@ body:has(.reveal section.poll-full-slide.present) {
   vertical-align: middle;
 }
 
-// Shared transition treatment for the governance/technology and intervention pivots.
-.reveal .slides section.transition-reflection {
-  color: $socug-orange;
-  > h2 { display: none; }
-  p, strong { color: inherit; }
+// Section routes stay left; a single click reveals the transition on the right.
+.reveal .slides section.section-route-slide.section-route-split {
+  .section-route {
+    left: 60px;
+    right: auto;
+    width: 660px;
+  }
+  .route-station.is-current { font-size: calc(56px * var(--route-scale)); }
+  .section-transition-text {
+    position: absolute;
+    top: 160px;
+    bottom: 60px;
+    left: 820px;
+    right: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.6em;
+    color: $socug-orange;
+    font-size: 34px;
+    line-height: 1.35;
+    p { margin: 0; }
+    strong { color: inherit; }
+  }
 }
 
 .reveal .slides section.limit-interlude {
@@ -767,6 +786,7 @@ body:has(.reveal section.poll-full-slide.present) {
   > h2 { display: none; }
   p { margin: 0; }
   .MathJax_Display { margin: 0; }
+  .limit-equation { white-space: nowrap; }
 }
 
 body:has(.reveal .slides section.limit-interlude.present) {

@@ -452,15 +452,17 @@ Keep responses locked during the evidence reveal. Deactivate the activity after 
 
 :::
 
-## {#section-1 .center .transition-reflection}
+# Dual-Use Technology {.section-route-split}
 
+:::: {.section-transition-text}
+::: {.fragment data-fragment-index="0"}
 Governance sets the stage
-
-::: {.fragment .governance-technology-reveal}
-Now let's examine the technology
 :::
 
-# Dual-Use Technology
+::: {.fragment data-fragment-index="1"}
+Now let's examine the technology
+:::
+::::
 
 ## (Fake) News goes Multimodal {#multimodal-detection .research-slide .mcan-evidence-slide data-bg-caption="Tan et al.: Figs. 2–3 (preprint)" data-bg-caption-href="https://arxiv.org/pdf/2601.08790v1#page=3"}
 
@@ -529,7 +531,7 @@ Model _spread_ and _influence_ in information networks — by actors, platforms 
 
 **Influence maximization**
 
-Choose several sets of **seed users** to maximise expected spread.
+Which **seed users** maximise expected spread?
 
 ![](assets/research/influence-maximization-figure-1.png){height=155 fig-alt="Figure 1 from Huang et al.: four panels illustrate the feasible matroid polytope, a previous continuous-greedy solution, AMP searching and AMP rounding. The example permits selecting at most two of three elements."}
 
@@ -545,7 +547,7 @@ Choose several sets of **seed users** to maximise expected spread.
 
 **FANG: Factual News Graph**
 
-Connects news, publishers and users. Learns from **who engages, when, and with what stance** to detect fake news.
+Model news, publishers and users: **who engages, when, and with what stance**?
 
 ![](assets/research/fang-architecture.png){height=355 fig-alt="FANG Figure 2: news articles and publishers connect to users through social relationships and timestamped engagements. Recurrent aggregators encode engagement sequences. Proximity, stance and news-classification losses train the graph representations."}
 
@@ -558,30 +560,20 @@ Connects news, publishers and users. Learns from **who engages, when, and with w
 [[22]](#main-references-7) [Nguyen et al. (2020). “FANG: Leveraging social context.” *CIKM*.](https://doi.org/10.1145/3340531.3412046)
 :::
 
-
-::: {.notes}
-
-Figure 1, published p. 121 (PDF page 5), is an algorithm illustration, not measured misinformation diffusion. Explain the constraint first: choose at most two of three elements. Panels (a) and (b) show the feasible space and an earlier solution; (c) and (d) show AMP search and rounding toward a discrete seed choice. The colours in (d) represent the objective value, not truth or understanding.
-
-The figure motivates why the objective and allowable assignments matter. Corrective-intervention allocation is a proposed application; the paper's deployment evaluates user–map engagement in a Tencent game. Do not present it as evidence of improved human understanding or reduced misinformation. Ask the existing reflection question after explaining the diagram.
-
-:::
-
 # Human in the Loop
 
-## (Fake) News gets Contextual {#context-and-intent .research-slide .context-intent-slide data-bg-caption="Wu et al. (2026): DeceptionDecoded, Fig. 1" data-bg-caption-href="https://arxiv.org/pdf/2505.15489v4#page=2"}
+## (Fake) News gets Contextualised {#context-and-intent .research-slide .context-intent-slide data-bg-caption="Wu et al. (2026): DeceptionDecoded, Fig. 1" data-bg-caption-href="https://arxiv.org/pdf/2505.15489v4#page=2"}
 
 Reprise: A genuine image can still carry a misleading caption.
 
 :::: {.columns .context-evidence}
 ::: {.column width="48%"}
 
-_SNIFFER_ asks **Does the caption match the image’s original context?**
+Judge whether the text matched an image’s original context.
 
-- Produces a verdict and an explanation.
+We offer an explanation.
 
-_Seeing Through Deception_ asks **What misleading narrative does the pairing convey?**
-
+We also ask "Why?"
 - Tests misleading intent, its source, and desired influence.
 - Theory of Mind: Modeled human in the loop
 
@@ -593,12 +585,43 @@ _Seeing Through Deception_ asks **What misleading narrative does the pairing con
 :::
 ::::
 
+::: {.fragment}
 Authenticity, contextual truth, and communicative intent need different checks.
+:::
 
 ::: {.source-citation}
 [[20]](#main-references-7) [Qi et al. (2024). “SNIFFER.” *CVPR*.](https://arxiv.org/abs/2403.03170)
 
 [[21]](#main-references-7) [Wu et al. (2026). “Seeing Through Deception.” *ICLR*.](https://openreview.net/forum?id=02NbD16OnA)
+:::
+
+## (Fake) News gets Contextualised, 2 {#gitsearch .research-slide .gitsearch-evidence-slide data-bg-caption="Singh et al. (2026): Fig. 2 (v2)" data-bg-caption-href="https://arxiv.org/pdf/2602.08945v2#page=3"}
+
+Identify gaps in the information for coverage and human verification.
+
+:::: {.columns .gitsearch-evidence}
+::: {.column width="44%"}
+
+**What critical information is missing?** Detect half-truths that omit context needed to interpret a claim.
+
+Detect information gaps, target the search, then synthesize an evidence-grounded note.
+
+Augment crowdsourcing misinformation notes with evidence. Evaluate **relevance, correctness and helpfulness**.
+
+:::
+::: {.column width="52%"}
+
+![](assets/research/gitsearch-figure-2.png){fig-alt="GitSearch Figure 2: the three-phase framework detects and prioritizes information gaps, conducts targeted search, and synthesizes a platform-compliant note. Inputs include a tweet and optional existing notes; retrieval supplies a fact-checking article."}
+
+:::
+::::
+
+::: {.source-citation}
+[[14]](#main-references-5) [Singh et al. (2026). “GitSearch.” *arXiv preprint*.](https://doi.org/10.48550/arXiv.2602.08945)
+
+[[15]](#main-references-5) [Wu et al. (2026). “Beyond the crowd.” *ACL*.](https://doi.org/10.18653/v1/2026.acl-long.233)
+
+[[23]](#main-references-7) [Tang et al. (2025). “The missing parts.” *EMNLP*.](https://aclanthology.org/2025.emnlp-main.1724/)
 :::
 
 ## Predicting (Fake) News Reaction {#predicting-news-reaction .research-slide .tlens-evidence-slide data-bg-caption="Shen et al. (2026): article artwork" data-bg-caption-href="https://doi.org/10.1109/MC.2026.3683417"}
@@ -624,7 +647,9 @@ The study finds sharing intention harder to predict than belief.
 :::
 ::::
 
+::: {.fragment}
 Predicted acceptance and informed judgment need separate evaluation.
+:::
 
 ::: {.source-citation}
 [[7]](#main-references-2) [Shen et al. (2026). “Modeling human responses.” *Computer*.](https://doi.org/10.1109/MC.2026.3683417)
@@ -663,34 +688,48 @@ Whose context does a fluent answer assume?  How do we best inform people that th
 :::
 
 
-## (Fake) News gets completed {#gitsearch .research-slide .gitsearch-evidence-slide data-bg-caption="Singh et al. (2026): Fig. 2 (v2)" data-bg-caption-href="https://arxiv.org/pdf/2602.08945v2#page=3"}
+## (Fake) News has Diverse Opinions {#diverse-opinions .research-slide .diversinews-evidence-slide data-bg-caption="Sun et al. (2024): Fig. 2" data-bg-caption-href="https://www.vldb.org/pvldb/vol17/p4277-huang.pdf#page=2"}
 
-Identify gaps in the information for coverage and human verification.
+:::: {.columns .diversinews-evidence}
+::: {.column width="45%"}
 
-:::: {.columns .gitsearch-evidence}
-::: {.column width="44%"}
+**DiversiNews** retrieves related articles with **different perspectives**.
 
-**GitSearch**
+- Query **q**: the article being read.
+- Choose **k** related articles.
+- Adjust **λ** to balance [**relevance**]{.diversinews-relevance} and [**redundancy**]{.diversinews-redundancy}.
 
-Detect information gaps, target the search, then synthesize an evidence-grounded note.
-
-**CrowdNotes+ (Community Notes augmentation)**
-
-Augment health misinformation notes with evidence. Evaluate **relevance, correctness and helpfulness**.
+**DkMIPS:** Diversity-aware *k*-Maximum Inner Product Search.
 
 :::
-::: {.column width="52%"}
+::: {.column width="50%"}
 
-![](assets/research/gitsearch-figure-2.png){fig-alt="GitSearch Figure 2: the three-phase framework detects and prioritizes information gaps, conducts targeted search, and synthesizes a platform-compliant note. Inputs include a tweet and optional existing notes; retrieval supplies a fact-checking article."}
+![](assets/research/diversinews-retrieval-comparison.png){fig-alt="DiversiNews Figure 2 compares kMIPS and diversity-aware kMIPS for three results. Standard kMIPS selects p1, p2 and p3; diversity-aware kMIPS selects p1, p4 and p5. Both panels retain the query, all candidate vectors, legend and panel labels."}
+
+Top-3 by relevance: **p₁, p₂, p₃**. With diversity: **p₁, p₄, p₅**.
 
 :::
 ::::
 
-::: {.source-citation}
-[[14]](#main-references-5) [Singh et al. (2026). “GitSearch.” *arXiv preprint*.](https://doi.org/10.48550/arXiv.2602.08945)
 
-[[15]](#main-references-5) [Wu et al. (2026). “Beyond the crowd.” *ACL*.](https://doi.org/10.18653/v1/2026.acl-long.233)
+::: {.diversinews-objective}
+$$
+S^* = \underset{S\subseteq P,\;|S|=k}{\arg\max}\Bigl[
+{\color{#1261C9}{\frac{\lambda}{k}\sum_{p\in S}\langle p,q\rangle}}
+-
+{\color{#B45309}{\frac{2\mu(1-\lambda)}{k(k-1)}\sum_{\substack{p,p'\in S\\p\ne p'}}\langle p,p'\rangle}}
+\Bigr]
+$$
+
+[**Relevance reward**]{.diversinews-relevance} − [**Redundancy penalty**]{.diversinews-redundancy}
+
+$P$: article embeddings; $S$: selected set; $\mu>0$: scale; $0\leq\lambda\leq1$. **λ = 1** gives relevance-only retrieval.
 :::
+
+::: {.source-citation}
+[[16]](#main-references-5) [Sun et al. (2024). “DiversiNews.” *PVLDB*, demo, Eqs. 1–2.](https://www.vldb.org/pvldb/vol17/p4277-huang.pdf#page=2)
+:::
+
 
 ## 📊 Q3: What remains when the chatbot is gone? {#chatbot-metalearning-predict .research-slide .protected-interests-poll .chatbot-prediction}
 
@@ -809,111 +848,73 @@ Keep responses locked during the evidence reveal. Deactivate the poll after disc
 
 :::
 
-# Conclusion: "It's Complicated"
+# Conclusion: "It's Complicated" {.section-route-split}
 
-## {#section-2 .center .transition-reflection}
-
+:::: {.section-transition-text}
+::: {.fragment data-fragment-index="0"}
 As we predict how we will respond to content, we will need to design interventions that help us respond better.
+:::
 
-::: {.fragment .governance-technology-reveal}
+::: {.fragment data-fragment-index="1"}
 Activate ourselves to produce and critique content, and to evaluate the quality of our own judgments.
 :::
-
-
-## (Fake) News has Diverse Opinions {#diverse-opinions .research-slide .diversinews-evidence-slide data-bg-caption="Sun et al. (2024): Fig. 2" data-bg-caption-href="https://www.vldb.org/pvldb/vol17/p4277-huang.pdf#page=2"}
-
-:::: {.columns .diversinews-evidence}
-::: {.column width="45%"}
-
-**DiversiNews** retrieves related articles with **different perspectives**.
-
-- Query **q**: the article being read.
-- Choose **k** related articles.
-- Adjust **λ** to balance [**relevance**]{.diversinews-relevance} and [**redundancy**]{.diversinews-redundancy}.
-
-**DkMIPS:** Diversity-aware *k*-Maximum Inner Product Search.
-
-:::
-::: {.column width="50%"}
-
-![](assets/research/diversinews-retrieval-comparison.png){fig-alt="DiversiNews Figure 2 compares kMIPS and diversity-aware kMIPS for three results. Standard kMIPS selects p1, p2 and p3; diversity-aware kMIPS selects p1, p4 and p5. Both panels retain the query, all candidate vectors, legend and panel labels."}
-
-Top-3 by relevance: **p₁, p₂, p₃**. With diversity: **p₁, p₄, p₅**.
-
-:::
 ::::
 
-
-::: {.diversinews-objective}
-$$
-S^* = \underset{S\subseteq P,\;|S|=k}{\arg\max}\Bigl[
-{\color{#1261C9}{\frac{\lambda}{k}\sum_{p\in S}\langle p,q\rangle}}
--
-{\color{#B45309}{\frac{2\mu(1-\lambda)}{k(k-1)}\sum_{\substack{p,p'\in S\\p\ne p'}}\langle p,p'\rangle}}
-\Bigr]
-$$
-
-[**Relevance reward**]{.diversinews-relevance} − [**Redundancy penalty**]{.diversinews-redundancy}
-
-$P$: article embeddings; $S$: selected set; $\mu>0$: scale; $0\leq\lambda\leq1$. **λ = 1** gives relevance-only retrieval.
-:::
-
-::: {.source-citation}
-[[16]](#main-references-5) [Sun et al. (2024). “DiversiNews.” *PVLDB*, demo, Eqs. 1–2.](https://www.vldb.org/pvldb/vol17/p4277-huang.pdf#page=2)
-:::
-
-
-## The Future is Centaurian {#future-is-centaurian .research-slide}
-
-FlowSteer
-
-:::: {.columns}
-::: {.column width="46%"}
-
-AI agents are our drivetrain
-
-But AI also mediates all our information exchanges
-
-So we need to co-evolve
-
-Humans have to match AI as well as vice versa
-
-:::
-::: {.column width="50%"}
-
-**DRIVE: conditions for digital resilience**
-
-- **Individuals:** skills and critical judgment
-- **Families and communities:** support for acting on them
-- **Platforms:** meaningful controls and transparency
-- **States:** enforceable rights and remedies
-
-:::
-::::
-
-::: {.source-citation}
-[[10]](#main-references-3) [Yue et al. (2026). “Governing for digital resilience.” *Policy Internet*.](https://doi.org/10.1002/poi3.70067)
-
-[[17]](#main-references-6) [Li et al. (2026). “FlowSteer: Prompt-only workflow steering.” *arXiv preprint*.](https://doi.org/10.48550/arXiv.2605.11514)
-:::
-
-
-## {#limit-at-infinity .center .no-master .limit-interlude background-color="#0000FF" aria-label="Limit as t tends to infinity"}
-
-$$
-\lim_{t\to\infty}
-$$
 
 ## DRIVE: Conditions for Digital Resilience {#drive-framework .no-master .poster-slide background-image="assets/research/drive-framework.png" background-size="contain" background-position="center" background-color="#ebebeb" data-bg-caption="DRIVE framework: supplied artwork, Yue et al. (2026)" data-bg-caption-href="https://doi.org/10.1002/poi3.70067"}
 
-<svg class="drive-highlights" viewBox="0 0 3200 1800" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Two highlights: platform and industry row, then prior knowledge column">
+<svg class="drive-highlights" viewBox="0 0 3200 1800" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Two highlights: platform and industry row, then individual, familial and communal prior knowledge cells">
   <rect class="fragment drive-highlight" data-fragment-index="0" x="9" y="1380" width="3162" height="160" rx="20" aria-label="Platform and industry row" />
-  <rect class="fragment drive-highlight" data-fragment-index="1" x="855" y="457" width="463" height="1083" rx="20" aria-label="Prior knowledge column" />
+  <rect class="fragment drive-highlight" data-fragment-index="1" x="855" y="669" width="463" height="514" rx="20" aria-label="Prior knowledge: individual, familial and communal cells" />
 </svg>
 
 ::: {.source-citation}
 [[10]](#main-references-3) [Yue et al. (2026). “Governing for digital resilience.” *Policy Internet*.](https://doi.org/10.1002/poi3.70067)
 :::
+
+## {#limit-at-infinity .center .no-master .limit-interlude background-color="#0000FF" aria-label="Limit as t tends to infinity"}
+
+::: {.limit-equation}
+$\displaystyle\lim_{t\to\infty}$ [$=\mathrm{trust}$]{.fragment .limit-result data-fragment-index="0"}
+:::
+
+## Before sharing a surprising claim, which check would you do first? {#before-sharing-reprise .opening-poll-reprise}
+
+:::: {.columns .reprise-layout}
+::: {.column width="44%"}
+
+- Trace the original evidence
+- Look for independent corroboration
+- Check the date and surrounding context
+- Ask an AI assistant for a verdict
+
+:::
+::: {.column width="52%" .reprise-reframe .fragment data-fragment-index="0"}
+
+[**Were you wrong?**]{.reprise-verdict}
+
+AI mediation is the envelope around all of the information ecosystem
+
+Most of us rely on external evidence to know the Earth is round.
+
+:::
+::::
+
+## The Future is Centaurian {#future-is-centaurian .research-slide .muted-background background-image="assets/centaurian-debatable-idea.png" background-size="cover" background-position="50% 50%" data-ken-burns="out" data-kb-duration="30" data-kb-scale="1.10" data-kb-origin="50% 50%" data-bg-overlay="0.82" data-bg-caption="Image: Nano Banana (user supplied)" data-bg-caption-link="#/ai-image-generation-prompts"}
+
+**We have billions of fellow humans, yet we rely on few AI mediators.**
+
+We should leverage the diversity of perspective we have.
+
+Our goal is the deliberative journey of conversation, not the destination of facts.
+
+Shall we discuss? ☕
+
+
+::: {.source-citation}
+[[17]](#main-references-6) [Li et al. (2026). “FlowSteer: Prompt-only workflow steering.” *arXiv preprint*.](https://doi.org/10.48550/arXiv.2605.11514)
+:::
+
 
 ## Long Live Fact Checking! {#igyro-credits .credits-slide .credits-expanded .conclusion-variant visibility=uncounted}
 
@@ -925,7 +926,7 @@ $$
 ::::::: {.column .conclusion-left}
 
 ::: {.conclusion-placeholder}
-**With Improved Human Judgment**
+**With Improved Human Judgment!**
 
 [Have better loss functions.]{.fragment data-fragment-index="0"}
 
@@ -1371,6 +1372,8 @@ Meme: [Allie Brosh (2010), *Hyperbole and a Half*](https://hyperboleandahalf.blo
 
 22. Nguyen, V.-H., Sugiyama, K., Nakov, P., & Kan, M.-Y. (2020). FANG: Leveraging social context for fake news detection using graph representation. In *Proceedings of the 29th ACM International Conference on Information & Knowledge Management* (pp. 1165–1174). [DOI](https://doi.org/10.1145/3340531.3412046) · [Author manuscript, Fig. 2](https://arxiv.org/pdf/2008.07939v2#page=5).
 
+23. Tang, Y., Wang, J., & Tung, A. K. H. (2025). The missing parts: Augmenting fact verification with half truth detection. In *Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing* (pp. 33979–33996). Association for Computational Linguistics. [DOI](https://doi.org/10.18653/v1/2025.emnlp-main.1724) · [Paper](https://aclanthology.org/2025.emnlp-main.1724/).
+
 # Appendix {visibility=uncounted}
 
 ## AI Image Generation Prompts {#ai-image-generation-prompts .background-source visibility=uncounted}
@@ -1380,3 +1383,4 @@ Meme: [Allie Brosh (2010), *Hyperbole and a Half*](https://hyperboleandahalf.blo
 | [The Information Gyroscope](#igyro) | Nano Banana 3 | [View prompt](assets/prompts/igyro-nano-banana-3.txt) |
 | [For Want of a Nail](#for-want-of-a-nail) | Nano Banana 3 | [View prompt](assets/prompts/for-want-of-a-nail-banana-3.txt) |
 | [For Want of a Good RAG](#for-want-of-a-rag) | Nano Banana 3 | [View prompt](assets/prompts/for-want-of-a-rag-banana-3.txt) |
+| [The Future is Centaurian](#future-is-centaurian) | Nano Banana | [View prompt](assets/prompts/future-is-centaurian-banana.txt) |

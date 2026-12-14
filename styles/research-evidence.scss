@@ -193,3 +193,15 @@
     stroke-width: 8;
   }
 }
+
+.reveal .slides section.opening-poll-reprise {
+  > h2 { font-size: 46px; }
+  .reprise-layout { display: flex; align-items: center; column-gap: 4%; }
+  .column { font-size: 34px; line-height: 1.35; }
+  ul { margin: 0 0 0 1em; }
+  li { margin: 0 0 0.7em; }
+  .reprise-reframe { font-size: 32px; }
+  .reprise-reframe p { margin: 0 0 0.75em; }
+  .reprise-reframe p:last-child { margin: 0; }
+  .reprise-verdict, .reprise-verdict strong { color: #dd7921; font-size: 42px; }
+}
