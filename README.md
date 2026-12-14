@@ -1,8 +1,14 @@
 # SIGIR-AP 2026 keynote
 
-A 45-minute interactive keynote, authored in Quarto Reveal.js with SOCUG Light styling and chalkboard annotations.
+<p align="center">
+  <a href="https://knmnyn.github.io/sigir-ap-2026-keynote/">
+    <img src="https://img.shields.io/badge/%E2%96%B6_View_keynote_slides-153A75?style=for-the-badge&amp;labelColor=DD7921" alt="View keynote slides" height="48">
+  </a>
+</p>
 
-**Current phase: working deck under active development.** “Fact Checking is Dead — Long Live Fact Checking,” by Min-Yen Kan, is authored in `index.qmd`. The user has explicitly authorized main-deck rendering and review. Some slides and the closing takeaway remain unfinished; GitHub Pages still publishes only the sample cover.
+“Fact Checking is Dead — Long Live Fact Checking,” by Min-Yen Kan. An interactive keynote for **Monday, 14 December 2026, Singapore**, authored in Quarto Reveal.js with SOCUG Light styling and chalkboard annotations. The current delivery target is **35 minutes**, including audience polls.
+
+The full deck is published at [GitHub Pages](https://knmnyn.github.io/sigir-ap-2026-keynote/). Edit [index.qmd](index.qmd) as the canonical source. A supplied PDF export is stored as [keynote.pdf](keynote.pdf); recent changes are recorded in [CHANGELOG.md](CHANGELOG.md).
 
 ## Working files
 
@@ -10,32 +16,38 @@ A 45-minute interactive keynote, authored in Quarto Reveal.js with SOCUG Light s
 - `local/notes/HANDOFF.md`: local context for agents sharing this checkout, including Manus.
 - `title-slide.qmd`: the separately requested sample cover, rendered with `quarto render title-slide.qmd`.
 - `cover-styles.qmd`: three requested alternatives: Quiet corner, Reading rail, and Resource footer. Render with `quarto render cover-styles.qmd`.
-- `includes/cover-details.qmd`: shared author, date, keynote QR and resource links for all cover options.
-- `index.qmd`: canonical keynote source, including the explicitly requested body-slide edits and final iGyro contributor credits.
+- `includes/keynote-cover.qmd`: the current shared cover, author affiliations, and slide/participation QR links.
+- `includes/cover-details.qmd`: details used by the alternative cover designs.
+- `index.qmd`: canonical keynote source, research citations, polls, reveals, and contributor credits.
+- `keynote.pdf`: supplied PDF export snapshot; it is not regenerated automatically by the HTML build or Pages workflow.
+- `CHANGELOG.md`: public changes to the deck and delivery setup.
 - `_quarto.yml`: Reveal.js settings, 1600 × 900 canvas, and chalkboard configuration.
 - `styles/socug-light.scss`: shared presentation theme.
 - `local/annotations/`: optional saved chalkboard drawing files.
 
 ## Workflow
 
-1. Agree the central question and what the audience should take away.
-2. Develop the outline and interaction plan, accounting for the full 45 minutes.
-3. Follow outline-first planning for new material; the current deck has explicit authorization for drafting, rendering, and review.
-4. Author slides in `index.qmd`, with concise visible text and delivery cues and sources in `::: notes` blocks.
-5. Once authorized, render and inspect every slide, including each fragment state and annotation controls.
+1. Edit `index.qmd`, preserving the current argument and interaction plan within the 35-minute target.
+2. Prefer simple Markdown. Use `.source-citation` for visible research references and the shared image-credit attributes for figures.
+3. Keep speaker notes limited to Poll Everywhere links and operational instructions. Keep research, planning, and delivery notes under ignored `local/`.
+4. Render and review changed slides, including all reveal states and annotation controls. Main-deck rendering and review are authorized.
 
-For the authorized working deck, use Quarto 1.10.18 or a compatible newer version:
+Use Quarto 1.10.18, matching the GitHub Actions build:
 
 ```sh
-quarto preview index.qmd
-quarto render
+quarto render index.qmd
+python3 -m http.server 8767 --bind 127.0.0.1 --directory _site
 ```
+
+Open [the local deck](http://127.0.0.1:8767/). After edits, render again and refresh the browser. Stop the server with `Ctrl+C`.
+
+For automatic rebuilding, use `quarto preview index.qmd --port 8767` instead of the static server.
 
 The main deck will render to `_site/index.html`. The sample renders to `_site/title-slide.html`. Serve or distribute the **whole `_site/` directory**, including each HTML file's supporting `_files/` directory and `assets/`. Chalkboard requires external supporting files, so resource embedding is disabled.
 
 ## Build and publish with GitHub Pages
 
-The workflow in `.github/workflows/publish.yml` installs Quarto 1.10.18, renders the selected source, and publishes `_site/` with all supporting assets. During the outline phase, `DECK_SOURCE` is `title-slide.qmd`, and the workflow copies its HTML to the site’s `index.html`. It also renders the three cover alternatives at `cover-styles.html`. It does not render the main deck.
+The workflow in [`.github/workflows/publish.yml`](.github/workflows/publish.yml) installs Quarto 1.10.18, renders **`index.qmd`**, and publishes `_site/` with its supporting assets. `DECK_SOURCE` is already set to `index.qmd`. The separate cover designs remain local preview options.
 
 One-time setup on GitHub:
 
@@ -44,17 +56,25 @@ One-time setup on GitHub:
 3. Push the presentation source to `main`, or open **Actions → Publish keynote to GitHub Pages → Run workflow**.
 4. Open the deployment URL shown by the successful run. With the default project domain it should be `https://knmnyn.github.io/sigir-ap-2026-keynote/`.
 
-To update the hosted sample, edit `title-slide.qmd` or its theme, commit, and push to `main`. After the outline is approved and the main slides are ready, change `DECK_SOURCE` in the workflow to `index.qmd`. Subsequent pushes build and publish the main deck. You do not need to commit generated HTML or maintain a `gh-pages` branch.
+To update the hosted deck, commit the source, styles, and required public assets, then push to `main`. A successful Actions run rebuilds and deploys the full deck. Do not commit generated HTML or maintain a `gh-pages` branch. Prefix commits with `OpenAI (via Min): `; Manus commits use `Manus AI (via Min): `. The supplied `keynote.pdf` is a repository download, separate from this HTML deployment.
 
 GitHub Actions starts from committed source, so the Git-ignored `local/` directories never enter its checkout. Do not add private material to presentation source or its speaker notes: rendered speaker notes are visible in the public HTML.
 
 References: [Quarto on GitHub Pages](https://quarto.org/docs/publishing/github-pages.html), [GitHub Pages custom workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
 
-## Live ranking and timer
+## Live polls and timers
 
-The protected-interests exercise has three slides: the ranking prompt, live audience results with a 30-second circular timer, and Figure 5 from the report. The results iframe uses Poll Everywhere's public chart URL and needs internet; an “Open live results” link provides a fallback.
+The opening poll is followed by three structured audience exercises:
 
-Click **Start timer** on the results slide. The control supports Pause/Resume and pauses automatically on slide exit. At zero, a short chime sounds when browser audio is available and **Reveal figure** appears. Click it to advance; the timer never advances the slide automatically. **Restart timer** starts another 30 seconds.
+| Exercise | Format | Evidence reveal |
+| --- | --- | --- |
+| Q1: What do misinformation laws protect? | Ranking | Report Figure 5 |
+| Q2: Whom do misinformation laws target? | Ranking | Report Figure 6 and governance comparison |
+| Q3: What remains when the chatbot is gone? | Multiple choice | Chatbot study Figure 4 |
+
+Each exercise has a prompt, live results with a **30-second timer**, and a research-evidence slide. The results iframes use Poll Everywhere public charts and require internet; “Open live results” links provide a fallback.
+
+Click **Start timer** on the results slide. The control supports Pause/Resume and pauses automatically on slide exit. At zero, a short chime sounds when browser audio is available and **Reveal figure** or **Reveal evidence** appears. Click it to advance; the timer never advances the slide automatically. **Restart timer** starts another 30 seconds.
 
 Activate/unlock the activity in Poll Everywhere before collecting responses and lock it when voting ends. The local timer does not change poll state. Presenter links and the runbook stay in `local/notes/protected-interests-ranking.md`.
 
@@ -85,9 +105,9 @@ See [Quarto’s chalkboard documentation](https://quarto.org/docs/presentations/
 - Slides: [soc-n.us/knmnyn-sigir-ap-keynote](https://soc-n.us/knmnyn-sigir-ap-keynote)
 - Video: [soc-n.us/knmnyn-sigir-ap-keynote-video](https://soc-n.us/knmnyn-sigir-ap-keynote-video)
 
-Both links currently resolve to this deck. The video alias opens its cover and can be updated when a recording is available. Only the slide link has a QR code. The SVG and PNG under `assets/qr/` encode the full HTTPS slide shortlink, with a white quiet zone preserved.
+The video alias temporarily opens the deck and can be updated when a recording is available. The slide link has a QR code; the video URL is text-only. The slide-access QR uses navy modules with orange finder corners. Poll Everywhere uses a separate shared QR for [pollev.com/knmnyn](https://pollev.com/knmnyn), with **orange modules and navy finder corners**. Preserve the white quiet zones when resizing either code.
 
-The corrected presentation date is **Monday, 14 December 2026, Singapore**. It is set in `_quarto.yml` and shown by the shared header and cover details.
+The presentation date is set in `_quarto.yml` and shown by the shared header. The cover omits the redundant date.
 
 The current sample and main deck share `includes/keynote-cover.qmd` and `styles/keynote-cover.scss`, with slide and Poll Everywhere QR codes. The earlier **Quiet corner**, **Reading rail**, and **Resource footer** proposals remain separately available in `cover-styles.qmd`; they do not control the current cover.
 
@@ -143,7 +163,7 @@ Use a Markdown `.source-citation` block for a linked research citation at bottom
 
 ## Design references
 
-SOCUG Light supplies the white `#FFFFFF` background, navy `#153A75` text, Century Gothic typography, orange `#DD7921` accent, and NUS Computing branding. `assets/nus-computing-transparent.png` is the unmodified transparent colour logo from the NUS School of Computing template, with its proportions preserved. The header scales within a fitted 16:9 frame (14px at 1600×900). It has three regions: section name and slide-progress circles at left; SIGIR AP – Singapore (14 Dec 2026) centred; and the dynamic slide counter at right. Equal-width outer columns keep the merged event label centred on the slide. The breadcrumb shows only the Markdown section (`#`) name; slide (`##`) titles appear in circle tooltips, and section links are clickable. Circle diameter is 0.571429em of the header font (8px at 1600×900), scaling with the display. Slide circles show completed slides filled grey, the current slide filled white with a slate border, and upcoming slides open; circles link to slides in the current section. The breadcrumb group is left-aligned, with a fixed proportional section-name slot so the circles keep the same starting position across sections. Hidden and uncounted slides are excluded. The section-name slot is 8% of the frame width, and the logo is 15% wide on a separate row below the header. Century Gothic falls back to Arial or Helvetica when unavailable.
+SOCUG Light supplies the white `#FFFFFF` background, navy `#153A75` text, Century Gothic typography, orange `#DD7921` accent, and NUS Computing branding. `assets/nus-computing-transparent.png` is the unmodified transparent colour logo from the NUS School of Computing template, with its proportions preserved. The header scales within a fitted 16:9 frame (14px at 1600×900). It has three regions: section name and slide-progress circles at left; SIGIR AP – Singapore (14 Dec 2026) centred; and the dynamic slide counter at right. Equal-width outer columns keep the merged event label centred on the slide. The breadcrumb shows only the Markdown section (`#`) name; slide (`##`) titles appear in circle tooltips, and section links are clickable. Circle diameter is 0.571429em of the header font (8px at 1600×900), scaling with the display. Slide circles show completed slides filled grey, the current slide filled white with a slate border, and upcoming slides open; circles link to slides in the current section. The breadcrumb group is left-aligned, with a fixed proportional section-name slot so the circles keep the same starting position across sections. Hidden and uncounted slides are excluded. The section-name slot is 8% of the frame width, and the logo is 22.5% wide on a separate row below the header. Century Gothic falls back to Arial or Helvetica when unavailable.
 
 The local CP4285 slides inform the 1600 × 900 Reveal.js canvas, layered SCSS theme, speaker notes, and chalkboard workflow. This keynote takes its palette and branding from SOCUG Light while retaining its own content conventions.
 
@@ -160,6 +180,7 @@ The following directories exist **only in the local checkout** and are excluded 
 | `local/annotations/` | Saved chalkboard drawings and session backups |
 | `local/build/` | Temporary checks and local review scripts |
 | `local/poll-prototype/` | Local polling prototypes |
+| `local/contributors-four-paper-update/` | Manus contributor research, source records, and the separate candidate retained after integration |
 
 Suggested note files are `local/notes/outline.md`, `bibliography-review.md`, `conference-style.md`, and `HANDOFF.md`. Share the complete local directory directly with Manus if those notes are needed; a public Git clone will not include them.
 
@@ -167,11 +188,11 @@ Public presentation source, theme, branding assets, and this README stay outside
 
 ## Current working deck and Manus handover
 
-The canonical keynote is now `index.qmd`; render it with `quarto render index.qmd` and serve the complete `_site/` directory. Open `index.html#/igyro-credits` for the final credits. The user explicitly approved integration after the OpenAI handover. The deck includes the revised cover, three-option ranking exercises, live results and timers, and platform-governance comparison.
+The canonical keynote is `index.qmd`. Read the local handoff before editing a shared checkout, inspect `git status`, and preserve current user and agent changes. The deck covers Introduction, Governance, Dual-Use Technology, Human in the Loop, and Conclusion. Reference and prompt-appendix slides are uncounted.
 
-The uncounted credits slide appears immediately before References. Its contributor content is authored directly in `index.qmd` using Markdown containers and linked portraits, with scoped styling in `styles/igyro-credits.scss`. The Manus-designed two-column conclusion lists 76 contributors, with 15 project PIs first and 61 coauthors. The right column displays 67 photographic portraits and nine shared navy unisex avatars where a portrait could not be verified. Names appear on hover or keyboard focus, and portraits link to profiles. The left column holds the closing takeaway placeholder, slides QR, and slides/video shortlinks. Additional scoped layout and interaction rules live in `styles/conclusion.scss` and `styles/igyro-credits-interactions.scss`. Identity and portrait-source records stay under Git-ignored `local/notes/igyro-credits/`; do not publish those working notes.
+The uncounted credits slide appears immediately before References. Its contributor content is authored directly in `index.qmd` using Markdown containers and linked portraits, with scoped styling in `styles/igyro-credits.scss`. The two-column conclusion lists **80 contributors**, with **15 project PIs and 65 coauthors**. The right column displays **71 photographic portraits and nine shared navy avatars** where a portrait could not be verified. Names appear on hover or keyboard focus, and portraits link to profiles. The left column holds the closing takeaways, AI disclosure, slides QR, slide/video shortlinks, and reuse licence. Five click stages reveal the three takeaways, the disclosure/resources together, then the portraits. Additional scoped layout and interaction rules live in `styles/conclusion.scss` and `styles/igyro-credits-interactions.scss`. Identity and portrait-source records stay under Git-ignored `local/notes/igyro-credits/`; do not publish those working notes.
 
-Preserve the latest body slides and Poll Everywhere links in future edits. Keep GitHub Pages targeting `title-slide.qmd` until the full deck is ready. The detailed handover and validation records are in Git-ignored `local/notes/HANDOFF.md` on this shared local checkout; they are absent from a public clone.
+Preserve the latest body slides and Poll Everywhere links in future edits. Keep GitHub Pages targeting `index.qmd`. The detailed handover and validation records are in Git-ignored `local/notes/HANDOFF.md` on this shared local checkout; they are absent from a public clone.
 
 ## Automatic section route maps
 
@@ -180,6 +201,14 @@ Level 1 (`#`) section dividers display a vertical route map generated from the d
 Sections marked `{visibility=hidden}` are omitted from the route. Sections marked `{visibility=uncounted}` remain visible with dashed circles and connectors and do not affect the slide counter. This also applies to References and Appendix. The behaviour lives with the existing navigation helper; the original headings remain accessible and continue to supply section names to the header.
 
 To name the opening section without adding a divider, add `data-section-title="Introduction"` to the existing cover heading. Optionally set `data-section-start="this-is-a-participatory-keynote"` to make its route link open the first content slide. This labels the opening breadcrumbs and adds the section to all route maps while preserving the cover title and slide count.
+
+## Closing sequence and reveals
+
+- The governance/technology and conclusion section dividers use `.section-route-split`: navigation stays on the left, and the two orange statements reveal separately on the right.
+- The full-bleed DRIVE framework has two red outline reveals: the platform/industry row, then the first three prior-knowledge cells. Edit their SVG `x`, `y`, `width`, and `height` in `index.qmd`, using the artwork’s 3200 × 1800 coordinates.
+- The blue limit interlude shows the limit notation initially and reveals “= trust” on click.
+- The opening-question reprise precedes “The Future is Centaurian.” The latter uses the supplied Nano Banana image with a 30-second zoom-out and an exact prompt in the shared appendix.
+- Manual reveals use Markdown `.fragment` containers. `data-fragment-index="0"`, `"1"`, and so on control their order. Timed poem reveals use `includes/automatic-fragments.html`; do not add automatic timing to ordinary click reveals.
 
 ## Reflection reveals
 
