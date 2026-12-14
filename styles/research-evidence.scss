@@ -205,3 +205,22 @@
   .reprise-reframe p:last-child { margin: 0; }
   .reprise-verdict, .reprise-verdict strong { color: #dd7921; font-size: 42px; }
 }
+
+// Keep the answer readable initially; reveal only its red outline.
+.reveal .slides .opening-poll-reprise .reprise-ai-choice {
+  position: relative;
+  display: inline-block;
+  opacity: 1;
+  visibility: visible;
+  &::after {
+    content: "";
+    position: absolute;
+    inset: -0.15em -0.35em;
+    border: 3px solid #e00000;
+    border-radius: 12px;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+    pointer-events: none;
+  }
+  &.visible::after { opacity: 1; }
+}

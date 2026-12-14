@@ -4,6 +4,10 @@ Public keynote changes are recorded here. Private working notes, reference downl
 
 ## Unreleased
 
+- Added a click-revealed red rounded outline around the AI-assistant choice in the opening-question reprise.
+
+- Sorted all 23 references alphabetically by first-author surname, renumbered the 23 in-slide citation instances, and updated every reference-slide target. Preserved full source links and iGyro styling.
+
 - Added a centred “View keynote slides” button at the top of the GitHub README.
 
 - Added [keynote.pdf](keynote.pdf), the supplied PDF export of “Fact Checking is Dead — Long Live Fact Checking.” It is a snapshot, separate from the HTML build.

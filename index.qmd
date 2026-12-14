@@ -85,7 +85,7 @@ _Three interconnected spheres of research_
 ::::
 
 ::: {.source-citation}
-[[4]](#main-references) [Jaidka et al. (2025). “Misinformation, disinformation, and generative AI.” *Digit. Gov.: Res. Pract.*](https://doi.org/10.1145/3689372)
+[[6]](#main-references-2) [Jaidka et al. (2025). “Misinformation, disinformation, and generative AI.” *Digit. Gov.: Res. Pract.*](https://doi.org/10.1145/3689372)
 :::
 
 ## What is Fact Checking? {#what-is-fact-checking .fact-checking-intro}
@@ -151,7 +151,7 @@ And all for the want of a horseshoe nail.
 ::::
 
 ::: {.source-citation .fragment data-fragment-group="rag-paper" data-fragment-manual="true"}
-[[11]](#main-references-3) [Bakshy et al. (2015). “Exposure to diverse news.” *Science*.](https://gregoryeady.com/SocialMediaDataCourse/assets/readings/Echo_Chambers/Bakshy,%20Eytan%20et%20al.%20-%202015%20-%20Exposure%20to%20Ideologically%20Diverse%20News%20and%20Opinion%20on%20Facebook.pdf#page=2)
+[[4]](#main-references) [Bakshy et al. (2015). “Exposure to diverse news.” *Science*.](https://gregoryeady.com/SocialMediaDataCourse/assets/readings/Echo_Chambers/Bakshy,%20Eytan%20et%20al.%20-%202015%20-%20Exposure%20to%20Ideologically%20Diverse%20News%20and%20Opinion%20on%20Facebook.pdf#page=2)
 :::
 
 ::: {.background-caption}
@@ -195,11 +195,11 @@ Or: _Writing a novel is very different than reading one_
 
 ::: {.fragment data-fragment-index="1"}
 
-[[18]](#main-references-6) [Kruger & Dunning (1999). “Unskilled and unaware of it.” *J. Pers. Soc. Psychol.*](https://doi.org/10.1037/0022-3514.77.6.1121)
+[[9]](#main-references-3) [Kruger & Dunning (1999). “Unskilled and unaware of it.” *J. Pers. Soc. Psychol.*](https://doi.org/10.1037/0022-3514.77.6.1121)
 
 :::
 
-[[19]](#main-references-6) [Leong (2025). “Beware the AI Chasm of Death.” *Medium*, commentary.](https://benlwl.medium.com/beware-the-ai-chasm-of-death-e7a8083c409d)
+[[10]](#main-references-3) [Leong (2025). “Beware the AI Chasm of Death.” *Medium*, commentary.](https://benlwl.medium.com/beware-the-ai-chasm-of-death-e7a8083c409d)
 
 ::::
 
@@ -490,7 +490,7 @@ Now let's examine the technology
 Foreshadow: But a genuine image can still carry a misleading caption!
 
 ::: {.source-citation}
-[[8]](#main-references-2) [Tan et al. (2026). “Aggregating diverse cue experts.” *AAAI*.](https://doi.org/10.1609/aaai.v40i11.37890)
+[[18]](#main-references-6) [Tan et al. (2026). “Aggregating diverse cue experts.” *AAAI*.](https://doi.org/10.1609/aaai.v40i11.37890)
 :::
 
 
@@ -505,7 +505,7 @@ Compare a live version with the expected watermark.
 Localise any changes, heatmap style.
 
 ::: {.source-citation}
-[[9]](#main-references-3) [Wang et al. (2025). “FractalForensics.” *ACM MM*.](https://doi.org/10.1145/3746027.3754544)
+[[20]](#main-references-7) [Wang et al. (2025). “FractalForensics.” *ACM MM*.](https://doi.org/10.1145/3746027.3754544)
 :::
 
 
@@ -516,7 +516,7 @@ Localise any changes, heatmap style.
 :::
 
 ::: {.source-citation}
-[[13]](#main-references-4) [Ai et al. (2025). “M³CHECK.” *iGYRO SMDM*, demo poster.](https://ctic.nus.edu.sg/igyro/assets/igyrosmdm_m3check.pdf)
+[[3]](#main-references) [Ai et al. (2025). “M³CHECK.” *iGYRO SMDM*, demo poster.](https://ctic.nus.edu.sg/igyro/assets/igyrosmdm_m3check.pdf)
 :::
 
 
@@ -555,9 +555,9 @@ Model news, publishers and users: **who engages, when, and with what stance**?
 ::::
 
 ::: {.source-citation}
-[[3]](#main-references) [Huang et al. (2024). “Influence maximization with a matroid constraint.” *PVLDB*.](https://doi.org/10.14778/3705829.3705833)
+[[5]](#main-references-2) [Huang et al. (2024). “Influence maximization with a matroid constraint.” *PVLDB*.](https://doi.org/10.14778/3705829.3705833)
 
-[[22]](#main-references-7) [Nguyen et al. (2020). “FANG: Leveraging social context.” *CIKM*.](https://doi.org/10.1145/3340531.3412046)
+[[13]](#main-references-4) [Nguyen et al. (2020). “FANG: Leveraging social context.” *CIKM*.](https://doi.org/10.1145/3340531.3412046)
 :::
 
 # Human in the Loop
@@ -590,9 +590,9 @@ Authenticity, contextual truth, and communicative intent need different checks.
 :::
 
 ::: {.source-citation}
-[[20]](#main-references-7) [Qi et al. (2024). “SNIFFER.” *CVPR*.](https://arxiv.org/abs/2403.03170)
+[[14]](#main-references-5) [Qi et al. (2024). “SNIFFER.” *CVPR*.](https://arxiv.org/abs/2403.03170)
 
-[[21]](#main-references-7) [Wu et al. (2026). “Seeing Through Deception.” *ICLR*.](https://openreview.net/forum?id=02NbD16OnA)
+[[22]](#main-references-7) [Wu et al. (2026). “Seeing Through Deception.” *ICLR*.](https://openreview.net/forum?id=02NbD16OnA)
 :::
 
 ## (Fake) News gets Contextualised, 2 {#gitsearch .research-slide .gitsearch-evidence-slide data-bg-caption="Singh et al. (2026): Fig. 2 (v2)" data-bg-caption-href="https://arxiv.org/pdf/2602.08945v2#page=3"}
@@ -617,11 +617,11 @@ Augment crowdsourcing misinformation notes with evidence. Evaluate **relevance, 
 ::::
 
 ::: {.source-citation}
-[[14]](#main-references-5) [Singh et al. (2026). “GitSearch.” *arXiv preprint*.](https://doi.org/10.48550/arXiv.2602.08945)
+[[16]](#main-references-5) [Singh et al. (2026). “GitSearch.” *arXiv preprint*.](https://doi.org/10.48550/arXiv.2602.08945)
 
-[[15]](#main-references-5) [Wu et al. (2026). “Beyond the crowd.” *ACL*.](https://doi.org/10.18653/v1/2026.acl-long.233)
+[[21]](#main-references-7) [Wu et al. (2026). “Beyond the crowd.” *ACL*.](https://doi.org/10.18653/v1/2026.acl-long.233)
 
-[[23]](#main-references-7) [Tang et al. (2025). “The missing parts.” *EMNLP*.](https://aclanthology.org/2025.emnlp-main.1724/)
+[[19]](#main-references-6) [Tang et al. (2025). “The missing parts.” *EMNLP*.](https://aclanthology.org/2025.emnlp-main.1724/)
 :::
 
 ## Predicting (Fake) News Reaction {#predicting-news-reaction .research-slide .tlens-evidence-slide data-bg-caption="Shen et al. (2026): article artwork" data-bg-caption-href="https://doi.org/10.1109/MC.2026.3683417"}
@@ -652,7 +652,7 @@ Predicted acceptance and informed judgment need separate evaluation.
 :::
 
 ::: {.source-citation}
-[[7]](#main-references-2) [Shen et al. (2026). “Modeling human responses.” *Computer*.](https://doi.org/10.1109/MC.2026.3683417)
+[[15]](#main-references-5) [Shen et al. (2026). “Modeling human responses.” *Computer*.](https://doi.org/10.1109/MC.2026.3683417)
 :::
 
 
@@ -727,7 +727,7 @@ $P$: article embeddings; $S$: selected set; $\mu>0$: scale; $0\leq\lambda\leq1$.
 :::
 
 ::: {.source-citation}
-[[16]](#main-references-5) [Sun et al. (2024). “DiversiNews.” *PVLDB*, demo, Eqs. 1–2.](https://www.vldb.org/pvldb/vol17/p4277-huang.pdf#page=2)
+[[17]](#main-references-6) [Sun et al. (2024). “DiversiNews.” *PVLDB*, demo, Eqs. 1–2.](https://www.vldb.org/pvldb/vol17/p4277-huang.pdf#page=2)
 :::
 
 
@@ -837,7 +837,7 @@ How can we do better without making people frustrated?
 :::
 
 ::: {.source-citation}
-[[5]](#main-references-2) [Jaidka et al. (2026). “Chatbot engagement and metalearning.” *arXiv preprint*, Fig. 4; Table 16.](https://arxiv.org/pdf/2609.32739v1#page=11)
+[[7]](#main-references-2) [Jaidka et al. (2026). “Chatbot engagement and metalearning.” *arXiv preprint*, Fig. 4; Table 16.](https://arxiv.org/pdf/2609.32739v1#page=11)
 :::
 
 ::: {.notes}
@@ -869,7 +869,7 @@ Activate ourselves to produce and critique content, and to evaluate the quality 
 </svg>
 
 ::: {.source-citation}
-[[10]](#main-references-3) [Yue et al. (2026). “Governing for digital resilience.” *Policy Internet*.](https://doi.org/10.1002/poi3.70067)
+[[23]](#main-references-7) [Yue et al. (2026). “Governing for digital resilience.” *Policy Internet*.](https://doi.org/10.1002/poi3.70067)
 :::
 
 ## {#limit-at-infinity .center .no-master .limit-interlude background-color="#0000FF" aria-label="Limit as t tends to infinity"}
@@ -886,7 +886,7 @@ $\displaystyle\lim_{t\to\infty}$ [$=\mathrm{trust}$]{.fragment .limit-result dat
 - Trace the original evidence
 - Look for independent corroboration
 - Check the date and surrounding context
-- Ask an AI assistant for a verdict
+- [Ask an AI assistant for a verdict]{.fragment .custom .reprise-ai-choice data-fragment-index="0"}
 
 :::
 ::: {.column width="52%" .reprise-reframe .fragment data-fragment-index="0"}
@@ -912,7 +912,7 @@ Shall we discuss? ☕
 
 
 ::: {.source-citation}
-[[17]](#main-references-6) [Li et al. (2026). “FlowSteer: Prompt-only workflow steering.” *arXiv preprint*.](https://doi.org/10.48550/arXiv.2605.11514)
+[[11]](#main-references-4) [Li et al. (2026). “FlowSteer: Prompt-only workflow steering.” *arXiv preprint*.](https://doi.org/10.48550/arXiv.2605.11514)
 :::
 
 
@@ -1320,59 +1320,59 @@ Meme: [Allie Brosh (2010), *Hyperbole and a Half*](https://hyperboleandahalf.blo
 
 2. \[[iGyro]{.igyro-tag}\] Abbas, F., Chesterman, S., & Taeihagh, A. (2026). Building trust in the generative AI era: A systematic review of global regulatory frameworks to combat the risks of mis-, dis-, and mal-information. *AI & Society, 41*, 3913–3950. [https://doi.org/10.1007/s00146-025-02698-9](https://doi.org/10.1007/s00146-025-02698-9)
 
-3. \[[iGyro]{.igyro-tag}\] Huang, Y., Zhang, S., Lakshmanan, L. V. S., Lin, W., Xiao, X., & Tang, B. (2024). Efficient and effective algorithms for a family of influence maximization problems with a matroid constraint. *Proceedings of the VLDB Endowment, 18*(2), 117–129. [https://doi.org/10.14778/3705829.3705833](https://doi.org/10.14778/3705829.3705833)
+3. \[[iGyro]{.igyro-tag}\] Ai, B. X., Lu, X., Pan, L., Zhu, T., Agarwal, S., Ihsani, M. K., & Kan, M.-Y. (2025, April 28). *M³CHECK: A demonstration system for multilingual multi-clue multi-hop fact-checking* [Demonstration poster]. Information Gyroscope Symposium on Mis-, Dis-, and Mal-Information, National University of Singapore. [Official poster](https://ctic.nus.edu.sg/igyro/assets/igyrosmdm_m3check.pdf).
 
-4. \[[iGyro]{.igyro-tag}\] Jaidka, K., Chen, T., Chesterman, S., Hsu, W., Kan, M.-Y., Kankanhalli, M., Lee, M. L., Seres, G., Sim, T., Taeihagh, A., Tung, A., Xiao, X., & Yue, A. (2025). Misinformation, disinformation, and generative AI: Implications for perception and policy. *Digital Government: Research and Practice, 6*(1), Article 11. [https://doi.org/10.1145/3689372](https://doi.org/10.1145/3689372)
+4. Bakshy, E., Messing, S., & Adamic, L. A. (2015). Exposure to ideologically diverse news and opinion on Facebook. *Science, 348*(6239), 1130–1132. [https://doi.org/10.1126/science.aaa1160](https://doi.org/10.1126/science.aaa1160)
 
 ## References, 2 {#main-references-2 .smaller .references-slide visibility=uncounted}
 
-5. \[[iGyro]{.igyro-tag}\] Jaidka, K., Mujtahid, I. B. I., Qi, P., Aneja, H., Mukerjee, S., Hsu, W., Lee, M. L., & Chen, T. (2026). *Chatbot engagement does not always beget metalearning: Evidence from three countries* [Preprint]. arXiv. [https://doi.org/10.48550/arXiv.2609.32739](https://doi.org/10.48550/arXiv.2609.32739)
+5. \[[iGyro]{.igyro-tag}\] Huang, Y., Zhang, S., Lakshmanan, L. V. S., Lin, W., Xiao, X., & Tang, B. (2024). Efficient and effective algorithms for a family of influence maximization problems with a matroid constraint. *Proceedings of the VLDB Endowment, 18*(2), 117–129. [https://doi.org/10.14778/3705829.3705833](https://doi.org/10.14778/3705829.3705833)
 
-6. \[[iGyro]{.igyro-tag}\] Koch, I., Lim, N., & Salazar, D. F. (n.d.). *Consumer trust signals in credence goods markets: A field experimental study* [Unpublished working paper]. [https://sites.google.com/view/diegosalazar55/home/research](https://sites.google.com/view/diegosalazar55/home/research)
+6. \[[iGyro]{.igyro-tag}\] Jaidka, K., Chen, T., Chesterman, S., Hsu, W., Kan, M.-Y., Kankanhalli, M., Lee, M. L., Seres, G., Sim, T., Taeihagh, A., Tung, A., Xiao, X., & Yue, A. (2025). Misinformation, disinformation, and generative AI: Implications for perception and policy. *Digital Government: Research and Practice, 6*(1), Article 11. [https://doi.org/10.1145/3689372](https://doi.org/10.1145/3689372)
 
-7. \[[iGyro]{.igyro-tag}\] Shen, Z., Fan, S., Xu, D., Sim, T., & Kankanhalli, M. (2026). Modeling human responses to multimodal AI content. *Computer, 59*(7), 34–44. [https://doi.org/10.1109/MC.2026.3683417](https://doi.org/10.1109/MC.2026.3683417)
-
-8. \[[iGyro]{.igyro-tag}\] Tan, L., Li, S., Kankanhalli, M., & Tan, R. T. (2026). Aggregating diverse cue experts for AI-generated image detection. *Proceedings of the AAAI Conference on Artificial Intelligence, 40*(11), 9314–9322. [https://doi.org/10.1609/aaai.v40i11.37890](https://doi.org/10.1609/aaai.v40i11.37890)
+7. \[[iGyro]{.igyro-tag}\] Jaidka, K., Mujtahid, I. B. I., Qi, P., Aneja, H., Mukerjee, S., Hsu, W., Lee, M. L., & Chen, T. (2026). *Chatbot engagement does not always beget metalearning: Evidence from three countries* [Preprint]. arXiv. [https://doi.org/10.48550/arXiv.2609.32739](https://doi.org/10.48550/arXiv.2609.32739)
 
 ## References, 3 {#main-references-3 .smaller .references-slide visibility=uncounted}
 
-9. \[[iGyro]{.igyro-tag}\] Wang, T., Cheng, H., Liu, M.-H., & Kankanhalli, M. (2025). FractalForensics: Proactive deepfake detection and localization via fractal watermarks. In *Proceedings of the 33rd ACM International Conference on Multimedia* (pp. 7210–7219). Association for Computing Machinery. [https://doi.org/10.1145/3746027.3754544](https://doi.org/10.1145/3746027.3754544)
+8. \[[iGyro]{.igyro-tag}\] Koch, I., Lim, N., & Salazar, D. F. (n.d.). *Consumer trust signals in credence goods markets: A field experimental study* [Unpublished working paper]. [https://sites.google.com/view/diegosalazar55/home/research](https://sites.google.com/view/diegosalazar55/home/research)
 
-10. \[[iGyro]{.igyro-tag}\] Yue, A., Yu, J., & Loh, R. S. M. (2026). Governing for digital resilience: Rethinking inclusion for WSIS+20 and beyond. *Policy & Internet, 18*(4), Article e70067. [https://doi.org/10.1002/poi3.70067](https://doi.org/10.1002/poi3.70067)
+9. Kruger, J., & Dunning, D. (1999). Unskilled and unaware of it: How difficulties in recognizing one's own incompetence lead to inflated self-assessments. *Journal of Personality and Social Psychology, 77*(6), 1121–1134. [https://doi.org/10.1037/0022-3514.77.6.1121](https://doi.org/10.1037/0022-3514.77.6.1121).
 
-11. Bakshy, E., Messing, S., & Adamic, L. A. (2015). Exposure to ideologically diverse news and opinion on Facebook. *Science, 348*(6239), 1130–1132. [https://doi.org/10.1126/science.aaa1160](https://doi.org/10.1126/science.aaa1160)
+10. Leong, B. (2025, July 18). *Beware the “AI Chasm of Death”* [Commentary]. Medium. [Original article](https://benlwl.medium.com/beware-the-ai-chasm-of-death-e7a8083c409d).
 
 ## References, 4 {#main-references-4 .smaller .references-slide visibility=uncounted}
 
+11. \[[iGyro]{.igyro-tag}\] Li, F., Wu, J., Fu, T., Jaques, N., Zhou, W., & Kan, M.-Y. (2026). *FlowSteer: Prompt-only workflow steering exposes planning-time vulnerabilities in multi-agent LLM systems* [Preprint, v2]. arXiv. [https://doi.org/10.48550/arXiv.2605.11514](https://doi.org/10.48550/arXiv.2605.11514).
+
 12. \[[iGyro]{.igyro-tag}\] Naous, T., Savit, A., Catalan, C. R., Guo, G., Lee, J., Lee, K., Dizon, L. M., Ye, M., Kothari, N., Singh, S., Masud, S., Patwa, T., Tran, T. T., Khan, Z., Ritter, A., Chakraborty, T., Arase, Y., Sakaguchi, K., Bak, J., & Xu, W. (2026). Camellia: Benchmarking cultural biases in LLMs for Asian languages. In *Proceedings of EMNLP 2026* (pp. 18203–18226). Association for Computational Linguistics. [https://doi.org/10.18653/2026.emnlp-main.783](https://doi.org/10.18653/2026.emnlp-main.783).
 
-13. \[[iGyro]{.igyro-tag}\] Ai, B. X., Lu, X., Pan, L., Zhu, T., Agarwal, S., Ihsani, M. K., & Kan, M.-Y. (2025, April 28). *M³CHECK: A demonstration system for multilingual multi-clue multi-hop fact-checking* [Demonstration poster]. Information Gyroscope Symposium on Mis-, Dis-, and Mal-Information, National University of Singapore. [Official poster](https://ctic.nus.edu.sg/igyro/assets/igyrosmdm_m3check.pdf).
+13. Nguyen, V.-H., Sugiyama, K., Nakov, P., & Kan, M.-Y. (2020). FANG: Leveraging social context for fake news detection using graph representation. In *Proceedings of the 29th ACM International Conference on Information & Knowledge Management* (pp. 1165–1174). [DOI](https://doi.org/10.1145/3340531.3412046) · [Author manuscript, Fig. 2](https://arxiv.org/pdf/2008.07939v2#page=5).
 
 ## References, 5 {#main-references-5 .smaller .references-slide visibility=uncounted}
 
-14. \[[iGyro]{.igyro-tag}\] Singh, S., Jaidka, K., Kan, M.-Y., & Nakov, P. (2026). *GitSearch: Enhancing Community Notes generation with gap-informed targeted search* [Preprint, v2]. arXiv. [https://doi.org/10.48550/arXiv.2602.08945](https://doi.org/10.48550/arXiv.2602.08945).
+14. \[[iGyro]{.igyro-tag}\] Qi, P., Yan, Z., Hsu, W., & Lee, M. L. (2024). SNIFFER: Multimodal large language model for explainable out-of-context misinformation detection. In *Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition* (pp. 13052–13062). [Paper](https://openaccess.thecvf.com/content/CVPR2024/papers/Qi_SNIFFER_Multimodal_Large_Language_Model_for_Explainable_Out-of-Context_Misinformation_Detection_CVPR_2024_paper.pdf).
 
-15. \[[iGyro]{.igyro-tag}\] Wu, J., Fu, Z., Wang, H., Li, F., Guo, J., Nakov, P., & Kan, M.-Y. (2026). Beyond the crowd: LLM-augmented Community Notes for governing health misinformation. In *Proceedings of ACL 2026, Volume 1: Long Papers* (pp. 5152–5171). Association for Computational Linguistics. [https://doi.org/10.18653/v1/2026.acl-long.233](https://doi.org/10.18653/v1/2026.acl-long.233).
+15. \[[iGyro]{.igyro-tag}\] Shen, Z., Fan, S., Xu, D., Sim, T., & Kankanhalli, M. (2026). Modeling human responses to multimodal AI content. *Computer, 59*(7), 34–44. [https://doi.org/10.1109/MC.2026.3683417](https://doi.org/10.1109/MC.2026.3683417)
 
-16. \[[iGyro]{.igyro-tag}\] Sun, Y., Huang, Q., Wang, Y., & Tung, A. K. H. (2024). DiversiNews: Enriching news consumption with relevant yet diverse news articles retrieval. *Proceedings of the VLDB Endowment, 17*(12), 4277–4280. [https://doi.org/10.14778/3685800.3685854](https://doi.org/10.14778/3685800.3685854).
+16. \[[iGyro]{.igyro-tag}\] Singh, S., Jaidka, K., Kan, M.-Y., & Nakov, P. (2026). *GitSearch: Enhancing Community Notes generation with gap-informed targeted search* [Preprint, v2]. arXiv. [https://doi.org/10.48550/arXiv.2602.08945](https://doi.org/10.48550/arXiv.2602.08945).
 
 ## References, 6 {#main-references-6 .smaller .references-slide visibility=uncounted}
 
-17. \[[iGyro]{.igyro-tag}\] Li, F., Wu, J., Fu, T., Jaques, N., Zhou, W., & Kan, M.-Y. (2026). *FlowSteer: Prompt-only workflow steering exposes planning-time vulnerabilities in multi-agent LLM systems* [Preprint, v2]. arXiv. [https://doi.org/10.48550/arXiv.2605.11514](https://doi.org/10.48550/arXiv.2605.11514).
+17. \[[iGyro]{.igyro-tag}\] Sun, Y., Huang, Q., Wang, Y., & Tung, A. K. H. (2024). DiversiNews: Enriching news consumption with relevant yet diverse news articles retrieval. *Proceedings of the VLDB Endowment, 17*(12), 4277–4280. [https://doi.org/10.14778/3685800.3685854](https://doi.org/10.14778/3685800.3685854).
 
-18. Kruger, J., & Dunning, D. (1999). Unskilled and unaware of it: How difficulties in recognizing one's own incompetence lead to inflated self-assessments. *Journal of Personality and Social Psychology, 77*(6), 1121–1134. [https://doi.org/10.1037/0022-3514.77.6.1121](https://doi.org/10.1037/0022-3514.77.6.1121).
+18. \[[iGyro]{.igyro-tag}\] Tan, L., Li, S., Kankanhalli, M., & Tan, R. T. (2026). Aggregating diverse cue experts for AI-generated image detection. *Proceedings of the AAAI Conference on Artificial Intelligence, 40*(11), 9314–9322. [https://doi.org/10.1609/aaai.v40i11.37890](https://doi.org/10.1609/aaai.v40i11.37890)
 
-19. Leong, B. (2025, July 18). *Beware the “AI Chasm of Death”* [Commentary]. Medium. [Original article](https://benlwl.medium.com/beware-the-ai-chasm-of-death-e7a8083c409d).
+19. Tang, Y., Wang, J., & Tung, A. K. H. (2025). The missing parts: Augmenting fact verification with half truth detection. In *Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing* (pp. 33979–33996). Association for Computational Linguistics. [DOI](https://doi.org/10.18653/v1/2025.emnlp-main.1724) · [Paper](https://aclanthology.org/2025.emnlp-main.1724/).
 
 ## References, 7 {#main-references-7 .smaller .references-slide visibility=uncounted}
 
-20. \[[iGyro]{.igyro-tag}\] Qi, P., Yan, Z., Hsu, W., & Lee, M. L. (2024). SNIFFER: Multimodal large language model for explainable out-of-context misinformation detection. In *Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition* (pp. 13052–13062). [Paper](https://openaccess.thecvf.com/content/CVPR2024/papers/Qi_SNIFFER_Multimodal_Large_Language_Model_for_Explainable_Out-of-Context_Misinformation_Detection_CVPR_2024_paper.pdf).
+20. \[[iGyro]{.igyro-tag}\] Wang, T., Cheng, H., Liu, M.-H., & Kankanhalli, M. (2025). FractalForensics: Proactive deepfake detection and localization via fractal watermarks. In *Proceedings of the 33rd ACM International Conference on Multimedia* (pp. 7210–7219). Association for Computing Machinery. [https://doi.org/10.1145/3746027.3754544](https://doi.org/10.1145/3746027.3754544)
 
-21. \[[iGyro]{.igyro-tag}\] Wu, J., Li, F., Fu, Z., Kan, M.-Y., & Hooi, B. (2026). Seeing through deception: Uncovering misleading creator intent in multimodal news with vision-language models. In *The Fourteenth International Conference on Learning Representations*. [Published paper](https://openreview.net/forum?id=02NbD16OnA) · [Author manuscript](https://arxiv.org/abs/2505.15489v4).
+21. \[[iGyro]{.igyro-tag}\] Wu, J., Fu, Z., Wang, H., Li, F., Guo, J., Nakov, P., & Kan, M.-Y. (2026). Beyond the crowd: LLM-augmented Community Notes for governing health misinformation. In *Proceedings of ACL 2026, Volume 1: Long Papers* (pp. 5152–5171). Association for Computational Linguistics. [https://doi.org/10.18653/v1/2026.acl-long.233](https://doi.org/10.18653/v1/2026.acl-long.233).
 
-22. Nguyen, V.-H., Sugiyama, K., Nakov, P., & Kan, M.-Y. (2020). FANG: Leveraging social context for fake news detection using graph representation. In *Proceedings of the 29th ACM International Conference on Information & Knowledge Management* (pp. 1165–1174). [DOI](https://doi.org/10.1145/3340531.3412046) · [Author manuscript, Fig. 2](https://arxiv.org/pdf/2008.07939v2#page=5).
+22. \[[iGyro]{.igyro-tag}\] Wu, J., Li, F., Fu, Z., Kan, M.-Y., & Hooi, B. (2026). Seeing through deception: Uncovering misleading creator intent in multimodal news with vision-language models. In *The Fourteenth International Conference on Learning Representations*. [Published paper](https://openreview.net/forum?id=02NbD16OnA) · [Author manuscript](https://arxiv.org/abs/2505.15489v4).
 
-23. Tang, Y., Wang, J., & Tung, A. K. H. (2025). The missing parts: Augmenting fact verification with half truth detection. In *Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing* (pp. 33979–33996). Association for Computational Linguistics. [DOI](https://doi.org/10.18653/v1/2025.emnlp-main.1724) · [Paper](https://aclanthology.org/2025.emnlp-main.1724/).
+23. \[[iGyro]{.igyro-tag}\] Yue, A., Yu, J., & Loh, R. S. M. (2026). Governing for digital resilience: Rethinking inclusion for WSIS+20 and beyond. *Policy & Internet, 18*(4), Article e70067. [https://doi.org/10.1002/poi3.70067](https://doi.org/10.1002/poi3.70067)
 
 # Appendix {visibility=uncounted}
 
@@ -1383,4 +1383,4 @@ Meme: [Allie Brosh (2010), *Hyperbole and a Half*](https://hyperboleandahalf.blo
 | [The Information Gyroscope](#igyro) | Nano Banana 3 | [View prompt](assets/prompts/igyro-nano-banana-3.txt) |
 | [For Want of a Nail](#for-want-of-a-nail) | Nano Banana 3 | [View prompt](assets/prompts/for-want-of-a-nail-banana-3.txt) |
 | [For Want of a Good RAG](#for-want-of-a-rag) | Nano Banana 3 | [View prompt](assets/prompts/for-want-of-a-rag-banana-3.txt) |
-| [The Future is Centaurian](#future-is-centaurian) | Nano Banana | [View prompt](assets/prompts/future-is-centaurian-banana.txt) |
+| [The Future is Centaurian](#future-is-centaurian) | Nano Banana 3 | [View prompt](assets/prompts/future-is-centaurian-banana.txt) |
