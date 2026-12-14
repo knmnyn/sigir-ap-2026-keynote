@@ -904,6 +904,10 @@ Most of us rely on external evidence to know the Earth is round.
 
 **We have billions of fellow humans, yet we rely on few AI mediators.**
 
+::: {.definition-aside}
+> Even AI agents are susceptible to bias and manipulation [Li et al., 2026] [[11]](#main-references-4).
+:::
+
 We should leverage the diversity of perspective we have.
 
 Our goal is the deliberative journey of conversation, not the destination of facts.
